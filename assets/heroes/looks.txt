@@ -1,0 +1,150 @@
+muscle skin=tanned hair=black,long,.10 fringe=back top=bare arms=bracer,dbrown legs=bare,-,.45,brown skirt=fur,.36,brown belt=dbrown w=broad strap=dbrown
+f hair=hred,wild,.16 skin=pale top=cuirass,steel,gold arms=bracer,steel legs=bare,-,.45,dbrown skirt=strips,.38,dbrown,steel belt=dbrown w=sword shield=round,steel,gold cape=dred pc=skirt
+muscle skin=tanned hair=black,wild,.08 beard=stubble top=fur,brown,dbrown arms=wraps,dbrown legs=bare,-,.30,dbrown skirt=fur,.37,brown w=spear pc=sleeve
+f skin=tanned hair=blond,wild,.22 top=bikini,tan,dbrown arms=wraps,tan legs=bare,-,.35,brown skirt=fur,.37,tan w=club tail=tan
+m skin=brownskin hair=dbrown,braid,.10 beard=full face=paint paint=white top=fur,dbrown,bone arms=wraps,brown,- legs=pants,brown,.4,dbrown skirt=fur,.35,brown cape=brown,-,tatter capelen=.38 w=spear belt=bone
+muscle hair=blond,long,.10 fringe=back top=bare arms=band,gold legs=bare,-,.35,brown skirt=fur,.37,gold belt=bone w=knife strap=brown
+f skin=tanned hair=blond,long,.18 fringe=bangs top=bikini,gold,dbrown arms=band,gold legs=bare,-,.35,tan skirt=fur,.38,gold w=spear pc=skirt
+muscle skin=tanned hair=dbrown,long,.13 fringe=back top=bare legs=bare,-,0,brown skirt=fur,.38,brown w=knife belt=tan
+m hair=blond,long,.06 fringe=back top=bare arms=bracer,brown legs=bare,-,.42,dbrown skirt=fur,.36,dbrown w=broad strap=dbrown face=headband hb=brown
+giant skin=stone helm=rock,stone top=rock,stone arms=none legs=pants,stone,.3,stone skirt=strips,.36,dbrown,steel belt=dbrown w=hammer,dsteel wlen=1.25
+slim hair=dbrown,short face=headband hb=red top=robe,blue,dblue arms=long,blue,brown legs=pants,tan,.45,brown skirt=pleat,.37,blue cape=brown,dbrown capelen=.42 w=katana belt=red
+f skin=pale hair=dbrown,bob face=headband,paint paint=red hb=white top=tunic,cream,dblue arms=band,white legs=bare,-,.3,dbrown skirt=pleat,.35,dblue cape=white,bone,tatter capelen=.30 scarf=white ears=cat w=spear pc=cape
+m skin=pale hair=silver,long,.28 fringe=bangs ears=cat eye=gold top=robe,red,dred arms=long,red legs=baggy,red,0,red skirt=robe,.16,red,dred belt=white pc=sleeve w=katana wlen=1.15
+m skin=pale hair=blond,bob fringe=bangs ears=elf eye=blue top=tunic,green,gold arms=long,cream,brown legs=tights,cream,.40,brown skirt=pleat,.38,green hat=elfcap,green belt=brown strap=brown shield=kite,blue,steel w=sword
+child skin=brownskin hair=black,long,.05 fringe=bangs top=fur,red,dred legs=bare,-,0,brown skirt=fur,.38,red w=knife scale=1.05
+f skin=pale hair=black,long,.32 fringe=bangs top=robe,white,red arms=long,white legs=baggy,red,0,white skirt=robe,.08,red,dred belt=red w=bow,dred pack=quiver,dbrown,red pc=sleeve
+f hair=dbrown,sidebraid,.14 top=jacket,black,olive arms=long,black,dbrown legs=pants,olive,.42,dbrown w=recurve,black pack=quiver,dbrown,steel strap=brown belt=brown pc=sleeve
+child skin=pale hair=brown,short face=paint paint=blue top=tunic,tan,brown arms=wraps,tan,brown legs=pants,dbrown,.4,brown skirt=fur,.38,brown scarf=brown w=bow pack=quiver,brown,blue scale=1.06
+m skin=dblue helm=bird,dblue,gold ears=quills hair=dblue top=tunic,blue,white scarf=white arms=long,dblue,white legs=pants,bone,.3,gold skirt=strips,.38,dblue,white cape=dblue,white,feather capelen=.34 w=bow,gold pack=quiver,blue,gold
+f skin=navi hair=black,braid,.30 fringe=back ears=elf eye=yellow face=stripes top=bikini,brown,teal arms=band,tan legs=bare,-,0,brown skirt=fur,.37,brown,teal w=bow,brown wlen=1.1 pack=quiver,tan,teal scale=1.12
+armor skin=pale hair=blond,tall eye=red top=plate,gold,dblue arms=armor,gold,gold legs=plate,gold,.3,gold cape=red,gold belt=red pads=gold,1.1 w=sword,gold skirt=plate,.38,gold pc=pads
+slim skin=pale hair=green,long,.34 fringe=bangs eye=green top=robe,white,gray arms=long,white legs=pants,white,0,white skirt=robe,.14,white,gold w=spear,gold pc=sash
+m helm=ninja,black,gold top=suit2,gold,black arms=bracer,black,black legs=pants,black,.40,gold skirt=tabard,.30,gold,black inner=black hood hat=none,black belt=black w=knife,steel dual eye=white
+m helm=ninja,dblue,blue top=suit2,blue,black arms=bracer,blue,dblue legs=pants,black,.40,blue skirt=tabard,.30,blue,black inner=black hood hat=none,dblue belt=black w=katana,cyan eye=sky skin=pale
+muscle hair=black,long,.05 face=headband hb=red top=bare arms=wraps,red,red legs=pants,black,.3,black ls=red skirt=tabard,.28,red,black inner=black belt=red w=bo cls=staff
+f skin=tanned hair=black,long,.22 face=mask_low mc=blue top=gown,blue,steel arms=wraps,blue,blue legs=bare,-,.60,dblue skirt=tabard,.20,blue,steel inner=dblue belt=steel w=fan,steel dual
+f skin=brownskin hair=black,braid,.34 face=mask_low mc=dgreen top=gown,green,gold arms=wraps,green,green legs=bare,-,.60,dgreen skirt=tabard,.20,green,gold inner=dgreen belt=gold w=bo,gold cls=staff
+slim skin=pale hair=brown,short fringe=bangs face=tiara gem=red top=tunic,white,gold arms=bracer,gold legs=tights,dbrown,.38,brown skirt=pleat,.38,white,gold wings=white w=bow,gold belt=brown
+f hair=hred,pony,.20 face=mask_eyes mc=dgreen top=suit2,green,dgreen arms=long,green,black legs=tights,dgreen,.45,black w=recurve,black pack=quiver,black,red belt=black pc=sleeve
+m hair=blond,short beard=goatee face=mask_eyes mc=dgreen top=leather,green,gold arms=bracer,dgreen,dgreen legs=pants,dgreen,.42,dbrown hood hat=none,green skirt=pleat,.39,green w=recurve pack=quiver,brown,green belt=brown
+m skin=tanned hair=blond,long,.08 helm=greek,bronze,gold top=cuirass,bronze,gold arms=bracer,bronze legs=bare,-,.42,bronze skirt=strips,.37,dbrown,bronze shield=round,bronze,dbrown cape=dblue w=spear hat=crest,bronze,black pc=skirt
+muscle skin=tanned hair=ginger,long,.05 face=headband hb=dred top=cuirass,brown,gold arms=bracer,gold legs=bare,-,.40,brown sandal skirt=strips,.37,brown,gold cape=blue capelen=.20 w=club belt=gold pc=skirt
+f hair=black,long,.14 fringe=bangs top=cuirass,dbrown,bronze arms=bracer,bronze legs=bare,-,.50,dbrown skirt=strips,.38,dbrown,bronze pads=bronze w=sword pack=small,steel,bronze belt=bronze
+m hair=dbrown,short top=cuirass,bronze,gold arms=bracer,bronze legs=bare,-,.42,bronze sandal skirt=strips,.37,red,bronze shield=round,silver,bronze cape=red w=gladius belt=brown pc=skirt
+muscle skin=pale hair=dbrown,bald beard=goatee face=redstripe top=bare arms=wraps,gold,- legs=bare,-,.45,dbrown skirt=strips,.34,dred,gold belt=gold w=axe wlen=1.1 pads=dbrown
+f skin=tanned hair=dbrown,braid,.14 top=cuirass,bronze,dbrown arms=bracer,bronze legs=bare,-,.42,bronze sandal skirt=strips,.37,dred,bronze cape=dred capelen=.30 w=bow pack=quiver,dbrown,gold belt=dbrown pc=skirt
+f hair=black,long,.16 fringe=back eye=blue face=tiara top=cuirass,red,gold arms=bracer,silver legs=bare,-,.55,red skirt=strips,.38,blue,gold belt=gold w=bow,gold pack=quiver,brown,gold
+m skin=tanned hair=dbrown,pony,.22 top=leather,brown,gold arms=bracer,dbrown legs=pants,dbrown,.42,black skirt=strips,.37,green,gold cape=green capelen=.34 w=bow pack=quiver,dbrown,green belt=gold pc=skirt
+slim skin=pale hair=blond,long,.18 fringe=back ears=elf eye=blue top=leather,green,silver arms=bracer,brown legs=tights,gray,.42,brown skirt=pleat,.37,dgreen,silver w=bow pack=quiver,brown,gold belt=brown strap=brown
+muscle hair=dbrown,short face=mask_eyes mc=purple top=suit2,purple,dblue arms=bracer,black,black legs=tights,dblue,.42,purple skirt=tabard,.34,purple,black inner=dblue w=recurve,black pack=quiver,black,purple belt=black
+muscle hair=blond,braid,.14 beard=full top=mail,dsteel,dbrown arms=bracer,dbrown,dbrown legs=pants,dbrown,.42,brown cape=brown,bone,tatter scarf=bone w=broad belt=dbrown skirt=pleat,.40,dbrown pc=sleeve
+muscle skin=pale hair=blond,long,.10 beard=full eye=blue top=plate,dsteel,silver arms=armor,dsteel legs=plate,dsteel,.4,black cape=red hat=winged,silver,gold w=hammer,silver belt=gold
+slim skin=pale hair=blond,long,.06 fringe=bangs beard=stubble top=leather,brown,steel arms=long,cream,brown legs=pants,gray,.42,dbrown cape=tan,-,tatter capelen=.40 w=knife dual belt=dbrown pc=sleeve
+m skin=pale hair=dbrown,braid,.16 beard=long fringe=back eye=sky top=mail,gray,dbrown arms=long,dbrown,brown legs=pants,dbrown,.42,dbrown cape=blue,bone scarf=bone w=axe shield=round,blue,brown belt=brown pc=sash
+slim skin=pale hair=brown,short fringe=bangs top=leather,black,dred arms=armor,black,dbrown legs=plate,black,.4,dbrown pads=black w=sword,orange cape=black,red capelen=.38 belt=brown pc=sleeve
+f skin=pale hair=ginger,wild,.24 top=gown,teal,gold arms=long,teal legs=pants,teal,.3,brown skirt=robe,.07,teal,gold w=bow pack=quiver,brown,dbrown belt=brown eye=sky face=freckles pc=sash
+f skin=pale hair=silver,long,.20 eye=sky top=gown,dblue,gold arms=bracer,steel,dblue legs=bare,-,.60,dblue skirt=pleat,.34,dblue,gold cape=blue,gold hood w=recurve,sky belt=gold pc=cape
+f skin=zombie hair=bone,long,.16 ears=elf eye=red top=leather,purple,steel arms=bracer,dgray,dgray legs=tights,dgray,.5,black cape=purple,gray,tatter hood pads=gray w=recurve,bone pack=quiver,dgray,purple belt=gray
+f skin=pale hair=hred,wild,.18 top=leather,brown,bone arms=wraps,blue,brown legs=pants,brown,.42,tan skirt=fur,.36,tan,blue scarf=bone w=recurve pack=quiver,brown,blue belt=brown strap=blue pc=sleeve
+f skin=pale hair=blond,long,.26 ears=elf eye=blue face=tiara gem=blue top=gown,purple,gold arms=long,white,white legs=tights,white,.3,brown skirt=robe,.06,purple,gold w=bow,gold belt=gold pads=gold
+m hair=dbrown,long,.06 beard=stubble top=leather,dgray,steel arms=long,dred,dbrown legs=pants,dbrown,.45,dbrown skirt=coat,.24,dgray,brown inner=dbrown cape=dgreen,dgray w=sword wlen=1.12 belt=brown
+armor hair=black,spiky face=patch,scar top=plate,dgray,black arms=armor,dgray,black legs=plate,dgray,.3,black cape=black,-,tatter w=slab belt=dbrown
+m skin=pale hair=silver,pony,.10 fringe=back beard=stubble eye=yellow face=scar top=mail,steel,dbrown arms=armor,dbrown,dbrown legs=pants,dbrown,.45,black pads=dsteel w=sword wlen=1.1 pack=quiver,black,steel strap=brown belt=brown pc=sleeve
+farmor skin=pale hair=blond,bun fringe=bangs eye=green top=plate,silver,blue arms=armor,silver,silver legs=plate,silver,.3,silver skirt=plate,.10,blue,gold w=broad,gold pads=silver belt=gold pc=skirt
+armor helm=knight,steel,gold hat=crest,steel,blue top=plate,steel,blue emblem=cross,blue arms=armor,steel,steel legs=plate,steel,.3,steel skirt=pleat,.37,blue,gold shield=kite,blue,steel w=lance pads=steel belt=dbrown pc=skirt
+m hair=brown,short beard=goatee top=tunic,green,brown arms=long,green,brown legs=tights,olive,.42,brown skirt=pleat,.37,green hat=pointcap,green,brown w=bow pack=quiver,brown,red belt=brown strap=brown pc=sleeve
+m skin=pale hair=silver,long,.10 face=old beard=long top=robe,gray,silver arms=long,gray legs=pants,gray,.3,dbrown skirt=robe,.06,gray hat=wizard,gray,dgray cape=dgray belt=dbrown w=staff
+f skin=pale hair=silver,twin,.20 fringe=bangs ears=elf eye=green top=gown,white,gold arms=long,white legs=tights,black,.35,brown skirt=robe,.24,white,gold cape=white,gold w=orbstaff,brown orb=red belt=gold
+f skin=pale hair=black,wild,.14 eye=purple top=gown,black,white arms=long,black,black legs=tights,black,.50,black skirt=robe,.08,black,white pads=black w=orbstaff,black orb=purple belt=silver
+f hair=hred,long,.24 face=headband hb=black eye=red top=tunic,dred,gold arms=long,orange,white legs=tights,cream,.42,dred skirt=pleat,.36,dred,gold cape=black,gold pads=black,1.2 w=orbstaff,gold belt=black
+m hair=dbrown,short beard=stubble top=robe,white,red arms=long,white,brown legs=pants,cream,.45,dbrown skirt=coat,.20,white,red inner=dred cape=white,red capelen=.38 hood w=sword belt=red buckle=steel pads=white pc=sash
+slim skin=tanned hair=black,short beard=musk face=mask_eyes mc=black lens=white top=shirt,black,black arms=long,black,black legs=pants,black,.45,black cape=black,dred hat=flat,black,dgray w=rapier belt=black pc=sash
+m hair=dbrown,long,.05 beard=goatee top=tunic,blue,silver emblem=cross,silver arms=long,cream,brown legs=pants,dbrown,.48,dbrown skirt=pleat,.37,blue,silver cape=blue,silver capelen=.34 hat=plume,dblue,white w=rapier belt=brown strap=brown pc=skirt
+child skin=fur helm=catface,fur,cream ears=cat hair=fur top=bare arms=none,fur,brown legs=tights,fur,.38,dbrown cape=black,dred capelen=.34 hat=plume,black,yellow w=rapier belt=dbrown scale=.92
+armor hair=blond,long,.10 eye=blue face=scar top=plate,steel,dblue arms=armor,steel,dsteel legs=plate,steel,.3,steel pads=steel,1.15 w=great belt=dblue skirt=pleat,.39,dblue pc=pads
+m hair=dbrown,long,.08 top=coat,dbrown,dgray arms=long,dbrown,black legs=pants,dgray,.45,dbrown skirt=coat,.10,dbrown,brown hat=wide,dbrown,black cape=black capelen=.40 w=crossbow belt=black scarf=dred pc=hatband
+f skin=pale hair=dblue,pony,.26 face=glasses gc=red top=suit2,dblue,dred arms=long,dblue,black legs=tights,dblue,.50,black cape=dred,black w=crossbow,black belt=gold pack=small,dgray,gold pads=dred
+m hair=brown,long,.06 beard=stubble top=leather,brown,gold arms=bracer,dbrown,dbrown legs=pants,cream,.45,dbrown skirt=coat,.24,dbrown,gold cape=dred,bone scarf=bone w=crossbow belt=gold strap=dbrown pc=cape
+f skin=pale hair=black,wild,.30 fringe=bangs face=specs top=suit2,black,dgray emblem=x,gold arms=long,black,white legs=tights,black,.55,black w=pistol,dred dual belt=gold tail=red
+m skin=tanned hair=black,wild,.02 top=vest,brown,white arms=none legs=pants,brown,.30,dbrown hat=goggles,olive,gold w=sling scarf=white pack=bag,tan,brown belt=white strap=tan pc=sleeve
+m skin=tanned hair=dbrown,long,.12 beard=goatee face=headband hb=red top=vest,dblue,cream arms=long,cream legs=pants,dbrown,.48,dbrown skirt=coat,.25,dblue,brown hat=tricorn,dbrown,tan w=cutlass belt=brown tail=red strap=brown pc=skirt
+m skin=tanned hair=blond,pony,.12 beard=stubble top=robe,white,dblue arms=long,white,brown legs=pants,cream,.48,dbrown skirt=coat,.24,white,blue inner=dblue hood hat=none,white w=cutlass dual belt=red strap=brown
+slim skin=pale hair=hred,pony,.24 fringe=bangs face=scar top=robe,red,white arms=long,red legs=baggy,white,0,white skirt=robe,.07,white,gray belt=white w=katana pc=sleeve
+muscle hair=green,short face=scar top=robe,dgreen,black arms=band,black legs=pants,dgreen,.40,black skirt=coat,.20,dgreen,black inner=dgreen belt=red w=katana dual pc=sash
+m skin=pale hair=dred,short eye=dred face=scar top=uniform,black,white arms=long,black legs=baggy,black,.28,white cape=green,-,checks capelen=.36 w=katana,dgray belt=white
+m skin=pale hair=black,wild,.14 face=glasses gc=orange top=coat,red,white arms=long,red,white legs=pants,black,.45,black skirt=coat,.10,red,dred inner=black hat=wide,red,dred cape=red,dred w=bigpistol dual belt=black pc=hatband
+f skin=pale hair=silver,pony,.24 eye=sky top=napoleon,dgray,dred arms=long,dgray,dbrown legs=pants,dgray,.50,dbrown skirt=coat,.24,dgray,gold inner=dred cape=dgray,gold capelen=.40 hat=tricorn,dbrown,gold w=flint dual belt=gold pc=cape
+f hair=dbrown,short top=tactical,sky,dblue arms=short,sky,black legs=pants,dblue,.35,black hat=beret,dblue,gold w=pistol belt=black pads=dblue pc=sleeve
+slim hair=dgreen,wild,.0 top=suit,dblue,yellow tie=black arms=long,dblue legs=pants,dblue,.12,black w=pistol belt=black
+f skin=pale hair=sky,twin,.50 fringe=bangs eye=pink top=bikini,black,pink arms=band,sky,pink legs=check,purple,.35,black w=bigpistol,purple orb=pink dual belt=brown strap=brown
+muscle hair=dblue,short top=jacket,blue,white arms=long,blue,brown legs=pants,tan,.45,brown w=sword belt=brown pads=blue scarf=white cape=dblue capelen=.34 pc=sleeve
+m hair=dbrown,short top=coat,brown,gray arms=long,brown,dbrown legs=check,dbrown,.12,black skirt=coat,.16,brown,dbrown cape=brown,dbrown capelen=.44 hat=deer,brown,tan w=bo,dbrown wlen=.62 cls=melee belt=- pc=hatband scarf=dgray
+slim hair=blond,tall face=glasses gc=orange top=coat,red,black arms=long,red,black legs=pants,black,.48,black skirt=coat,.07,red,dred inner=black w=revolver wlen=1.2 belt=gold pads=red
+m hair=black,long,.02 beard=stubble face=scar top=vest,dbrown,cream arms=long,cream,brown legs=pants,dblue,.42,dbrown hat=cowboy,dbrown,black w=lever belt=brown scarf=dred strap=brown pc=sleeve
+muscle hair=brown,short beard=stubble top=jacket,dblue,white arms=long,dblue legs=pants,brown,.45,black hat=cowboy,black,tan w=lever belt=dbrown strap=dbrown pc=sleeve
+f hair=brown,long,.16 top=jacket,tan,white arms=long,tan,brown legs=tights,dbrown,.45,brown skirt=pleat,.26,tan,brown hat=cowboy,tan,brown w=lever belt=brown emblem=star,gold pc=hatband
+f skin=pale hair=blond,pony,.24 fringe=bangs eye=blue face=headband hb=dgreen top=tee,black,white arms=none,-,white legs=baggy,cream,.28,dbrown w=pistol belt=brown strap=brown pack=small,brown,steel pc=sleeve
+slim hair=blond,braid,.10 fringe=bangs eye=gold top=uniform,black,white arms=long,red,white legs=pants,black,.40,black cape=red,black capelen=.30 w=spear,dgray cls=staff belt=brown skirt=coat,.34,red,dred
+m skin=pale hair=black,short fringe=bangs top=uniform,blue,silver arms=long,blue,white legs=pants,blue,.45,black skirt=coat,.34,blue,silver cape=black,white w=palm orb=orange belt=white pc=cape
+f skin=pale hair=black,bob fringe=bangs top=jacket,tan,white arms=long,tan legs=pants,white,.52,dbrown strap=brown scarf=red cape=dgreen,-,wings capelen=.42 skirt=tabard,.37,dbrown,brown inner=white w=crossbow,steel belt=brown
+f hair=black,long,.18 fringe=back face=tiara top=cuirass,dred,gold arms=bracer,steel legs=bare,-,.55,dred skirt=strips,.37,dblue,gold cape=black shield=round,bronze,gold w=sword belt=gold
+m hair=blond,short eye=blue top=jacket,brown,cream arms=long,brown,dbrown legs=pants,olive,.45,dbrown hat=goggles,dbrown,steel scarf=cream w=pistol belt=dbrown strap=dbrown pc=sleeve
+m skin=brownskin hair=black,long,.02 beard=long top=napoleon,white,dblue arms=long,white legs=pants,white,.45,black skirt=robe,.24,white,gold hat=bonehat,blue,gold w=cutlass,gold belt=gold
+m hair=brown,short beard=stubble top=jacket,dbrown,cream arms=long,dbrown legs=pants,tan,.20,dbrown hat=fedora,brown,dbrown w=revolver strap=tan pack=small,tan,brown belt=brown pc=sleeve
+f hair=brown,braid,.25 top=tank,teal arms=none,-,black legs=shorts,brown,.30,dbrown belt=dbrown w=pistol dual pack=small,brown,dbrown
+slim hair=blond,short eye=sky top=gown,white,gold arms=long,white legs=pants,white,.2,brown skirt=robe,.05,white,gold hat=keffiyeh,white,gold cape=cream,gold w=musket belt=gold
+child skin=pale hair=blond,pony,.10 fringe=bangs eye=blue top=uniform,dgreen,gray arms=long,dgreen,white legs=pants,dgreen,.45,black hat=officer,dgreen,red w=musket belt=black strap=brown pack=bag,brown,dgray scale=1.0
+muscle skin=pinkpig helm=pig,pinkpig top=coat,tan,white arms=long,tan,dbrown legs=pants,tan,.40,dbrown skirt=coat,.24,tan,brown hat=fedora,cream,dred scarf=red w=pistol belt=brown pc=hatband
+slim skin=tanned hair=black,short face=stubble beard=stubble top=napoleon,dblue,dblue arms=long,dblue legs=pants,white,.14,black hat=officer,white,gold w=pistol skirt=coat,.34,dblue,gold inner=white belt=-
+f skin=pale hair=black,pony,.24 fringe=bangs top=robe,pink,red arms=long,pink legs=baggy,dred,.2,brown skirt=robe,.08,dred,red belt=white w=katana pc=sleeve tail=red
+muscle helm=wolv,blue,blue skin=skin emblem=star,white top=suit2,blue,blue arms=long,blue,red legs=tights,blue,.42,red w=disc shield=star,red,white belt=brown hair=blond
+muscle helm=wolv,yellow,black ears=wolv top=suit2,yellow,blue arms=band,blue,blue legs=tights,yellow,.42,blue belt=red w=claws dual scale=.95
+giant skin=hred hair=black,topknot beard=goatee ears=stub eye=yellow top=bare arms=none,tan legs=pants,dgray,.35,black skirt=coat,.08,tan,brown inner=dgray cape=tan,brown w=bigpistol,steel belt=brown
+m helm=rocket,bronze,gold ears=fins top=jacket,brown,tan arms=long,brown,dbrown legs=pants,tan,.48,dbrown pack=jet,silver,bronze w=pistol belt=dbrown strap=dbrown pc=sleeve
+f skin=pale hair=dbrown,bob top=suit,dblue,white tie=red arms=long,dblue legs=tights,tan,.10,dred skirt=pleat,.26,dblue hat=fedora,red,dred w=pistol belt=brown
+muscle hair=blond,buzz beard=stubble face=scar top=jacket,brown,olive arms=long,brown,black legs=pants,olive,.40,black w=smg dual strap=brown belt=brown cls=rifle pc=sleeve
+m hair=brown,long,.02 beard=stubble face=headband hb=dblue tail=dblue top=tactical,dsteel,dgray arms=long,dsteel,black legs=pants,dsteel,.42,dgray w=rifle belt=dgray pc=sleeve
+m skin=pale hair=black,bald top=suit,black,white tie=red arms=long,black,black legs=pants,black,.12,black w=pistol,silver belt=black pc=sash wlen=1.2
+f skin=tanned hair=dred,pony,.14 top=tank,black,dgray arms=band,black,black legs=shorts,dblue,.28,dgray w=pistol,silver dual belt=brown strap=dbrown pc=sleeve
+f skin=tanned hair=blond,long,.30 face=specs top=suit,dgreen,white tie=red arms=long,dgreen,white legs=pants,dgreen,.14,dbrown w=flint cape=dgreen,gold capelen=.36 belt=dbrown pc=sleeve
+muscle skin=tanned hair=black,wild,.08 face=headband hb=red tail=red top=bare arms=wraps,black legs=pants,dgreen,.40,black w=knife strap=dgray belt=black pc=sleeve
+muscle helm=bat,dgray,white ears=bat top=suit2,gray,gray emblem=bat,black arms=long,gray,black legs=tights,gray,.45,black cape=black belt=gold w=batarang,black capelen=.10
+m helm=cat,black,silver ears=bat top=suit2,black,dgray emblem=x,silver arms=long,black,black legs=tights,black,.42,dgray w=claws dual belt=silver
+f skin=pale hair=hred,bob top=suit2,black,dgray arms=long,black,black legs=tights,black,.42,black w=pistol dual belt=red buckle=red
+slim skin=pale hair=black,long,.02 beard=full top=suit,black,white tie=black arms=long,black legs=pants,black,.12,black w=pistol wlen=1.15 belt=black
+f skin=tanned hair=brown,pony,.10 face=glasses top=tank,black,dgray arms=none,-,black legs=pants,dgray,.40,black w=shotgun strap=brown belt=black pc=sleeve
+f skin=pale hair=dbrown,wild,.02 top=shirt,tan,olive arms=short,tan,black legs=pants,olive,.40,black w=rifle belt=black strap=dbrown pack=small,dgray,yellow pc=sleeve
+muscle hair=black,buzz beard=stubble top=suit2,black,dgray emblem=skull,white arms=long,black,black legs=pants,dgray,.42,black w=rifle belt=white pc=sleeve
+m skin=pale hair=blond,short fringe=bangs eye=blue top=tactical,dblue,black arms=short,dblue,black legs=pants,dblue,.35,black w=pistol belt=black pads=dblue pc=sleeve
+f skin=pale hair=blond,bun fringe=bangs top=uniform,blue,silver arms=long,blue,white legs=pants,blue,.45,black skirt=coat,.34,blue,silver w=sniper belt=black pc=sleeve
+armor skin=pale hair=silver,long,.02 fringe=bangs face=patch top=power,dsteel,blue arms=armor,dsteel,dgray legs=plate,dsteel,.3,black w=katana,cyan belt=dred pads=steel pc=pads
+muscle skin=pale hair=blond,spiky eye=sky top=tank,dblue,black arms=none,-,dbrown legs=baggy,dblue,.35,dbrown w=buster belt=brown strap=brown pads=steel,1.1 pc=pads
+m skin=pale hair=silver,long,.50 fringe=back eye=green top=coat,black,skin arms=long,black,black legs=pants,black,.48,black skirt=coat,.10,black,silver cape=black pads=silver,1.15 w=katana wlen=1.55 cls=two belt=silver strap=dgray
+f skin=pale hair=purple,bob fringe=bangs eye=red top=jacket,dgray,purple arms=long,dgray,black legs=tights,purple,.45,black w=smg belt=black cls=rifle pc=sleeve
+m skin=pale hair=blond,short face=specs beard=stubble top=suit,white,black tie=dred arms=long,white,white legs=pants,white,.14,black skirt=coat,.14,white,gray inner=white w=bigpistol belt=- pc=sash
+slim skin=pale hair=black,short fringe=back face=glasses top=robe,black,dgray arms=long,black legs=pants,black,.42,black skirt=coat,.05,black,dgray w=pistol dual belt=black
+f skin=pale hair=black,bob fringe=back face=glasses top=suit2,black,black arms=long,black,black legs=tights,black,.45,black skirt=coat,.10,black,dgray w=pistol dual belt=steel
+m hair=black,short fringe=back beard=goatee face=glasses gc=gold top=coat,black,dgray arms=armor,dgray,black legs=pants,black,.42,black skirt=coat,.12,black,gold w=rifle belt=gold
+f skin=pale hair=green,bob face=dots top=tank,dgray,pink arms=band,dblue,black legs=pants,purple,.35,black w=pistol,purple belt=black strap=purple pc=sleeve
+f hair=brown,spiky face=glasses gc=orange top=jacket,brown,orange arms=long,brown,orange legs=tights,orange,.30,white w=ray,white dual pack=small,white,cyan belt=white emblem=core,cyan
+armor helm=visor,dgreen,gold top=power,dgreen,black arms=armor,dgreen,black legs=plate,dgreen,.3,dgreen pads=dgreen,1.15 w=rifle belt=black scale=1.05 pc=pads
+farmor helm=tvisor,red,green ears=fins top=power,orange,red arms=armor,orange,orange legs=plate,orange,.3,red pads=orange,1.5 w=cannon,green orb=yellow belt=red
+armor helm=visor,dgreen,sky skin=tanned top=power,dgreen,dbrown arms=armor,dgreen,brown legs=plate,dgreen,.35,dgray pads=dgreen w=shotgun,dgray belt=brown pc=pads
+m helm=genji,silver,green ears=fins top=power,silver,dgray arms=armor,silver,dgray legs=plate,dgray,.45,silver w=katana,green belt=green tail=dgray pack=quiver,dgray,green
+f skin=pale hair=silver,bob fringe=bangs face=blindfold top=gown,black,white arms=long,black,black legs=tights,black,.55,black skirt=pleat,.32,black,gray w=katana,white belt=white
+slim skin=pale hair=silver,short fringe=bangs face=blindfold top=uniform,black,gold arms=long,black,black legs=shorts,black,.42,black w=katana,white belt=white
+armor helm=iron,red,gold ears=disc top=power,red,gold emblem=core,cyan arms=armor,red,red legs=plate,red,.35,red pads=red w=palm dual belt=gold
+armor helm=robo,steel,black top=power,steel,dgray arms=armor,steel,black legs=plate,steel,.35,dgray pads=steel w=bigpistol belt=dgray pc=pads
+f skin=pale hair=black,bob fringe=bangs eye=brown face=paint paint=dred top=leather,purple,steel arms=armor,steel,steel legs=plate,dgray,.40,steel w=sword,sky skirt=coat,.34,purple,dgray scarf=dred belt=brown pc=sleeve
+child helm=mega,blue,sky ears=disc top=suit2,sky,blue arms=long,sky,blue legs=tights,sky,.45,blue w=cannon,blue orb=yellow belt=blue scale=1.05
+slim skin=pale hair=blond,short fringe=bangs eye=blue top=robe,black,dgray arms=long,black,black legs=pants,black,.45,black skirt=coat,.34,black,dgray w=saber,green belt=black buckle=silver pc=sleeve
+f skin=pale hair=dbrown,bun top=gown,white,silver arms=long,white legs=tights,white,.3,white skirt=robe,.05,white,silver w=ray,dgray belt=silver
+f skin=orangeskin face=marks paint=white hair=orange,bald ears=lekku eye=blue top=gown,dblue,silver arms=bracer,silver,dblue legs=tights,dgray,.45,brown skirt=tabard,.34,dblue,silver inner=dgray w=saber,white dual belt=brown
+m hair=ginger,short fringe=back beard=full top=robe,cream,tan arms=long,cream legs=pants,tan,.48,dbrown skirt=coat,.30,cream,tan inner=tan cape=brown,dbrown w=saber,sky belt=brown
+f skin=pale hair=dbrown,bun top=robe,cream,gray arms=wraps,tan legs=pants,tan,.40,brown skirt=tabard,.28,cream,gray inner=tan w=saber,blue belt=brown strap=brown pc=sleeve
+armor hair=dbrown,buzz beard=stubble face=scar top=power,dgray,black emblem=stripe,red arms=armor,dgray,black legs=plate,dgray,.35,dgray pads=dgray w=laser,dgray orb=red belt=black pc=pads
+armor skin=turian helm=turian,turian,blue ears=quills hair=turian top=power,blue,dgray arms=armor,blue,dgray legs=plate,dgray,.35,blue pads=blue w=sniper belt=dgray
+f skin=zombie hair=dred,long,.16 ears=dreads eye=yellow top=suit2,purple,dgray arms=long,purple,dgray legs=tights,dgray,.45,purple w=laser,purple orb=green pads=purple belt=purple pc=sleeve
+armor scale=1.05 hair=dbrown,short beard=goatee face=scar top=power,blue,dsteel arms=armor,blue,dsteel legs=plate,blue,.35,dsteel pads=blue,1.45 w=laser,dsteel orb=orange belt=dgray pc=pads
+armor helm=visor,white,blue top=power,white,black arms=armor,white,black legs=plate,white,.3,white pads=white w=rifle belt=black helmstripe=blue pc=pads

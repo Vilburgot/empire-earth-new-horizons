@@ -35,6 +35,7 @@ The project manual is available in both languages. Chapters record each stage on
 | Age of AI afa962e8 | [English](en/27-atualizacao-ageofai-afa962e8.md) | [Português](27-atualizacao-ageofai-afa962e8.md) |
 | Local GTA ambulance | [English](en/28-ambulancia-modelo-local.md) | [Português](28-ambulancia-modelo-local.md) |
 | Fictional characters by epoch | [English](en/29-herois-por-epoca.md) | [Português](29-herois-por-epoca.md) |
+| Modernized original units | [English](en/30-unidades-modernizadas.md) | [Português](30-unidades-modernizadas.md) |
 
 ## Guides and reference
 

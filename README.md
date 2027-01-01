@@ -12,6 +12,8 @@ The project was formerly Empire Earth Gold Customizations. Its repository is now
 
 Version **2.7.0** adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks and Archery Range. The release also updates the Age of AI base to `afa962e8`. [Character guide](docs/en/29-herois-por-epoca.md) · [Age of AI changes](docs/en/27-atualizacao-ageofai-afa962e8.md).
 
+After 2.7.0, the repository gained rebuilt models for these characters and a tool that [modernizes the original units](docs/en/30-unidades-modernizadas.md) from your own copy of the game. Installer 2.7.0 does not include either one.
+
 Changes use game databases, differential executable patches and an Age of AI extension. The installer checks files and keeps backups for updating or reversing installation.
 
 **New here? Read the [features and gameplay guide](docs/en/23-guia-de-funcoes-e-jogabilidade.md).** It explains what each feature does, where to find it, why it was added and how it changes a match, including Initiative, search radius, mining, transports and special units. [All documentation](docs/README.md), including technical and historical chapters, is available in English and Brazilian Portuguese through each page's language links.

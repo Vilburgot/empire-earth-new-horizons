@@ -2,1201 +2,2101 @@
   {
     "id": 900,
     "name": "Conan",
-    "triangles": 335,
+    "triangles": 366,
+    "vertices": 324,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908951,
-    "sha256": "682440f4d0da93618db05b8c28438d53e8f406e25f96eea4dc1648671cc0a942"
+    "bytes": 299205,
+    "sha256": "be4182d6fe998887f92409a9cc5c0ad4e8fc78b122533cc06cbb3431626c0628"
   },
   {
     "id": 901,
     "name": "Red Sonja",
-    "triangles": 379,
+    "triangles": 396,
+    "vertices": 334,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1027755,
-    "sha256": "93c1e41f8d9ada925d915b3372417a018db146334b1d0cb53ada5f7aceab89b0"
+    "bytes": 308529,
+    "sha256": "999a9cdfec942b48b51715cd4469653b9ab6c26e5648372a21e39c91bee6c81a"
   },
   {
     "id": 902,
     "name": "Spear",
-    "triangles": 339,
+    "triangles": 366,
+    "vertices": 307,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919751,
-    "sha256": "08673f1eead717e9415901e2777e4e7773e85797153b5ca828f0fcf4b415aa5c"
+    "bytes": 283973,
+    "sha256": "d238ab444a621ebfd315a48f399e55b2f67aae97ff1dd5917739c42dd1f87c7e"
   },
   {
     "id": 903,
     "name": "Ayla",
-    "triangles": 355,
+    "triangles": 392,
+    "vertices": 340,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962950,
-    "sha256": "b7302065cfb812ef0b103f50fe3e5c39731431acf3c4048f869be9945b423790"
+    "bytes": 313852,
+    "sha256": "6d3b1147a1781002a9e2ce77063559186b9bf9aee8278dde133d6863f3a836f4"
   },
   {
     "id": 904,
     "name": "Takkar",
-    "triangles": 323,
+    "triangles": 382,
+    "vertices": 336,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876552,
-    "sha256": "185a2cb3eeb0cc8998eb2591a1ea0f362c6886a97c33752d7c700ddb66ec1b75"
+    "bytes": 310150,
+    "sha256": "5038fb7881e45163e15524a96b0755974a29aea79783e376df89855b57a36474"
   },
   {
     "id": 905,
     "name": "Ka-Zar",
-    "triangles": 351,
+    "triangles": 362,
+    "vertices": 316,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952152,
-    "sha256": "b836063c359ba5c50e3cf7601116e02c032c1e279ab4b389fef7792d444d4a39"
+    "bytes": 291990,
+    "sha256": "2858679d7f4af10b45d43d375729cf9b702b4412bab44abe2593ce287f4aff1d"
   },
   {
     "id": 906,
     "name": "Shanna",
-    "triangles": 339,
+    "triangles": 366,
+    "vertices": 299,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919752,
-    "sha256": "cdb272a31db126ca4a2e2024361f723832c80aaee60811e80c00713dec635c47"
+    "bytes": 276806,
+    "sha256": "346d72146280ff5ab052fc17f6ccea356918bf45d648c5aa950e286bd7246856"
   },
   {
     "id": 907,
     "name": "Tarzan",
-    "triangles": 351,
+    "triangles": 362,
+    "vertices": 316,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952152,
-    "sha256": "99759b240f9c8779d42ded3f1875b7b61163b88381c65f5e657049da203808d2"
+    "bytes": 291990,
+    "sha256": "120e94bc02e10d74611be6e472aed298c97177a34626fd69793b656c438fb74a"
   },
   {
     "id": 908,
     "name": "Dar",
-    "triangles": 351,
+    "triangles": 366,
+    "vertices": 324,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952149,
-    "sha256": "c2e74e0b38321b0b09ca257655846ab3f79581b62831e24bad6d32e8db2b41df"
+    "bytes": 299203,
+    "sha256": "8d683d9d02947865207d5d434feb197e53e6073a849e1dc760b39b55f759abda"
   },
   {
     "id": 909,
     "name": "Korg",
-    "triangles": 347,
+    "triangles": 338,
+    "vertices": 302,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941350,
-    "sha256": "25dd8eb3ca65760a70c0b12ae69985c6f89321f117bf3a9629d5628a69818408"
+    "bytes": 279156,
+    "sha256": "51af599ea237502edacfc0234038819b810e753c0a35e07e624d60d0669bcf7c"
   },
   {
     "id": 910,
     "name": "Ashitaka",
-    "triangles": 355,
+    "triangles": 366,
+    "vertices": 324,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962954,
-    "sha256": "a074b7f4ee37d9efc9b64b08c60dfa927fa224d369aa022644dd3d8d528dec73"
+    "bytes": 299208,
+    "sha256": "6722ed509705fe1d0516835c17eddb6cff37e096037e2461d100f93f7479f8db"
   },
   {
     "id": 911,
     "name": "San",
-    "triangles": 347,
+    "triangles": 372,
+    "vertices": 307,
+    "player_color_triangles": 16,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941349,
-    "sha256": "7391bfe4d96b3aa8f8501d1e6f87e213e5c9fb2ac4582d36baf21d9465a3541a"
+    "bytes": 284043,
+    "sha256": "acb4f6c22b671b9bc29033db14f3b2e69e51be4d42b5e31eaf030b16cf4e03e6"
   },
   {
     "id": 912,
     "name": "Inuyasha",
-    "triangles": 375,
+    "triangles": 352,
+    "vertices": 305,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1016954,
-    "sha256": "a3b7dc13031711168b60cec1a79b2bdae26d4d18c54eb9f78b566037084a614c"
+    "bytes": 282016,
+    "sha256": "a6374b7d92fb1b4aa8648a2b152a888d54dca61e1a5e17a4e09fc4b3ff693580"
   },
   {
     "id": 913,
     "name": "Link",
-    "triangles": 383,
+    "triangles": 386,
+    "vertices": 341,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1038550,
-    "sha256": "88b2703056bcdd85d3d2640928e4be2d7fa9ea1148cc17bd3f88345e69207125"
+    "bytes": 314676,
+    "sha256": "86952ae65c2cf61d4859edb81c7ee38609da384ca3adae774bcbeb1a2408d866"
   },
   {
     "id": 914,
     "name": "Mowgli",
-    "triangles": 351,
+    "triangles": 362,
+    "vertices": 316,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952152,
-    "sha256": "9420bc2b673dda337ed661b3c0fc148460b408b177136e103c25864882f342e3"
+    "bytes": 291990,
+    "sha256": "f261e131fad2fbdbb061a9bd1f3c33a59ed715fdef9f69a70c69f73e55867829"
   },
   {
     "id": 915,
     "name": "Kikyo",
-    "triangles": 367,
+    "triangles": 354,
+    "vertices": 300,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995351,
-    "sha256": "65a7eb6b6d05d3dbdcf5fb0617c4cd69b425ff46826982a72f588e24891504eb"
+    "bytes": 277557,
+    "sha256": "62a540388248193b8e203c8fd7f1bf4c9f322c8ec7411c330d6652867526ef45"
   },
   {
     "id": 916,
     "name": "Katniss",
-    "triangles": 347,
+    "triangles": 342,
+    "vertices": 277,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941353,
-    "sha256": "cf87256873f25c4fc94be76a8b925308115f70e648c0204e0e7bf63da76e31d8"
+    "bytes": 256807,
+    "sha256": "656a7ed86b852a8a0c4f2da68167345a773b669b2083fb429aa31aa77df20f6f"
   },
   {
     "id": 917,
     "name": "Atreus",
-    "triangles": 331,
+    "triangles": 358,
+    "vertices": 309,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 898152,
-    "sha256": "81bfd101bb7649b56bd7801a6e6d2d912330e554d36d9aa97be2bd18450f90a7"
+    "bytes": 285670,
+    "sha256": "b97e0dad7e11c8d0155ccb28eb753edc4316c9d3cb046cff6bb7d7e5342a80a0"
   },
   {
     "id": 918,
     "name": "Revali",
-    "triangles": 335,
+    "triangles": 364,
+    "vertices": 321,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908952,
-    "sha256": "f25ff00f7fd3965641dc9964cf19e36da348f26dd50e2e5be1aa56d71f109536"
+    "bytes": 296494,
+    "sha256": "629da9e34faec56bcd20ae07377a50871d25b23042e1c5000c596111f5a5248f"
   },
   {
     "id": 919,
     "name": "Neytiri",
-    "triangles": 371,
+    "triangles": 378,
+    "vertices": 327,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006153,
-    "sha256": "8bdae5bb70b359e1c5ecfb26b5779bd228fa6653eef6a0ff0b634ab5a14daa0f"
+    "bytes": 302039,
+    "sha256": "a257580c1b4bd93bbea872e0cd62e836d075570f71cefcb311a760f711ec7dd6"
   },
   {
     "id": 920,
     "name": "Gilgamesh",
-    "triangles": 339,
+    "triangles": 387,
+    "vertices": 334,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919755,
-    "sha256": "ba7afae8a78ad3ca1253d9392d6aabc7ec67e8c7b574f321287889a3f3899cc6"
+    "bytes": 308421,
+    "sha256": "8acfd3fe0d76371c344be0ba0cdc7690b935a1760506ec0404ff62d2b3f51cfc"
   },
   {
     "id": 921,
     "name": "Enkidu",
-    "triangles": 359,
+    "triangles": 346,
+    "vertices": 314,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973752,
-    "sha256": "628a57a1f686fb51eae64cf975ef6be7036b57f774c236e91407ba6e3776610b"
+    "bytes": 290006,
+    "sha256": "5f814a0acb39979788908ba797bf7322c13c5bfe518bb7040dcddb9fce22b655"
   },
   {
     "id": 922,
     "name": "Scorpion",
-    "triangles": 403,
+    "triangles": 363,
+    "vertices": 319,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1092554,
-    "sha256": "5fa41e82e32147bbb4f46cab87eb2c4269f87c6a4196b5bc1c43f0b50698995b"
+    "bytes": 294692,
+    "sha256": "f1e7ac39fd056f1a03de3320499c96538b78ded92682404f511f707e3361df7e"
   },
   {
     "id": 923,
     "name": "Sub-Zero",
-    "triangles": 359,
+    "triangles": 363,
+    "vertices": 319,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973754,
-    "sha256": "1ce0915e9d06155b9f64d74f101f4a02b8c87fe16aea245129547ebc6052348e"
+    "bytes": 294692,
+    "sha256": "b8be9177df24a4e509eb1288bc486d026abd1dd12ae20da3c3ec1c90818387bf"
   },
   {
     "id": 924,
     "name": "Liu Kang",
-    "triangles": 343,
+    "triangles": 366,
+    "vertices": 324,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930554,
-    "sha256": "ae46513ec0cfd1b1f0cba1b8a920556b737ea983440c66044c5381a70f6eb8b3"
+    "bytes": 299208,
+    "sha256": "99025bae0d80bbfa5bd9a7682c8749b676eaf167f97ac874d40b87c97c434804"
   },
   {
     "id": 925,
     "name": "Kitana",
-    "triangles": 355,
+    "triangles": 346,
+    "vertices": 314,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962952,
-    "sha256": "7da67bbaf0ccc4b657f5a2628786886ab4cce02fd0c3d9a88ca312e57cf506c0"
+    "bytes": 290006,
+    "sha256": "9e7cb4c2c27e63fef18a14fdcb09b0993b9b27819467a5e44f35bd2c919901cb"
   },
   {
     "id": 926,
     "name": "Jade",
-    "triangles": 347,
+    "triangles": 346,
+    "vertices": 308,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941350,
-    "sha256": "edd38e676d06977adc12ac477905807d569079e64e3d9c3de395e8ab26e53ed1"
+    "bytes": 284628,
+    "sha256": "40dec51721c0921022cca3adb70406d8a0382edbb7c6f6a766025c0c4f46acb3"
   },
   {
     "id": 927,
     "name": "Pit",
-    "triangles": 353,
+    "triangles": 354,
+    "vertices": 306,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 957549,
-    "sha256": "f2ad26d3f5206b9a40c88496269231d9485196e36258b1de56cff80f394a626d"
+    "bytes": 282931,
+    "sha256": "1a20e76573f79a97ec496cd6d06431dd889e253db5156c50b9abb6898326e232"
   },
   {
     "id": 928,
     "name": "Artemis",
-    "triangles": 347,
+    "triangles": 350,
+    "vertices": 281,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941353,
-    "sha256": "c2557ea53af852ff284be92bfaaaadc1402e652397d8a3c011b8f1b6b97493c7"
+    "bytes": 260487,
+    "sha256": "9919148dcec95af4db866759c7fc0f73bb7496b8494f73e43efc91c7343b19ec"
   },
   {
     "id": 929,
     "name": "Green Arrow",
-    "triangles": 391,
+    "triangles": 371,
+    "vertices": 322,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1060157,
-    "sha256": "a799f9049f6f3d712ddd7f1fc1a0fdc76c71876e1db341bac7ac53b5e1506180"
+    "bytes": 297479,
+    "sha256": "2b50ca7bd9d8496adf610b741059db1b96f85534178d64c2f71f0fa8835a6530"
   },
   {
     "id": 930,
     "name": "Achilles",
-    "triangles": 375,
+    "triangles": 400,
+    "vertices": 333,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1016954,
-    "sha256": "66f867090ae96fd7b565e350bbf940aceaca421beb09d51d2987aa91911c7e9e"
+    "bytes": 307680,
+    "sha256": "3661a5b7a2ed2e129f1b3b440042d2eefe86b99c2602448d5f2b912bd1ef6210"
   },
   {
     "id": 931,
     "name": "Hercules",
-    "triangles": 339,
+    "triangles": 400,
+    "vertices": 321,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919754,
-    "sha256": "595e754e169faef8c8385a51e2677b60874cb02d0a35361ea774b8d20be5e16b"
+    "bytes": 296928,
+    "sha256": "8614a5b9f5f394f6bc18f202f344eb2338e88471d4ca39532b5d1da424087e60"
   },
   {
     "id": 932,
     "name": "Xena",
-    "triangles": 335,
+    "triangles": 386,
+    "vertices": 354,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908950,
-    "sha256": "e5a2fcb13e0e25a463d06c62b69cfabe4c0b9f2512216fd8f0978e0783c14445"
+    "bytes": 326324,
+    "sha256": "49f5476233cfa3f53a0378616842f98e2df80f07c369b84f0fb02fe4a73116b1"
   },
   {
     "id": 933,
     "name": "Perseus",
-    "triangles": 363,
+    "triangles": 380,
+    "vertices": 316,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 984553,
-    "sha256": "bca01d587ea37947d898d75f9c41886d24b299c787c9a72b892b65e3e115fdff"
+    "bytes": 292207,
+    "sha256": "3ec68b497f1917ea488213276df207434e01d4930a111ac2dba6cd11f0a46eb4"
   },
   {
     "id": 934,
     "name": "Kratos",
-    "triangles": 339,
+    "triangles": 358,
+    "vertices": 312,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919752,
-    "sha256": "cf52687037483986ec7233e8b458646b7a23e7e688dd8a8d8faa85d6eb8f4f54"
+    "bytes": 288358,
+    "sha256": "0b01253ee713e97bd0a09194d7c4d238f54ad66a30ee5875563536c1ab4f0204"
   },
   {
     "id": 935,
     "name": "Kassandra",
-    "triangles": 331,
+    "triangles": 390,
+    "vertices": 314,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 898155,
-    "sha256": "8914877830cf97e542fd988918ed68f129c60546149d06744d32ff4b0c21e240"
+    "bytes": 290537,
+    "sha256": "342a66cb6e9f02d1750901bd7aa480a0fc9e72f42a6ebd611e7a7d0bb9b9ba09"
   },
   {
     "id": 936,
     "name": "Wonder Woman",
-    "triangles": 371,
+    "triangles": 374,
+    "vertices": 327,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006158,
-    "sha256": "5f75fa6f71d80f60003860625f130dd8902994818a09fc9a0b518f298ffb562a"
+    "bytes": 301996,
+    "sha256": "71eeab832c0b3684467de61f1170892f006ac5b25aaa086a35cf55273267bed9"
   },
   {
     "id": 937,
     "name": "Chiron",
-    "triangles": 347,
+    "triangles": 398,
+    "vertices": 318,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941352,
-    "sha256": "d134ef14c5a3b9078233058e5efc06a3d6f5203142e3c217da0730eeab81f747"
+    "bytes": 294214,
+    "sha256": "5b5729d4e1710ee6cd36d981a49a4ae4e0e2be58276c60c54c5bc3ac9ae164ec"
   },
   {
     "id": 938,
     "name": "Legolas",
-    "triangles": 371,
+    "triangles": 378,
+    "vertices": 333,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006153,
-    "sha256": "2330ff7cbdc11329538506ac6419d0d44715df673144e1e37a7ccd35499d7674"
+    "bytes": 307415,
+    "sha256": "22f0e58285f0a9ae0798dfab0166320eaf134932bed7c1e18f70015346609b9d"
   },
   {
     "id": 939,
     "name": "Hawkeye",
-    "triangles": 355,
+    "triangles": 358,
+    "vertices": 309,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962953,
-    "sha256": "3bbe26b95a71c4abbe35f814fb5ef1ef31b03fcad2301b79d1c140e30ea99252"
+    "bytes": 285671,
+    "sha256": "1f3d900e5bd3dfb719832397c04fd1aae8a24d9629751c1cd8998752a73236ad"
   },
   {
     "id": 940,
     "name": "Beowulf",
-    "triangles": 351,
+    "triangles": 382,
+    "vertices": 319,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952153,
-    "sha256": "5cf95c064db9bf69d930a0faedfac99eebb04f9466d88079cbb0b3b6671ac792"
+    "bytes": 294919,
+    "sha256": "19dc4e6e4b06a09891b1c8e7de8baa57a6c2e0d1ff8ef9f8de1b68f6ea2d9708"
   },
   {
     "id": 941,
     "name": "Thor",
-    "triangles": 327,
+    "triangles": 376,
+    "vertices": 331,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 887350,
-    "sha256": "5c3e0ef08888252b56000ecb9ee0fd1388214c08d2da053c7c7d555c1a7f07b4"
+    "bytes": 305596,
+    "sha256": "ae2ec782c838480f312f92d8088e7b63e50f4607a6bb790d11c9b3f9fe1e0b5b"
   },
   {
     "id": 942,
     "name": "Thorfinn",
-    "triangles": 335,
+    "triangles": 350,
+    "vertices": 298,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908954,
-    "sha256": "7bcb5836eaa8a56b78dbbde5390b01b6f25fcc4f23ecad9d86e4b0fdf29b8c0d"
+    "bytes": 275720,
+    "sha256": "fd8d269a1b2933ef04a8a119074b956c0b196a1c59c2df00373fb0d3c7bceb59"
   },
   {
     "id": 943,
     "name": "Ragnar",
-    "triangles": 339,
+    "triangles": 365,
+    "vertices": 316,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919752,
-    "sha256": "2438f3f2a6ce7e96b2e3c0ea7e75cf24b5a09b07c694f7bd7eede0afbf96d3a8"
+    "bytes": 292026,
+    "sha256": "bbd683c280be6f42acdcb679f41bc8fc71c54bddb53f7ef4e357929aca9e361b"
   },
   {
     "id": 944,
     "name": "Hiccup",
-    "triangles": 335,
+    "triangles": 346,
+    "vertices": 294,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908952,
-    "sha256": "82b86b0f9031be2664da9d52966c4f7b8cfba1a1418b6797a853fa59ed117e86"
+    "bytes": 272086,
+    "sha256": "9cf0afa316a4ebce757bbd3c858d27657768fa9343cbcafcd9cbd90664d3e13f"
   },
   {
     "id": 945,
     "name": "Merida",
-    "triangles": 367,
+    "triangles": 354,
+    "vertices": 317,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995352,
-    "sha256": "30c2fd0f0881e31d3cb7f1d2306b8b37b919417dade5ddf134e123d0c2e37a1d"
+    "bytes": 292790,
+    "sha256": "0cdd6fc8a90f6b6d2f2fca30e5c3a6d3f9f1d13d81b78400ca5792b53b5cc523"
   },
   {
     "id": 946,
     "name": "Ashe",
-    "triangles": 379,
+    "triangles": 391,
+    "vertices": 322,
+    "player_color_triangles": 47,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1027750,
-    "sha256": "b2ea543558c9d50e16f3136a5539065fe77baafe5f00f0e8bc3bc6f4c05f8ff2"
+    "bytes": 297712,
+    "sha256": "6d68fd26994bcf8cf85441e279c59a8d350aa0ebd773d75f27cfc42f8fe60110"
   },
   {
     "id": 947,
     "name": "Sylvanas",
-    "triangles": 399,
+    "triangles": 405,
+    "vertices": 358,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1081754,
-    "sha256": "abc7f2bd1da03a1e13787f5cd1e047128a1a924ffb66145d3c3577e7b9eced7c"
+    "bytes": 330140,
+    "sha256": "27aad699cc92bf706cc0d27167c2780d1b400d28f422228bc327541b3a93c9af"
   },
   {
     "id": 948,
     "name": "Aloy",
-    "triangles": 347,
+    "triangles": 374,
+    "vertices": 310,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941350,
-    "sha256": "ec5d1dbe0cc04d43080e71bd99504e8619c6780a8be2165a6cd7fcbcc78ea851"
+    "bytes": 286756,
+    "sha256": "4349fc26760a19519355e542d28c349e9e8445c65f2c39f13ede8e3240994bd9"
   },
   {
     "id": 949,
     "name": "Princess Zelda",
-    "triangles": 371,
+    "triangles": 358,
+    "vertices": 326,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006160,
-    "sha256": "ab7aa74dc3dfae0c381bd861f0a8f4e16bb85d63e1ec284426cad305f76c1c7e"
+    "bytes": 300910,
+    "sha256": "f3b58505248c0783053bcf3d68b08269f44b169e000a97b38bc5d9bd8779b30f"
   },
   {
     "id": 950,
     "name": "Aragorn",
-    "triangles": 355,
+    "triangles": 382,
+    "vertices": 342,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962953,
-    "sha256": "dd206528396043dc95c03969dad706481a5a499e8c279185847cb1846b19d341"
+    "bytes": 315527,
+    "sha256": "38e2cf03b7d096fd2d1304ec7c90ae0d79ac80c480098f58e719c18d2109e03a"
   },
   {
     "id": 951,
     "name": "Guts",
-    "triangles": 339,
+    "triangles": 349,
+    "vertices": 323,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919750,
-    "sha256": "4b449256ae8372162148fc8c50431e1dcc6fe91abf7064995ecca51bee406642"
+    "bytes": 298104,
+    "sha256": "5b676b52e13bce63f2677e695a957227a0b28a05136234b728182766bc2d1871"
   },
   {
     "id": 952,
     "name": "Geralt",
-    "triangles": 351,
+    "triangles": 366,
+    "vertices": 303,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952152,
-    "sha256": "4ea97a7225cd0928f63150bb1287e7c2d033b035c8be3308c696e7e7af5db671"
+    "bytes": 280390,
+    "sha256": "61fe59e49f7741bc92c62fc2a7936c54fd7d853185feab3b4bf35c94446f9edb"
   },
   {
     "id": 953,
     "name": "Artoria",
-    "triangles": 355,
+    "triangles": 342,
+    "vertices": 285,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962953,
-    "sha256": "d37471a466809acd73193e5d213972cd1817b0f988bfee3df12717312f90d632"
+    "bytes": 263975,
+    "sha256": "2c35965a671f048fc6e555e20d474cddebf04713a2ed47716b0bbdb3adf389df"
   },
   {
     "id": 954,
     "name": "Lancelot",
-    "triangles": 375,
+    "triangles": 416,
+    "vertices": 346,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1016954,
-    "sha256": "a859ebb73e7a49a8fecb0cdec7086ddaa7eb91a355f5ef2c74bb08a82f614b95"
+    "bytes": 319520,
+    "sha256": "ead162ca6884b7e47cbaa2849f0274f802e2841637224d7a3b215cfed09884d6"
   },
   {
     "id": 955,
     "name": "Robin Hood",
-    "triangles": 351,
+    "triangles": 372,
+    "vertices": 300,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952156,
-    "sha256": "5b276ab458c22b263a622d12c40960c268c4b85cc525559c25df6bc19ce105bd"
+    "bytes": 277778,
+    "sha256": "693fa5473dc9dfd32e68ac5f9eb1e99e8019486e534e093d9943753763299666"
   },
   {
     "id": 956,
     "name": "Gandalf",
-    "triangles": 403,
+    "triangles": 411,
+    "vertices": 376,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1092553,
-    "sha256": "95a42e471f22e0829c72e5eea3285351d8157b5bf4068863febffcddf748d6c6"
+    "bytes": 346339,
+    "sha256": "05c1610e172566de881bb7d2106f780b1593a79ab3af623d1af0ba5fd1b1ccee"
   },
   {
     "id": 957,
     "name": "Frieren",
-    "triangles": 351,
+    "triangles": 402,
+    "vertices": 354,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952153,
-    "sha256": "b35112d1f051444e2a61a37f9f574efd0b634282b6b9212d4c064ba953aa13ab"
+    "bytes": 326519,
+    "sha256": "e7a52b147b60a1589807f642049a4b8e656ed791f46cd985244abbc6975e48d9"
   },
   {
     "id": 958,
     "name": "Yennefer",
-    "triangles": 359,
+    "triangles": 358,
+    "vertices": 328,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973754,
-    "sha256": "be29bb77f15722ded36435e135faf0c02250199c41aa8023ead749b5c9d64077"
+    "bytes": 302696,
+    "sha256": "01e2c4f8c4a0122d5de2230ae3c25f0042cc856e26897e274a6b2b9b28a0280f"
   },
   {
     "id": 959,
     "name": "Lina Inverse",
-    "triangles": 327,
+    "triangles": 394,
+    "vertices": 356,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 887358,
-    "sha256": "8a78f0e757419d287bcfed92f1fc3000d98a807190ec4e5a1227d5edd1aa4588"
+    "bytes": 328220,
+    "sha256": "6034490f7a1503449deb4fd0ed9983fda001be6cada00ad17c5a17aa3b1ab3a0"
   },
   {
     "id": 960,
     "name": "Ezio",
-    "triangles": 383,
+    "triangles": 389,
+    "vertices": 357,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1038550,
-    "sha256": "4ecc5687e2acc3f56bc3b626cfcab39cc2c6f3ea36b5c19917f12f370346c1ce"
+    "bytes": 329048,
+    "sha256": "7d25982a1601a3f3530dcfaaf3f546b4434ccbd3c3fd0bdd1c73b31b8d191ed1"
   },
   {
     "id": 961,
     "name": "Zorro",
-    "triangles": 407,
+    "triangles": 378,
+    "vertices": 325,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1103351,
-    "sha256": "5650d89fe24ef8a7e2186ae57de5b27669ede033e95e969f684de38ccb34368a"
+    "bytes": 300245,
+    "sha256": "ae1f794e14f266c803fc35bd8ba27f74b7c8b576bffa16167f2a6022fd8ab8e4"
   },
   {
     "id": 962,
     "name": "Musketeer Athos",
-    "triangles": 399,
+    "triangles": 434,
+    "vertices": 366,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1081761,
-    "sha256": "e480f3e96a6ba7bc4ce2e4e3ac0ace3faf9acf667709e686e713039dfd4e035f"
+    "bytes": 337663,
+    "sha256": "3ad03bb5edfd337f0d374a676193fee4ce605cfa383b480eed2bb9dca489f873"
   },
   {
     "id": 963,
     "name": "Puss in Boots",
-    "triangles": 403,
+    "triangles": 392,
+    "vertices": 345,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1092559,
-    "sha256": "d296af5101d5aeb6eec575b31c2a4dfc316416f2a6d90af4072a8db09feb7653"
+    "bytes": 318341,
+    "sha256": "b2f4a99bb0f33086a8e217d204af6836397b7302a997690e67eaa3dfcf489653"
   },
   {
     "id": 964,
     "name": "Siegfried",
-    "triangles": 335,
+    "triangles": 378,
+    "vertices": 313,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908955,
-    "sha256": "77db6d4ab1dec5d4f31613db650a9dbbbb64a365673fdb9b20e920e8d6fa4ef9"
+    "bytes": 289497,
+    "sha256": "ed71f0ddde9c15af8da799633f9e6866d3a0ef5bad061fbfa99238cdcb2f1685"
   },
   {
     "id": 965,
     "name": "Van Helsing",
-    "triangles": 383,
+    "triangles": 402,
+    "vertices": 342,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1038557,
-    "sha256": "9290b39a51ce4f9634b5f1ea9cc8952e6db3a61d6b2428148a0d5d2feefd9405"
+    "bytes": 315771,
+    "sha256": "66d68c313fdc919eaa8c6ed339256cf79a68eee4af7716bdbe3c86d1cbfd0a90"
   },
   {
     "id": 966,
     "name": "Vayne",
-    "triangles": 339,
+    "triangles": 374,
+    "vertices": 326,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919751,
-    "sha256": "9b353edd4268b2c492599c8a53175ab999795d04fd572fedac991cebee27a8e6"
+    "bytes": 301093,
+    "sha256": "edaf5fbc91b37340740a01e2815bda08ce8c5a9d96aa9425f58f874b9f137bdb"
   },
   {
     "id": 967,
     "name": "Trevor Belmont",
-    "triangles": 339,
+    "triangles": 378,
+    "vertices": 309,
+    "player_color_triangles": 16,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919760,
-    "sha256": "1bb6b2c6ec20b63760c2615c6bc809fcec35fb402de0bb7300ef4ead50afb181"
+    "bytes": 285918,
+    "sha256": "4d3f74dc102c34bd9a5e74ac16f2c19b93d4dd83c436674167e64961fd3d53d8"
   },
   {
     "id": 968,
     "name": "Bayonetta",
-    "triangles": 339,
+    "triangles": 346,
+    "vertices": 308,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919755,
-    "sha256": "04a6dc86a5a6e6b7b2dbba21a270543941614fe861f2f977992fb97f9c9656a5"
+    "bytes": 284633,
+    "sha256": "bfcd90546c08556838f7eddd23850288b35b0525f271875ee8f390f4dede1640"
   },
   {
     "id": 969,
     "name": "Usopp",
-    "triangles": 351,
+    "triangles": 332,
+    "vertices": 284,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952151,
-    "sha256": "b67d297b47b86c6e4eb42550bf683e73e91174256ab842d0303be103bfd724dd"
+    "bytes": 262957,
+    "sha256": "3e6567f11e266e6848dfda428e06243e86b265e793e96d5b149a438446d35291"
   },
   {
     "id": 970,
     "name": "Jack Sparrow",
-    "triangles": 411,
+    "triangles": 414,
+    "vertices": 340,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1114158,
-    "sha256": "67ad89b5c9ff4583214d6fbf6da6fce31bf1a5cebb82c1c885d7bb0d05a5dfe8"
+    "bytes": 314124,
+    "sha256": "5078987012a2194f3fa9d32a751ca2c3c8f663944760419c2c5e72b2a3bf19b0"
   },
   {
     "id": 971,
     "name": "Edward Kenway",
-    "triangles": 379,
+    "triangles": 387,
+    "vertices": 335,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1027759,
-    "sha256": "cb4808a59861f1212dff5d71f299543ca6177bd34f435aceaaca6e5b17e82751"
+    "bytes": 309321,
+    "sha256": "49498990c3f0b81c75770edef7f15aad3625d3ffcb5dcce942e8ffc58203a9dd"
   },
   {
     "id": 972,
     "name": "Himura Kenshin",
-    "triangles": 371,
+    "triangles": 354,
+    "vertices": 295,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006160,
-    "sha256": "e7d0df4b55d07f0273a1e3b0c66411d6e375ca6b49893971c220db46c5e1f8ac"
+    "bytes": 273086,
+    "sha256": "de0c3253995b817b521417f43e6e9bd05e77958ba9185caa4f6d320e8d8e99ff"
   },
   {
     "id": 973,
     "name": "Roronoa Zoro",
-    "triangles": 355,
+    "triangles": 338,
+    "vertices": 312,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962958,
-    "sha256": "e5b14b228dd88cf40246b2cc4b9de9dfa86d1e04ebb91c661c3f9517c82402e5"
+    "bytes": 288124,
+    "sha256": "44e1915701b646e29742bdf9a590eed4b7847266d1ecaa1fbc606482a2045dd2"
   },
   {
     "id": 974,
     "name": "Tanjiro",
-    "triangles": 339,
+    "triangles": 334,
+    "vertices": 288,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919753,
-    "sha256": "31c5e3969df23da8f5504195083e9d46a1a6ead9af0b4434beb408034cbf5d0d"
+    "bytes": 266567,
+    "sha256": "69118f3b2fe2e762ddccf511829a1758a728fbe1089490b63241a12a3a586ce3"
   },
   {
     "id": 975,
     "name": "Alucard",
-    "triangles": 371,
+    "triangles": 410,
+    "vertices": 358,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006153,
-    "sha256": "d104fb92b3751ae2dbd5c2bf99f75a788caf4a740a932dec20de9cc90d152720"
+    "bytes": 330199,
+    "sha256": "fba4b017939fb8525947eb54a9a573499d866693004a388a62870e2d115bcc52"
   },
   {
     "id": 976,
     "name": "Lady Maria",
-    "triangles": 371,
+    "triangles": 438,
+    "vertices": 360,
+    "player_color_triangles": 16,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006156,
-    "sha256": "c0e81df395b79354d8a9b2418fccd9f89051a8a90b85664e89894afe48665086"
+    "bytes": 332330,
+    "sha256": "8a7eb12370f27981afa52c419460e119960b444d95aceebd61e50a7cfdce95c9"
   },
   {
     "id": 977,
     "name": "Jill Valentine",
-    "triangles": 343,
+    "triangles": 358,
+    "vertices": 293,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930560,
-    "sha256": "2041fd4169a971dbe0bd6be8feed9799ec28ed12764ebf00b98364983a16bb88"
+    "bytes": 271342,
+    "sha256": "4fc0e7d1b6c71cc59e3924af851aca8dc427de98d3b4b017132e952b85677666"
   },
   {
     "id": 978,
     "name": "Spike Spiegel",
-    "triangles": 339,
+    "triangles": 332,
+    "vertices": 284,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919759,
-    "sha256": "978f3dbe0119bf431602921b05506552847429887237a2ceec33695b08d14d0f"
+    "bytes": 262965,
+    "sha256": "f1b5dd31a839a42c6a2676d9aea7e999ccd55a781cf53692aefb3fbffe87c24f"
   },
   {
     "id": 979,
     "name": "Jinx",
-    "triangles": 339,
+    "triangles": 354,
+    "vertices": 302,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919750,
-    "sha256": "f3e91f117db181309452acbd6d53d620c167b44bb6ec91ed05246654db9d2b8d"
+    "bytes": 279348,
+    "sha256": "78d143a9eb065706a7b53e875da0c21399404e1cfdd27d3a09cbd2916175e0ee"
   },
   {
     "id": 980,
     "name": "Jonathan Joestar",
-    "triangles": 335,
+    "triangles": 346,
+    "vertices": 294,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 908962,
-    "sha256": "016fdb5b2a18353014a00bee5b4ecab7213d41c1c32f4e32d810f795ba69b6bd"
+    "bytes": 272096,
+    "sha256": "c79fd79975bc2f3060c70ba9b1d9a3791b51e7d4d8d420fd21dcef5f79deda1d"
   },
   {
     "id": 981,
     "name": "Sherlock Holmes",
-    "triangles": 359,
+    "triangles": 362,
+    "vertices": 306,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973761,
-    "sha256": "29576e5d7f591022970b0bfac1e827bdab813ea0dd8af518dba7b9db6628ecdb"
+    "bytes": 283039,
+    "sha256": "db95559bf761b6a29966bdf83bf348bfea69d359ebe7d76dd4e783917fe07c1d"
   },
   {
     "id": 982,
     "name": "Vash",
-    "triangles": 343,
+    "triangles": 349,
+    "vertices": 327,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930550,
-    "sha256": "7712128f8216b83422b7e932fe76358090a03fefa0ab966dfe7ccbb89a10fcb7"
+    "bytes": 301688,
+    "sha256": "6afe10ea5664134c23538210269c384fdc2488da82fa687bc2de0f66b1e1c5be"
   },
   {
     "id": 983,
     "name": "John Marston",
-    "triangles": 383,
+    "triangles": 376,
+    "vertices": 313,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1038558,
-    "sha256": "5e5bbbecc2ee6f888264c5cfa5e35caa8e672edeaaa9fd176e9394b027f43bf2"
+    "bytes": 289476,
+    "sha256": "2be4eb4e61d03da0f286a3494fc1263d9022d6a617792279cd1a208cf95b1517"
   },
   {
     "id": 984,
     "name": "Arthur Morgan",
-    "triangles": 383,
+    "triangles": 360,
+    "vertices": 295,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1038559,
-    "sha256": "75fa64a2fcf37c74a55b61df11a64ba358a299ed21425c8780b9e88ef35e2806"
+    "bytes": 273157,
+    "sha256": "333f6552d46d672894c5c5b4cb868f2f0b72a982d8841fddd4ae4e2b9672b519"
   },
   {
     "id": 985,
     "name": "Annie Oakley",
-    "triangles": 367,
+    "triangles": 408,
+    "vertices": 338,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995358,
-    "sha256": "a3169324e85ecfefe25c0cc24e3629943c464c08f080936c4a7df0bacc597165"
+    "bytes": 312260,
+    "sha256": "98ef7cf40598e806e26b4ca93a56d32d6c0ad8eaffd68fffd35e01d0182a29d7"
   },
   {
     "id": 986,
     "name": "Winry",
-    "triangles": 343,
+    "triangles": 348,
+    "vertices": 290,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930551,
-    "sha256": "768e82b54a0f1e3b1047a2cd0faa9f737ee8d42a0820b28ddddb65a94b35feb5"
+    "bytes": 268525,
+    "sha256": "9703b796fbe1d5ca49f4ad1053542667e344296e3197c4197a632c06ef29423b"
   },
   {
     "id": 987,
     "name": "Edward Elric",
-    "triangles": 343,
+    "triangles": 382,
+    "vertices": 336,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930558,
-    "sha256": "f8cee73c56e8a0cbfc5c3536b41d83b90128ae8e6ff1a3ee15748d3e925d5395"
+    "bytes": 310156,
+    "sha256": "d1e3f0f8eaa42bfaa9dc152534ba0cde464d3554dc8e2a641c077233d179bf62"
   },
   {
     "id": 988,
     "name": "Roy Mustang",
-    "triangles": 327,
+    "triangles": 362,
+    "vertices": 291,
+    "player_color_triangles": 16,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 887357,
-    "sha256": "f0a52e230d4e74f056545d841686f2db84b580926787f12156d95fd538d7640e"
+    "bytes": 269595,
+    "sha256": "e986f301a0e470619c7ccf9a548287f4188406eedf044100d9681d486361ac9d"
   },
   {
     "id": 989,
     "name": "Mikasa",
-    "triangles": 339,
+    "triangles": 362,
+    "vertices": 316,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919752,
-    "sha256": "200a299bdb5db4592846eea22a08aee9bacf3d493010e2e5b07e40eb6969899e"
+    "bytes": 291990,
+    "sha256": "80e39c74d2c37618037701c4608c24bd972decbd6642ebefa5d21c40512206b2"
   },
   {
     "id": 990,
     "name": "Diana Prince",
-    "triangles": 363,
+    "triangles": 396,
+    "vertices": 359,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 984558,
-    "sha256": "9a4713af5c7c08823ab2fc9d20ee297240cbe1e98f4aed98bfe37e44ba5058bf"
+    "bytes": 330932,
+    "sha256": "45d4667fa12c33a70ea746e55653fc4b4232cce3ed5961b3c1f4ac45eefa5e14"
   },
   {
     "id": 991,
     "name": "Steve Trevor",
-    "triangles": 343,
+    "triangles": 310,
+    "vertices": 254,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930558,
-    "sha256": "e563395a623c566af307837ed0f70d0a703ab9be999a227904a9d117a77b024f"
+    "bytes": 235820,
+    "sha256": "e56fc5be6d6b2e9be3417d8d26b0ddd2ee092d6f83e4b17e1de8eb3ae8e285dc"
   },
   {
     "id": 992,
     "name": "Captain Nemo",
-    "triangles": 395,
+    "triangles": 379,
+    "vertices": 328,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1070958,
-    "sha256": "8b685eb7c8805b65a4792e23a50be62e1016b1e9a881b7ec8d9d85ac04309d5f"
+    "bytes": 302952,
+    "sha256": "0fc06f2cdfd4df57fe4b1e230c1012984f896b6c2cfdfde15b73a27880c53d3f"
   },
   {
     "id": 993,
     "name": "Indiana Jones",
-    "triangles": 367,
+    "triangles": 368,
+    "vertices": 311,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995359,
-    "sha256": "362495fa345c5034780e1995f6d85c4af15a0a49d3b59ab0744b6918a4fc0e6e"
+    "bytes": 287589,
+    "sha256": "77622bc50cc8089f6163ae42cc515ade516bc829b23779a0f1496d83ea03fbf7"
   },
   {
     "id": 994,
     "name": "Lara Croft",
-    "triangles": 339,
+    "triangles": 346,
+    "vertices": 306,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919756,
-    "sha256": "0e5ad517914bf47fdf7ac60d826de280df4fd55f46b986a9c9b44df3dd59ed8b"
+    "bytes": 282842,
+    "sha256": "eaf4d8fd143ef4620e694476dfc8f99bc70e67f9376f507bd1699a2327ecc132"
   },
   {
     "id": 995,
     "name": "Lawrence",
-    "triangles": 387,
+    "triangles": 368,
+    "vertices": 331,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1049354,
-    "sha256": "71dacf19a958078d9f1e215e3946d0b2c5bcdf1d33530e8532701d5b92763878"
+    "bytes": 305504,
+    "sha256": "336bd7116c9b93d0ad4e4d442dbf30a4638ba189fcb9ad0b3c573115874ded1d"
   },
   {
     "id": 996,
     "name": "Tanya Degurechaff",
-    "triangles": 343,
+    "triangles": 366,
+    "vertices": 308,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930563,
-    "sha256": "3225d09de53a786dc88d6a76a180d186262505b47e00067a29d06ad8f4ce46c0"
+    "bytes": 284881,
+    "sha256": "46df4e7a6293f822a6086f0503ce9de0fab992dc320a49a4a8e9bfdfa93aab6f"
   },
   {
     "id": 997,
     "name": "Porco Rosso",
-    "triangles": 367,
+    "triangles": 392,
+    "vertices": 320,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995357,
-    "sha256": "25677ebdc56bbf9e06d0b83ac98e2f5ae8d1fb5788ecf8e99017b9e7b15d4e4f"
+    "bytes": 295939,
+    "sha256": "56f2cb99d4b28e5cc0037dba82ba7e28287b49c11236803b02a618f55f698dfd"
   },
   {
     "id": 998,
     "name": "Corto Maltese",
-    "triangles": 343,
+    "triangles": 366,
+    "vertices": 312,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930559,
-    "sha256": "dacb6998e379b064df5426f0e6a8b86fcbc126f7beaaf633f4372d6020be3730"
+    "bytes": 288461,
+    "sha256": "4c070c8288e6a027dba370a21a16a56b822ae2a679588c9708ca2ab5cf5a4556"
   },
   {
     "id": 999,
     "name": "Sakura Shinguji",
-    "triangles": 371,
+    "triangles": 362,
+    "vertices": 307,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006161,
-    "sha256": "a8070c52377173b7866bf2f93bcc1073eca49e076e627a65cc55c3faed06f33c"
+    "bytes": 283935,
+    "sha256": "4d8b98fc3d01ebd849b219efc491e9b198cdee3e3c0792455b7da5be79a1bc03"
   },
   {
     "id": 1000,
     "name": "Captain America",
-    "triangles": 351,
+    "triangles": 306,
+    "vertices": 255,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952161,
-    "sha256": "d860345d12e6266fcff25e9a0ebbeab49819b003c4f1f24eb7f44d350c58176e"
+    "bytes": 236671,
+    "sha256": "6ce9d92bc85ce50d5bdf4cfa921841de091600a2e9019ccafe0af5c2055e3014"
   },
   {
     "id": 1001,
     "name": "Wolverine",
-    "triangles": 371,
+    "triangles": 304,
+    "vertices": 260,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006155,
-    "sha256": "0e95921853b26157c312115846380ae6c77893dea4c58d23da2bd6f0b244922c"
+    "bytes": 241121,
+    "sha256": "5d305584a618631738b86ba3ecbac203bd4edeb80d1c6ea2055481aaa48d4e5e"
   },
   {
     "id": 1002,
     "name": "Hellboy",
-    "triangles": 351,
+    "triangles": 370,
+    "vertices": 334,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952153,
-    "sha256": "6050a47d6fb753b4bdc97d49a87f4c7a17b9982e941fa423658028ae10337dba"
+    "bytes": 308215,
+    "sha256": "3390b8023456a2fe94e78120488e12c800fde5136d3b20a757ba280ee3910913"
   },
   {
     "id": 1003,
     "name": "The Rocketeer",
-    "triangles": 363,
+    "triangles": 310,
+    "vertices": 264,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 984559,
-    "sha256": "d5e03d8b595b61438ae92c9d3a5aa6c265430ba6d8b17967f871f5d425500eed"
+    "bytes": 244781,
+    "sha256": "0f78d785c4beb86d805ca1161d5148300fcbc103c7139c8c4569002ef0b2219d"
   },
   {
     "id": 1004,
     "name": "Peggy Carter",
-    "triangles": 367,
+    "triangles": 392,
+    "vertices": 339,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 995358,
-    "sha256": "f4c649600e8e10c4ee39f3a8b16fa264c546eafc0565a4042e0ee3dd2ddbf16d"
+    "bytes": 312964,
+    "sha256": "6e534b732d04983dea67f8e2845247f46c1bed507d6a7d7d24a6c103f5fa80fa"
   },
   {
     "id": 1005,
     "name": "B J Blazkowicz",
-    "triangles": 323,
+    "triangles": 304,
+    "vertices": 254,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876560,
-    "sha256": "5f32ae1009790307792802b62efb5118cfb9ef90b80e640307b2b5c931f44853"
+    "bytes": 235750,
+    "sha256": "1fd7221ecc02b16d7d06b938b730aaa059c1db3e37d989994591bb5d358c3e6f"
   },
   {
     "id": 1006,
     "name": "Solid Snake",
-    "triangles": 343,
+    "triangles": 340,
+    "vertices": 288,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930557,
-    "sha256": "85a37cacc86d422a5b6effc5ad76b09589b5ba2f6333d70759073d35ea3134ef"
+    "bytes": 266643,
+    "sha256": "9123079f1b9a3586774f13e6c3f9feac55101c6883544cd9656347d8a668bcec"
   },
   {
     "id": 1007,
     "name": "Agent 47",
-    "triangles": 323,
+    "triangles": 298,
+    "vertices": 250,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876554,
-    "sha256": "b4c4659de19ccd7853ab607da3bf142989440ea3e7f159d12f4f7e018b11ed42"
+    "bytes": 232088,
+    "sha256": "0c0b3e86f5c6dc88ccf302fdb7db0502acd4ec91efecf0111bf4b838446d7b8c"
   },
   {
     "id": 1008,
     "name": "Revy",
-    "triangles": 339,
+    "triangles": 346,
+    "vertices": 286,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919750,
-    "sha256": "86d378e1e995a31a3748508510d1c30375fc799b64015b6589a0caa4b86b0e52"
+    "bytes": 264916,
+    "sha256": "2e931258fbffd8a7c3e200de0b74356f4acf2fe1af6c7efb8f964094299a28c4"
   },
   {
     "id": 1009,
     "name": "Integra Hellsing",
-    "triangles": 339,
+    "triangles": 348,
+    "vertices": 294,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919762,
-    "sha256": "8f77613b1939a3f657d18897f2f47b900489ad0d9819508695eae93cf5812eb5"
+    "bytes": 272120,
+    "sha256": "a25628939eeaf6bdc4bf11f754988d48e72e9da038335d294c25131749bdabcc"
   },
   {
     "id": 1010,
     "name": "Rambo",
-    "triangles": 355,
+    "triangles": 338,
+    "vertices": 284,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962951,
-    "sha256": "9b3be5786399ecb6774b4b8caa330bd79f6a43764c5ba546b601e4e298045083"
+    "bytes": 263029,
+    "sha256": "340a9855710d2907696ae31df1f0270cc624bdf5d2c1c50451bee49de6a2a267"
   },
   {
     "id": 1011,
     "name": "Batman",
-    "triangles": 375,
+    "triangles": 318,
+    "vertices": 272,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1016952,
-    "sha256": "bd68721f82e3562c371f58a4fd280e77fdc6cfa52015cb5de3d042eb424136b3"
+    "bytes": 252038,
+    "sha256": "d37904cf66da865c5cca1f7a6709ee37259c9486c0678c3041eacfd5ea957e09"
   },
   {
     "id": 1012,
     "name": "Black Panther",
-    "triangles": 371,
+    "triangles": 306,
+    "vertices": 262,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1006159,
-    "sha256": "547cc055386db2114e99aeea0fb6c71dfea71910203b13bd55d7828107daa722"
+    "bytes": 242941,
+    "sha256": "8bca410b34dd7d868c8678131d4de9217c4e951b0e2512c964fc371e837cc744"
   },
   {
     "id": 1013,
     "name": "Black Widow",
-    "triangles": 339,
+    "triangles": 322,
+    "vertices": 278,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919757,
-    "sha256": "83570b8d22e8810b424e84ba8bce5c531f1a9888b63443ca669f83413b711872"
+    "bytes": 257467,
+    "sha256": "a2a461a2c3b0764acb16c57d9547d3f6b1c9c1d7272f0a16a2a5f6ec066ce6a3"
   },
   {
     "id": 1014,
     "name": "John Wick",
-    "triangles": 355,
+    "triangles": 332,
+    "vertices": 284,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962955,
-    "sha256": "b0cf510829342d6df257a75a733bb4a95c269aadad26b8c3425d7859bcbc806a"
+    "bytes": 262961,
+    "sha256": "61c2df9a43502d5eb31a7e3bb3b50719ef4a97d39a0dad110650dde7913e01a4"
   },
   {
     "id": 1015,
     "name": "Sarah Connor",
-    "triangles": 323,
+    "triangles": 340,
+    "vertices": 274,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876558,
-    "sha256": "f55a32fa44e6b668f01bb69b5e1ba38fba4446715d6522041219da3f2822bdb8"
+    "bytes": 254100,
+    "sha256": "d8a76de2df644762d2de7fddfa629f641425a7729707903e0d7d3f378114a5d3"
   },
   {
     "id": 1016,
     "name": "Ellen Ripley",
-    "triangles": 339,
+    "triangles": 340,
+    "vertices": 292,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919758,
-    "sha256": "7562c28ccfcca93dc09f789f282aec9016f75f288e93f77ce63c9f3ff8b3806c"
+    "bytes": 270228,
+    "sha256": "b0ab3837d5cd8e9a1b775891924ff1738fac1768dd1cbec25fb1f954e92359c1"
   },
   {
     "id": 1017,
     "name": "Punisher",
-    "triangles": 323,
+    "triangles": 298,
+    "vertices": 242,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876554,
-    "sha256": "22d08290e87533823bea6f20801834d4f625300f0526e8d58450de1bebf783fb"
+    "bytes": 224920,
+    "sha256": "dc07081228f4448e1ca3f8a28a478f49cd6187365e00bb33587f72e9de8b2106"
   },
   {
     "id": 1018,
     "name": "Leon Kennedy",
-    "triangles": 339,
+    "triangles": 328,
+    "vertices": 272,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919758,
-    "sha256": "1c879809212d9eff2d8a46d54f837d176c767ae82ae15397277a85a3da61d25c"
+    "bytes": 252164,
+    "sha256": "cfc6bdeeee14e8c1b2a06371ef9856ae7ae72cd209cd7b3c4f69c2aac08bae5b"
   },
   {
     "id": 1019,
     "name": "Riza Hawkeye",
-    "triangles": 339,
+    "triangles": 364,
+    "vertices": 297,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919758,
-    "sha256": "fa53cce245848a7f2bc573b50c2bdedfa8b4bb40239aa612a3e0d9854203d9e0"
+    "bytes": 274996,
+    "sha256": "4235868af349ba9699f843027ea3c77898d6b49fe4e9587ea3728b2497bcf4fa"
   },
   {
     "id": 1020,
     "name": "Raiden",
-    "triangles": 351,
+    "triangles": 346,
+    "vertices": 286,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952152,
-    "sha256": "2a2a0553710e423c284b085c22a29fcea7376f916531851169a0ec50b196793d"
+    "bytes": 264918,
+    "sha256": "78386c28f8bf20c9b98e7298cee14a21df279b813bc5a2d20b5738c41ec24e67"
   },
   {
     "id": 1021,
     "name": "Cloud Strife",
-    "triangles": 351,
+    "triangles": 345,
+    "vertices": 303,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952158,
-    "sha256": "b431035d0275e4f2fbd3bfd977858182a2991a9f04cc58b0572da7d5f2c252d8"
+    "bytes": 280144,
+    "sha256": "06cc68f72c93ce3e37d86e22915406ef822b95090fddb03ed1fdd932298f31b6"
   },
   {
     "id": 1022,
     "name": "Sephiroth",
-    "triangles": 355,
+    "triangles": 374,
+    "vertices": 346,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962955,
-    "sha256": "4b5fa7317fc623588dfa6f5d3f0eb19a0e8bcb5fe67de46272043e95f0a1cdd3"
+    "bytes": 319017,
+    "sha256": "f6e2ecb349f51127bf3f0d3706f932ff5b0c2349f7b1a3751d6d514eb03d8cdf"
   },
   {
     "id": 1023,
     "name": "Motoko Kusanagi",
-    "triangles": 339,
+    "triangles": 316,
+    "vertices": 258,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919761,
-    "sha256": "e8b8373dbe4b1d67757252d6f0ee4070d52f16ec9dc147179e891796246eb312"
+    "bytes": 239479,
+    "sha256": "671455eec33e9ad3f4973c7a2199acb06cbe3ebc1f70ccf06ddc7a8674229503"
   },
   {
     "id": 1024,
     "name": "Major",
-    "triangles": 327,
+    "triangles": 328,
+    "vertices": 292,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 887351,
-    "sha256": "1873d89ce368a218be6cb7b50926db97579a4b478ccb1be6272f7aca70669fb2"
+    "bytes": 270077,
+    "sha256": "14c8fb5adc52911ea40e308dbe9a6de11f27d329708adf5b282b9d995c996b5f"
   },
   {
     "id": 1025,
     "name": "Neo",
-    "triangles": 327,
+    "triangles": 334,
+    "vertices": 304,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 887349,
-    "sha256": "2a5873fd2613efa11d685ba2cd8e19717134ea5b4d740be0839686fdfbd828f0"
+    "bytes": 280899,
+    "sha256": "e76f7597b6143cddc12e43c3623720676bc13c47e2e3e574f09799505570b66f"
   },
   {
     "id": 1026,
     "name": "Trinity",
-    "triangles": 339,
+    "triangles": 334,
+    "vertices": 304,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919753,
-    "sha256": "3bfcb49096cf46bc96524d8ffae5faaedfcfea16afe570434b6ddf0ec873d08c"
+    "bytes": 280903,
+    "sha256": "a348a767826d55a944e9937a2fd03e7ab7e92ca6a312a912c2bcad7ff4682638"
   },
   {
     "id": 1027,
     "name": "Adam Jensen",
-    "triangles": 343,
+    "triangles": 328,
+    "vertices": 292,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930557,
-    "sha256": "5d27f775dd2dc2520f5916abec600a632c6fa1a733e712ecd72512c6dfa30281"
+    "bytes": 270083,
+    "sha256": "a3678f582f5c0222475e3e9fd3e82b864aa4a8d3b922710016e77e4cd995a43b"
   },
   {
     "id": 1028,
     "name": "Judy Alvarez",
-    "triangles": 339,
+    "triangles": 316,
+    "vertices": 258,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919758,
-    "sha256": "82e3fb4071918fdd0ebf945b3ca3c780bc3eab66f7f915b701b36bf3f9994dc2"
+    "bytes": 239476,
+    "sha256": "bd3ee8397a9c923eb8ee3d9fc90b62cf1083bd0f50b2ae37d1bd4a30d1044617"
   },
   {
     "id": 1029,
     "name": "Tracer",
-    "triangles": 339,
+    "triangles": 345,
+    "vertices": 329,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919752,
-    "sha256": "6894e81d03f5030b6f23d187988eb223e85598df300ef226d9ad57246942bfb4"
+    "bytes": 303434,
+    "sha256": "099a15ea1270a20ff327a806295d992d962855b987ae79deeb5e715dea754389"
   },
   {
     "id": 1030,
     "name": "Master Chief",
-    "triangles": 347,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941358,
-    "sha256": "1fa4996643cd4ce14c586806e7c1032438ad2a8651cb5cba1a295013ef643b7f"
+    "bytes": 244996,
+    "sha256": "f1e9e0402f356ccb38ed92b37c6702a94c7780836eb49857fc73188fd441173d"
   },
   {
     "id": 1031,
     "name": "Samus Aran",
-    "triangles": 347,
+    "triangles": 356,
+    "vertices": 299,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941356,
-    "sha256": "f78f2bbc1f1ac98ce2cb86fc4ecb634ff81ecc75e6ff516371c1dedd4c08d4e6"
+    "bytes": 276690,
+    "sha256": "e411987f04a2362d026da8aaa9c448cba3b791a37377abd7d0492c3002e35c23"
   },
   {
     "id": 1032,
     "name": "Doom Slayer",
-    "triangles": 347,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941357,
-    "sha256": "21156b28fff89e548bc20c2216cb2d835e781c7856070531953286b972e1b797"
+    "bytes": 244995,
+    "sha256": "546acf4d0ab1d9f5b8cbd4812655946ea6a87fa3715c348461dd4e5bbb95d210"
   },
   {
     "id": 1033,
     "name": "Genji",
-    "triangles": 359,
+    "triangles": 324,
+    "vertices": 283,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973751,
-    "sha256": "982d0a2ac12d3fff48c8d7c06ab298c9caee525811b100320dfae3dd623358fd"
+    "bytes": 261965,
+    "sha256": "0a6a2a97dacb917de6099847fff4e3dace4e788c8b5e9ea021bf8211bc6b277f"
   },
   {
     "id": 1034,
     "name": "2B",
-    "triangles": 379,
+    "triangles": 350,
+    "vertices": 306,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 1027748,
-    "sha256": "f422d6f0bcef893aa4ef403d1f025a2140ff9586dab6183cebf0a18f64e88b8a"
+    "bytes": 282882,
+    "sha256": "892d59d5c5f13995e5b486ea0cd3af38055e564b41157b9bf96074c56f8fb526"
   },
   {
     "id": 1035,
     "name": "9S",
-    "triangles": 359,
+    "triangles": 318,
+    "vertices": 270,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973748,
-    "sha256": "68dcbb3fb06a8fec53a1e58f8c7e471e80b3c4aca2768f356f6369cd3c75aec0"
+    "bytes": 250242,
+    "sha256": "f02e5d2ebb5594b168baca2dd783da81a6922a013084c2ba90b5e47e4a0d879c"
   },
   {
     "id": 1036,
     "name": "Iron Man",
-    "triangles": 347,
+    "triangles": 362,
+    "vertices": 308,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941354,
-    "sha256": "be176090bdf966eef6ac94cf94a5df4c9db30d43fdcd46339f0f25fea4ff468d"
+    "bytes": 284824,
+    "sha256": "f43c7c256d6b7d86011fbbe72055387693789f9d45625f40f85dfbc801c2065c"
   },
   {
     "id": 1037,
     "name": "RoboCop",
-    "triangles": 347,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941353,
-    "sha256": "39630b62f9aa9a2731d2ac726e4c4031778f18f0575864b726514ff25a2f35c3"
+    "bytes": 244991,
+    "sha256": "bb7d4b99ba3e635e0b71490b85b301215172823390608a5e72d644fc0fecc870"
   },
   {
     "id": 1038,
     "name": "Alita",
-    "triangles": 351,
+    "triangles": 350,
+    "vertices": 289,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952151,
-    "sha256": "3c6582d2cbf0e3655a9dd448f5a1c2f945509108e6ff0eb57ebabf890f2274fa"
+    "bytes": 267653,
+    "sha256": "94ab701dc1f6a34da6e84f453e1382dbec7ef3820f622e9f43f8857a4e1dfc42"
   },
   {
     "id": 1039,
     "name": "Mega Man",
-    "triangles": 347,
+    "triangles": 354,
+    "vertices": 287,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941354,
-    "sha256": "d6cacabe35cb47161ee4e66252d571d2c67af0f8f83cfef30ab2cf01204b0735"
+    "bytes": 265912,
+    "sha256": "41bf8b3a7ba0cfd3950d7ddda1a4523f5ed47c5509e366f4871f871b7ba6c524"
   },
   {
     "id": 1040,
     "name": "Luke Skywalker",
-    "triangles": 351,
+    "triangles": 350,
+    "vertices": 289,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 952160,
-    "sha256": "e704e063be0b0393a88f0b9e49f4edc6ba680fd432d4a949d26c461169975ca2"
+    "bytes": 267662,
+    "sha256": "504a10b3131485a6a3bb6e9b5248a48eac7e0730c2b8355d0a2886dd6f11a361"
   },
   {
     "id": 1041,
     "name": "Leia Organa",
-    "triangles": 343,
+    "triangles": 344,
+    "vertices": 304,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 930557,
-    "sha256": "d4974b165cc03f5bd26bbacb0fdb9cb721a9286e4ea721dfba8a336012b8b982"
+    "bytes": 281027,
+    "sha256": "8f87b2de25f733c296a0b5403786de8bc47ab67d59c690be55744ebf806a6cf0"
   },
   {
     "id": 1042,
     "name": "Ahsoka Tano",
-    "triangles": 359,
+    "triangles": 388,
+    "vertices": 338,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 973757,
-    "sha256": "385baf6ecc0e975d666b248e577f2d94c701aeef2d7860216619c852c5c30680"
+    "bytes": 312019,
+    "sha256": "87b5318807063989a54acd512872162bdf5b7f4597c3b1885bdeae3f61d31b1a"
   },
   {
     "id": 1043,
     "name": "Obi-Wan Kenobi",
-    "triangles": 355,
+    "triangles": 366,
+    "vertices": 324,
+    "player_color_triangles": 28,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962960,
-    "sha256": "6c8cab6f36dc42d4e895564a08977d9d6783afd921525cc09c81bb42857cfbf4"
+    "bytes": 299214,
+    "sha256": "a4e576a56f6f78dc79cdfa62099d710c77d791f5a31bdc117e59953e2c8630e0"
   },
   {
     "id": 1044,
     "name": "Rey",
-    "triangles": 355,
+    "triangles": 366,
+    "vertices": 301,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 962949,
-    "sha256": "b6dcf39bac2561e1c2f13d0e4e3322377425aad3038e0f17dbe08bdfe7a505f1"
+    "bytes": 278595,
+    "sha256": "e391c2ef76066b0a58955825c253f52f151324b24b320d547ed6ae5d4bb180e2"
   },
   {
     "id": 1045,
     "name": "Commander Shepard",
-    "triangles": 323,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 876563,
-    "sha256": "e3f2d74d4be347593f4afcd8192ed1b3c2f0605a1ffa248d363ad27e5140a711"
+    "bytes": 245001,
+    "sha256": "98addbe7a9a901c8f94a7dacc7a46f2afc7f346d037f88ebb6805263ded08e3f"
   },
   {
     "id": 1046,
     "name": "Garrus Vakarian",
-    "triangles": 347,
+    "triangles": 336,
+    "vertices": 290,
+    "player_color_triangles": 12,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941361,
-    "sha256": "795e4e9dadc7c8cbd89b8060be4eb73a96aa91ff3558b798ae690c05fd1b199b"
+    "bytes": 268391,
+    "sha256": "39f56f68b049a88eccf9f71bd83855962f58a30ed7fd942702642c2903719e8e"
   },
   {
     "id": 1047,
     "name": "Sarah Kerrigan",
-    "triangles": 347,
+    "triangles": 365,
+    "vertices": 318,
+    "player_color_triangles": 32,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941360,
-    "sha256": "fa05bcdf5bc1e15573e0045e9eaf8756f0ddd1c1dfe49dd89110402ed899a0a3"
+    "bytes": 293826,
+    "sha256": "0c55131fbda667d3f67bc68d1c5ee29d4d72d64423a58ea9899518db8af6e6a2"
   },
   {
     "id": 1048,
     "name": "Jim Raynor",
-    "triangles": 339,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 919756,
-    "sha256": "c4118e68078675cb30d489d06cdd6c6ced72d1268c98b056fb73cf94b6fcb92c"
+    "bytes": 244994,
+    "sha256": "fb951b68c947976d1f44897d8b99aac0d0a48b27f562f48bbd24e8a1e730e3f6"
   },
   {
     "id": 1049,
     "name": "Spike Spartan",
-    "triangles": 347,
+    "triangles": 328,
+    "vertices": 264,
+    "player_color_triangles": 30,
+    "texture": [
+      128,
+      128
+    ],
     "frames": 28,
-    "bytes": 941359,
-    "sha256": "bbcef8629daad3756ee14ec7104cf99dd31b8ac2d7abb8b9bd8044348c8f87a5"
+    "bytes": 244997,
+    "sha256": "48fe5dc5843015a0b536a522116405cc2c5e5da551e5fbbd34957dd582cf6c1b"
   }
 ]

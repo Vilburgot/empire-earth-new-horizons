@@ -1,0 +1,22 @@
+{
+ "passed": true,
+ "game": "aoc",
+ "types": 151,
+ "loaded": 149,
+ "models": 103,
+ "not_spawned": [
+  [
+   "men_engineer_10",
+   "x10 Engineer"
+  ],
+  [
+   "men_richthofen_10",
+   "x10 Richthofen"
+  ]
+ ],
+ "no_model": [],
+ "moved": 127,
+ "lost_after_reload": [],
+ "no_model_after_reload": [],
+ "seconds": 51
+}

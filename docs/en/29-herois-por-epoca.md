@@ -20,9 +20,9 @@ Profiles use native melee, projectile or firearm combat rules. They add no invul
 
 ## Models, skins and icons
 
-All 150 models were built procedurally for this project, with catalog-defined clothing, hair, helmets, capes, shields and weapons. These simplified interpretations contain **323–411 triangles**. The original models inspected contain 173 triangles for Marine, 218 for Rock Thrower and 244 for Clubman. The new roster has more geometry than those examples while staying in the hundreds of triangles per unit.
+All 150 models were rebuilt after version 2.7.0 to match the look of Empire Earth units. They have between **298 and 438 triangles** (median 362). The original on-foot units measured range from 150 to 245, and mounted heroes from about 340 to 400. The extra geometry went into hair, capes, hats, skirts and weapons. Textures are painted at 128×128, against 64×64 for most originals, with shadows, folds and wear drawn in. Part of each character's clothing takes the player color.
 
-Each model has 28 animation frames, firing and impact attachment points, its own SST texture and a recruitment icon rendered from its geometry. Icons use bust portraits to make characters easier to identify in small buttons. The generator and catalog allow appearance changes without rebuilding the roster by hand. The preview shows the visual direction; appearance also needs assessment through the normal game camera.
+Each model has 28 animation frames covering idle, walking, attacking and dying. The attack pose depends on the weapon, with its own firing and impact points. The recruitment icon is a waist-up portrait of the model itself. Original units have ten levels of detail; each character uses a single model at every distance. Each one is described by a line in [looks.txt](../../assets/heroes/looks.txt); to change an appearance, edit the line and run the generator. Installer 2.7.0 still contains the earlier models.
 
 ![Character roster by epoch](../../assets/heroes/roster-preview.png)
 

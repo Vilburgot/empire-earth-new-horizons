@@ -202,6 +202,10 @@
       "pt": "docs/29-herois-por-epoca.md"
     },
     {
+      "en": "docs/en/30-unidades-modernizadas.md",
+      "pt": "docs/30-unidades-modernizadas.md"
+    },
+    {
       "en": "archive/source/new-horizons-afa962e8/README.en.md",
       "pt": "archive/source/new-horizons-afa962e8/README.md"
     },
@@ -237,5 +241,5 @@
     "setup/licenses/Tcl-license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
     "setup/licenses/Tk-license.terms": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
   },
-  "chapter_count": 29
+  "chapter_count": 30
 }

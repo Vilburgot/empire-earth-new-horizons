@@ -20,9 +20,9 @@ Os perfis usam as regras nativas de combate corpo a corpo, projéteis ou armas d
 
 ## Modelos, skins e ícones
 
-Os 150 modelos foram construídos proceduralmente para este projeto, com roupas, cabelo, capacetes, capas, escudos e armas definidos no catálogo. São interpretações simplificadas, entre **323 e 411 triângulos**. Para comparação, os modelos originais analisados têm 173 triângulos no Marine, 218 no Rock Thrower e 244 no Clubman. O elenco novo tem mais geometria que esses exemplos, mantendo centenas de triângulos por unidade.
+Os 150 modelos foram refeitos depois da versão 2.7.0 para acompanhar o visual das unidades do Empire Earth. Têm entre **298 e 438 triângulos** (mediana de 362). As unidades a pé originais medidas ficam entre 150 e 245, e os heróis montados, perto de 340 a 400. A geometria extra foi para cabelo, capas, chapéus, saias e armas. A textura é pintada em 128×128, contra 64×64 na maioria das originais, com sombra, dobras e desgaste desenhados nela. Uma parte da roupa de cada personagem recebe a cor do jogador.
 
-Cada modelo tem 28 quadros de animação, pontos de disparo e impacto, textura própria em SST e ícone de recrutamento renderizado a partir da geometria. Os ícones usam retratos de busto para facilitar a identificação nos botões pequenos. O gerador e o catálogo permitem ajustar a aparência sem reconstruir o elenco manualmente. O preview mostra a direção visual; a aparência deve ser avaliada também na câmera normal do jogo.
+Cada modelo tem 28 quadros de animação: parado, andando, atacando e morrendo. A pose de ataque depende da arma, e há pontos próprios de disparo e impacto. O ícone de recrutamento é um retrato do próprio modelo, da cintura para cima. Diferentemente das unidades originais, que têm dez níveis de detalhe, cada personagem usa um só modelo em qualquer distância. A descrição de cada um ocupa uma linha de [looks.txt](../assets/heroes/looks.txt); para mudar a aparência, edite a linha e rode o gerador. O instalador 2.7.0 ainda traz os modelos anteriores.
 
 ![Elenco de personagens por época](../assets/heroes/roster-preview.png)
 

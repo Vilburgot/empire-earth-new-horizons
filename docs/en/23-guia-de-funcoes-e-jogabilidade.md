@@ -116,6 +116,8 @@ The game remains **32-bit**. Large Address Aware permits up to **4 GiB virtual a
 
 The development installation has advanced to [Age of AI afa962e8](27-atualizacao-ageofai-afa962e8.md), preserving preferences and earlier features. The [ambulance converted from the local GTA installation](28-ambulancia-modelo-local.md) changes appearance while retaining medical behavior; its derived assets stay outside public packages. The [fictional-character roster](29-herois-por-epoca.md) is also installed locally, with ten characters per epoch and recruitment through normal buildings. Installer 2.7.0 includes the Age of AI update and the roster, along with the project’s original ambulance models.
 
+The game's on-foot and mounted units can receive [rounder models and larger textures](30-unidades-modernizadas.md), generated on your computer. This visual change is optional and does not affect costs, stats or rules.
+
 The [complete installer](../../INSTALL.md) handles compatible vanilla games or direct updates from supported managed releases. Updates are manual GitHub downloads. The package includes backups, rollback, recovery and uninstall, but not the original game. Current compatibility requires 64-bit Windows and manifest-recognized English GOG files.
 
 For technical rules and results, see [Initiative and Search Range](21-initiative-search-range.md), [mining and recovery](17-mineracao-animada-e-recuperacao.md), [transports](04-transportes.md), [Elite Units Department](05-elite-units-department.md) and [circular interface/tests](22-controles-circulares-locais.md). The [changelog](../../CHANGELOG.md) records when each change entered the project.

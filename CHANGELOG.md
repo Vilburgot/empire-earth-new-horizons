@@ -4,6 +4,11 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## After 2.7.0 (in the repository, no new installer)
+
+- Rebuilds the models, textures and icons of the 150 epoch characters to match the original units: the game's proportions, clothing in the player color, painted shadows and weapon-specific poses. Costs, stats and recruitment buildings stay the same. [Models, skins and icons](docs/en/29-herois-por-epoca.md#models-skins-and-icons).
+- Adds a tool that modernizes the original on-foot and mounted units with more triangles and 256×256 textures, generated from your copy of the game, with a backup and an undo option. [How to use it](docs/en/30-unidades-modernizadas.md).
+
 ## 2.7.0
 
 - Adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks or Archery Range during their listed epoch. [Character guide](docs/en/29-herois-por-epoca.md).

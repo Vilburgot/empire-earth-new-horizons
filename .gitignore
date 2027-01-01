@@ -31,3 +31,9 @@ Thumbs.db
 !assets/ui/citizen-initiative/*.sst
 !assets/ambulance/*.sst
 !assets/heroes/generated/*.sst
+
+# Generated from the player's own copy of the game; never publish
+modernized-units/
+men_*.cem
+men_*.sst
+men_*.tga

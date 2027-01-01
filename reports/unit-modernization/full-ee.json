@@ -1,0 +1,22 @@
+{
+ "passed": true,
+ "game": "ee",
+ "types": 122,
+ "loaded": 120,
+ "models": 94,
+ "not_spawned": [
+  [
+   "men_engineer_10",
+   "x10 Engineer"
+  ],
+  [
+   "men_richthofen_10",
+   "x10 Richthofen"
+  ]
+ ],
+ "no_model": [],
+ "moved": 105,
+ "lost_after_reload": [],
+ "no_model_after_reload": [],
+ "seconds": 55
+}

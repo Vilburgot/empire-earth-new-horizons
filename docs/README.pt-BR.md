@@ -35,6 +35,7 @@ O manual está disponível nos dois idiomas. Os capítulos registram as etapas n
 | Age of AI afa962e8 | [English](en/27-atualizacao-ageofai-afa962e8.md) | [Português](27-atualizacao-ageofai-afa962e8.md) |
 | Ambulância local do GTA | [English](en/28-ambulancia-modelo-local.md) | [Português](28-ambulancia-modelo-local.md) |
 | Personagens de ficção por época | [English](en/29-herois-por-epoca.md) | [Português](29-herois-por-epoca.md) |
+| Unidades originais modernizadas | [English](en/30-unidades-modernizadas.md) | [Português](30-unidades-modernizadas.md) |
 
 ## Guias e referências
 

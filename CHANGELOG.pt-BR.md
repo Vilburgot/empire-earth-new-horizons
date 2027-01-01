@@ -4,6 +4,11 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## Depois da 2.7.0 (no repositório, sem instalador novo)
+
+- Refaz os modelos, as texturas e os ícones dos 150 personagens por época para acompanhar o visual das unidades originais: proporções do jogo, roupa na cor do jogador, sombra pintada e poses conforme a arma. Custos, atributos e locais de recrutamento não mudam. [Modelos, skins e ícones](docs/29-herois-por-epoca.md#modelos-skins-e-ícones).
+- Acrescenta uma ferramenta que moderniza as unidades a pé e montadas originais: mais triângulos e texturas de 256×256, geradas a partir da sua cópia do jogo, com backup e opção de desfazer. [Como usar](docs/30-unidades-modernizadas.md).
+
 ## 2.7.0
 
 - Acrescenta dez personagens recrutáveis por época, somando 140 no Empire Earth e 150 no Art of Conquest. Recrute-os no Barracks ou no Archery Range durante a época indicada. [Guia dos personagens](docs/29-herois-por-epoca.md).
