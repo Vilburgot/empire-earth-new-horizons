@@ -1,0 +1,151 @@
+# Catalog order. Character name | signature image | personal stake | preferred tactic
+Conan|the northern steppes|my freedom|cut through their line
+Red Sonja|a sword bright as dawn|the oath I made alone|meet their champion head on
+Spear|the tracks beside the river|the family I lost|strike from the tall grass
+Ayla|the great hunt|my village|lead the charge myself
+Takkar|the valleys of Oros|the Wenja|follow their tracks upstream
+Ka-Zar|the Savage Land|Zabu and the jungle|circle through the canopy
+Shanna|fresh prints in the undergrowth|the creatures of this valley|keep the fight away from their nests
+Tarzan|the trees above us|my family in the jungle|swing around their flank
+Dar|wings over the dunes|the beasts who walk with me|send my eyes ahead
+Korg|a path through the rubble|my friends from the arena|get everyone out together
+Ashitaka|the trail from Iron Town|peace between the forest and the town|stand between both sides
+San|the wolf trail|the forest that raised me|attack before they reach the trees
+Inuyasha|the scent of a demon|the people waiting for me|split the path with one swing
+Link|the road to Hyrule|the people behind those walls|find an opening behind their shield
+Mowgli|the old water trail|my wolf brothers|move where the jungle hides us
+Kikyo|a purification arrow|the souls still wandering|aim for the heart of the curse
+Katniss|a snare at the edge of the woods|Prim back in District Twelve|take a covered shot
+Atreus|the runes on the rock|the people my father trusts|read the trail before moving
+Revali|the wind over the ridges|my Rito village|take the high ground
+Neytiri|the forest of Pandora|my clan|strike from the branches
+Gilgamesh|the gates of Uruk|the memory of Enkidu|make them face a king
+Enkidu|the grass outside Uruk|my brother in arms|hold them while you advance
+Scorpion|the ash of my clan|those I could not save|pull their leader out of cover
+Sub-Zero|ice along the blade|the honor of the Lin Kuei|stop the front rank cold
+Liu Kang|the temple courtyard|the realm I protect|let them spend the first blow
+Kitana|the royal fans|the freedom of Edenia|cut across their guard
+Jade|the palace shadows|the princess and my word|keep them at staff length
+Pit|the skies above Angel Land|the people Palutena watches over|cover the advance from above
+Artemis|the moonlit hunting path|the wild places|track the one who strays
+Green Arrow|a line through the rooftops|people who have no one in their corner|pin their weapons from range
+Achilles|the ships off Troy|the honor of my companions|drive straight at their strongest fighter
+Hercules|the tracks of a beast|the people caught in my labors|clear the stones from the path
+Xena|the road past Amphipolis|people who deserve a second chance|draw the danger toward me
+Perseus|a shield bright as a mirror|those turned to stone|approach where they cannot meet my eyes
+Kratos|the ruins of Sparta|the family I could not protect|break their formation in one blow
+Kassandra|the cliffs above the Aegean|the family I am looking for|take the route the guards forgot
+Wonder Woman|the shores of Themyscira|the lives on both sides|hold my shield over the wounded
+Chiron|the slopes of Pelion|the students who followed me|mark the target and let the others shoot
+Legolas|a trail through the Greenwood|the company I travel with|shoot from beyond their reach
+Hawkeye|a clear angle above the rooftops|my team|use the arrow that keeps them alive
+Beowulf|the hall at Heorot|the people still sleeping inside|wait for the beast to come close
+Thor|storm clouds over Asgard|the people of Midgard|bring the storm onto their front line
+Thorfinn|the shore beyond the ocean|a home without slavery or war|look for a way past the fighting
+Ragnar|a longship in the inlet|the people of Kattegat|land where the shore is unwatched
+Hiccup|a saddle above the clouds|the dragons of Berk|try a signal before a strike
+Merida|the paths through DunBroch|my mother and my brothers|loose the arrow while riding past
+Ashe|the frozen pass|the tribes of the Freljord|slow the lead fighter with ice
+Sylvanas|the ruins of Lordaeron|the Forsaken|strike from beyond their torchlight
+Aloy|the ruins of the Old Ones|the people who need the truth|hit the machine where its armor joins
+Princess Zelda|the seal beneath Hyrule|my kingdom|hold the seal until everyone crosses
+Aragorn|the roads into Gondor|the people at the gates|take the vanguard and hold the gate
+Guts|my sword at the edge of camp|the people who stayed beside me|clear a gap wide enough to escape
+Geralt|claw marks near the road|the people caught in a monster hunt|identify the beast before drawing steel
+Artoria|the hill above Camelot|the oath I made to Britain|stand in the breach until relief comes
+Lancelot|the road to the Round Table|my brothers in arms|guard the crossing from horseback
+Robin Hood|the trail through Sherwood|the families paying the sheriff|cover their escape from the trees
+Gandalf|the pass beneath the mountains|the travelers in my care|hold the passage a little longer
+Frieren|a grimoire beside an old marker|the time I have left with my companions|study the spell before breaking it
+Yennefer|a circle of scorched stones|the girl I promised to find|bend their spell away from the road
+Lina Inverse|the ruins with the old treasure|my traveling companions|clear everyone out before I cast
+Ezio|the rooftops over Florence|the family whose name I carry|reach the target from above
+Zorro|the road outside the presidio|the people under the governor|leave a mark and ride before dawn
+Musketeer Athos|a muddy road to Paris|the friends riding beside me|guard my companions' sword arms
+Puss in Boots|the trail from the village tavern|the lives I still get to spend|make a feint and slip past
+Siegfried|the shards of Soul Edge|the people I hurt under its influence|keep that blade out of their hands
+Van Helsing|the bells at an empty abbey|the people hidden after sunset|check the shadows and load silver
+Vayne|the Demacian hunting road|the families still in danger|pin the creature against the wall
+Trevor Belmont|the gates below Dracula's castle|the people left in the villages|take the monster from beyond its reach
+Bayonetta|the moon above Vigrid|the past I mean to uncover|make them waste their opening move
+Usopp|a lookout on the ship's mast|my crew|let a decoy draw them into range
+Jack Sparrow|the tide outside Tortuga|my claim to the Black Pearl|take whichever course they least expect
+Edward Kenway|a sail beyond Nassau|the crew of the Jackdaw|board before they turn their guns
+Himura Kenshin|a blade with the edge turned back|the people I swore not to kill|disarm them and let them walk away
+Roronoa Zoro|three scabbards at my side|the promise I carry with me|cut a path for the crew
+Tanjiro|the scent beneath the snowfall|my sister|find the demon before it finds the village
+Alucard|the gates of the Hellsing estate|my agreement with Integra|draw their strongest monster into the open
+Lady Maria|the lantern above the clocktower|the secret at the fishing hamlet|stop them before the upper door
+Jill Valentine|the shuttered streets of Raccoon City|the survivors still inside|check the corners and save ammunition
+Spike Spiegel|a docking bay off Mars|the people aboard the Bebop|walk in loose and keep an exit handy
+Jinx|the pipes beneath Zaun|the people I still call mine|give them something loud to look at
+Jonathan Joestar|a cold hall at the Joestar estate|the people threatened by Dio|gather my breath before the strike
+Sherlock Holmes|the dust beside the footprints|the person who brought me the case|follow the clue the others dismissed
+Vash|the road across the desert|the lives caught between us|make them miss without killing them
+John Marston|a fence at Beecher's Hope|my family|settle it before it reaches the ranch
+Arthur Morgan|the trail back to the camp|the people still worth helping|clear a route for the riders
+Annie Oakley|a tin target at the far fence|the people watching the show|take the clean shot from here
+Winry|a bench of automail parts|the people who rely on my hands|check the joints before they seize
+Edward Elric|a transmutation circle in the dust|my brother|use what the ground gives me
+Roy Mustang|a dry pair of ignition gloves|the people in my command|make sure my team is clear first
+Mikasa|the rooftops inside the Walls|the people I can still save|get above the target and cut past it
+Diana Prince|a road out of Themyscira|the civilians caught in the war|stand in the open and draw their fire
+Steve Trevor|a field map folded twice|the squad still behind the line|find the safest gap through the wire
+Captain Nemo|the wake of the Nautilus|the crew below deck|approach beneath their line of sight
+Indiana Jones|the stone passage under the ruins|the people who can get out|check the floor before touching anything
+Lara Croft|a ledge over the tomb|the truth buried under this place|find another route through the ruins
+Lawrence|the tracks across the desert|the people riding with me|come in from the side no one watches
+Tanya Degurechaff|the ridge on the staff map|the survival of my battalion|concentrate force at their weakest point
+Porco Rosso|the harbor at first light|the people on the Adriatic|approach low over the water
+Corto Maltese|a quiet berth before the tide|the people who gave me their word|take the route no chart bothers with
+Sakura Shinguji|the theatre stage after the show|the city we promised to defend|keep the crowd clear before I move
+Captain America|the streets behind the line|the people under fire|cover our advance with my shield
+Wolverine|a scent beyond the fence|the kids who depend on us|get close before they see me
+Hellboy|a seal beneath the chapel|the people on the other side of that door|break the source of the ritual first
+The Rocketeer|a runway at sunset|the crew in the hangar|rise over their lookout and swing back
+Peggy Carter|an unmarked file in the war room|the agents still in the field|verify the route and move in pairs
+B J Blazkowicz|the service tunnels under the compound|the prisoners still inside|make sure their guard cannot call for help
+Solid Snake|the shadow of the outer fence|the people counting on this mission|get past the sentry without a shot
+Agent 47|the service entrance after closing|the terms of the contract|choose the exit before I go in
+Revy|the docks of Roanapur|the crew of the Lagoon|keep your head down while I cover it
+Integra Hellsing|the lights of the Hellsing manor|the people under the organization's protection|hold position until my signal
+Rambo|the treeline beyond the river|the men who never came home|take their route away from them
+Batman|the roofs over Gotham|the people the city forgot|kill the lights and split their group
+Black Panther|the hidden path into Wakanda|the families under my protection|stop the leader before the army crosses
+Black Widow|a code left in the dead drop|the people within reach|change our route before they spot us
+John Wick|the door to the Continental|the life I tried to leave behind|move only when the line is clear
+Sarah Connor|the road out of the city|John's future|destroy the machine before it transmits
+Ellen Ripley|the corridors of the Nostromo|whoever is still alive|seal the bulkhead before it gets through
+Punisher|a warehouse with one lit window|the innocents already caught in this|watch the exits before entering
+Leon Kennedy|the station doors after dark|the people I was sent to rescue|keep a lane open and conserve rounds
+Riza Hawkeye|a sightline above the command post|the officers who trust my judgment|call the distance before taking the shot
+Raiden|the alley behind the convoy|the people being used as parts|cut apart the machine and free its captive
+Cloud Strife|the railway over Midgar|the friends who pulled me through|split their guard with the heavy blade
+Sephiroth|the crater under the northern lights|the legacy I mean to claim|separate their leader from the rest
+Motoko Kusanagi|the port city's data grid|my Section Nine team|trace the signal before we move
+Major|the last airship above the city|the campaign I have spent years arranging|wait until both sides commit their forces
+Neo|a door that should not be there|the people still plugged in|look for the rule we can bend
+Trinity|the rooftop by the telephone line|the crew still inside the system|get us to an exit before they trace us
+Adam Jensen|the lower corridors of Detroit|the people targeted for their augmentations|scan the room and take the quiet route
+Judy Alvarez|the editing rig in Night City|the people Clouds left behind|scrub back and find what they hid
+Tracer|the streets of King's Row|the people waiting for Overwatch|blink ahead and come back for the team
+Master Chief|the ring above the horizon|the marines who made it off the ship|keep the team behind my armor
+Samus Aran|the tunnels below Zebes|the lives threatened by the parasites|scan their armor before charging a shot
+Doom Slayer|the gate above the foundry|everyone behind the last door|clear the corridor all the way to the gate
+Genji|the courtyard at Hanamura|the peace I chose for myself|turn the first shot back at them
+2B|the ruined city beneath the Bunker|the partner beside me|send the pod ahead to confirm the target
+9S|the machine signal in the ruins|the truth behind our orders|look for an access point in their network
+Iron Man|a test flight over the coast|the people under the flight path|draw them away from the crowded streets
+RoboCop|a dispatch call in Detroit|the citizens waiting for help|clear the street and confirm the threat
+Alita|the streets beneath Zalem|the people who gave me a new life|use their momentum against them
+Mega Man|the workshop at Light's lab|the robots I can still bring home|study their pattern and change weapons
+Luke Skywalker|the dunes of Tatooine|the people who still believe in the Jedi|wait until the fear passes before striking
+Leia Organa|a route through the blockade|the people holding the rebellion together|keep the convoy moving under cover
+Ahsoka Tano|the ruins of a Jedi outpost|the people left behind by the war|trust the warning and approach from both sides
+Obi-Wan Kenobi|the quiet edge of the desert|those I promised to watch over|keep the high ground and let them come
+Rey|the wrecks half buried on Jakku|the friends I found beyond the desert|piece together a way through the wreck
+Commander Shepard|the briefing deck of the Normandy|every squadmate who came aboard|set a crossfire before we advance
+Garrus Vakarian|a firing port above Omega|the people left on my team|calibrate for distance and take the flank
+Sarah Kerrigan|the chasms of Char|the swarm that answers me|send a small brood ahead to break their line
+Jim Raynor|the cantina on Mar Sara|the people still riding with us|bring the transport around for a pickup
+Spike Spartan|a distress beacon on the frontier|the colonists still at the relay|mark a safe landing zone for the squad

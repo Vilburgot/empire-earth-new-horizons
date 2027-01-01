@@ -4,6 +4,16 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.3
+
+- **Gather your idle citizens.** Click the flag to the left of the minimap, then right-click open ground to tell them where to meet. Citizens with a job or queued order stay on task.
+- **Manage workers in groups.** Triple-click a female citizen to select only the female citizens on screen. Their Initiative starts off and can be switched on with the round button. A finished field now has room for two farmers.
+- **Recover from interruptions.** A group of citizens can fight up to two nearby weak enemies, including priests, then return to the work they had queued. An unfinished building can get a replacement worker. The game tells you when someone has to travel from farther away.
+- **Keep ships exploring.** Ships can try a different route when they get stuck. Armed ships can fight nearby enemies and resume exploring. Turn on **Naval exploration repairs** in Age of AI Config if you want ships below 35% health to seek a reachable friendly dock and leave once they reach 80%. This option starts off.
+- **Hear more from the heroes.** Each hero has ten original English lines with synthetic voices. Five play on selection and five on orders. The installer includes 1,400 lines for Empire Earth and 1,500 for The Art of Conquest.
+
+[Gameplay guide](docs/en/31-citizen-orders-and-naval-exploration.md).
+
 ## 2.7.2
 
 - Fixes a crash in both games, present since 2.7.0, that could happen when an AI player owned one of the 150 epoch characters and looked for improvements to buy. The characters pointed to an improvement table that does not exist. Each now uses the table of the original unit it is based on, so the AI and the player can improve them like other units.

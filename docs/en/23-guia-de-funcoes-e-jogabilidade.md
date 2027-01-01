@@ -10,6 +10,8 @@ Changes published in 2.4.0 and retained in 2.5.0 are in [New Horizons and the Ag
 
 Version 2.5.0 adds [ambulances, larger missile destruction radius and robotized voices](25-ambulancias-misseis-e-vozes-robotizadas.md). That chapter explains Hospital production, stationary-only treatment, two period-specific models and new voice pools. These features are included in complete installer 2.5.0.
 
+Version 2.7.3 adds two farmers per field, an idle-citizen rally button, defense and construction recovery, naval exploration and optional dock repairs, and ten voice lines per hero. The [2.7.3 gameplay chapter](31-citizen-orders-and-naval-exploration.md) covers these changes and the updated Initiative defaults.
+
 ## Initiative: villager initiative
 
 **Initiative** allows an idle male villager to seek work at a stone, gold or iron mine. It helps supply the colony while the player is busy elsewhere. Its scope is mining: it does not choose buildings, research technologies or organize the whole economy.

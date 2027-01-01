@@ -56,3 +56,4 @@ The project manual is available in both languages. Chapters record each stage on
 - [Installer licenses and components](../installer/THIRD_PARTY.en.md).
 - [Download packages](../packages/README.en.md).
 - [Tcl/Tk licenses](../setup/licenses/README.en.md).
+- [2.7.3 gameplay](en/31-citizen-orders-and-naval-exploration.md).

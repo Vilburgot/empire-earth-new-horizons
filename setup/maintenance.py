@@ -115,7 +115,7 @@ def _restore(root, record):
 
 def transact(root, games, plan, before_state, make_state, kind):
     no_pending(root)
-    e.ensure_closed()
+    e.ensure_closed(games)
     needed = sum((len(data) if data is not None else 0) + (target.stat().st_size if target.exists() else 0)
                  for _, _, target, data in plan) + 64 * 1024 * 1024
     for volume in {Path(root.anchor)} | {Path(target.anchor) for _, _, target, _ in plan}:
@@ -278,7 +278,7 @@ def recover(args, root):
     if args.dry_run:
         print('Registro de operação interrompida encontrado:', record['kind'], record['phase'])
         return
-    e.ensure_closed()
+    e.ensure_closed(record['roots'])
     if record['phase'] != 'committed':
         _restore(root, record)
         print('Operação interrompida desfeita; estado anterior restaurado.')

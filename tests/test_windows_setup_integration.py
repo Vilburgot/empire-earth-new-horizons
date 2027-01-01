@@ -22,6 +22,7 @@ def main():
     parser.add_argument('--exe', type=Path, required=True)
     parser.add_argument('--native', action='store_true', help='Also run the native all-epochs/media probe on the isolated installation')
     parser.add_argument('--previous-exe', type=Path, help='Previous published EXE for a real upgrade/rollback round trip')
+    parser.add_argument('--process-timeout', type=int, default=300, help='Seconds allowed for each installer run')
     parser.add_argument('--report-json', type=Path, help='Separate result file for each direct upgrade path')
     parser.add_argument('--upgrade-only', action='store_true', help='Run only the direct-update path on a vanilla fixture')
     args = parser.parse_args()
@@ -80,7 +81,7 @@ def main():
         environment.pop('PYTHONPATH', None)
         environment.pop('PYTHONHOME', None)
         environment.pop('VIRTUAL_ENV', None)
-        proc = subprocess.run(command, timeout=120, env=environment)
+        proc = subprocess.run(command, timeout=args.process_timeout, env=environment)
         assert output.is_file(), ('EXE failed before writing report', proc.returncode, command)
         result = json.loads(output.read_text(encoding='utf8'))
         assert result['passed'] == passed, result

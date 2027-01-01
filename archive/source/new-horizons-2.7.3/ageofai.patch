@@ -1,0 +1,1130 @@
+diff --git a/config/ageofai.ini b/config/ageofai.ini
+index 01092cef..b3134374 100644
+--- a/config/ageofai.ini
++++ b/config/ageofai.ini
+@@ -115,6 +115,8 @@ gather_places=1
+ ; citizens moved together all head for the same spot) is sent again, up to three times, instead of standing there.
+ ; 0 = the original (it stands idle next to the site)
+ build_retry=1
++; Naval exploration repairs: ships below 35% health return to a reachable friendly dock, then resume exploring at 80%.
++naval_explore_repairs=0
+ ; A unit that picked a building to attack by itself turns on the nearest enemy unit within its range + 4 tiles between
+ ; its shots (the original keeps shooting the building while the enemy's soldiers shoot it). Every player's units; an
+ ; ordered attack is never changed. 0 = the original
+diff --git a/dll/ai/econ.c b/dll/ai/econ.c
+index 4da74865..faa463cd 100644
+--- a/dll/ai/econ.c
++++ b/dll/ai/econ.c
+@@ -1748,7 +1748,7 @@ internal ee_unit *movable_gatherer(ee_resource_mgr *rm, int t) {
+ // - at each assignment (10 s) unfinished fields without a builder get one each, as far as the wood in stock pays -
+ //   an idle citizen, else the nearest on food, else on stone, gold or iron, never one on wood - with the game's own
+ //   order; the builder farms the field when it is done;
+-// - a finished field nobody farms gets an idle citizen, else the nearest from stone, gold or iron above its target
++// - a finished field with room gets an idle citizen, else the nearest from stone, gold or iron above its target
+ //   (the game's gather order 0x48C81C moves it to the food list);
+ // - lost fields are laid out again (fields_rebuild). Fishing goes on as before.
+ // None of it with enemy soldiers within 6 tiles (raiders_near, attack.c): a few bowmen next to a raided field got
+@@ -1789,13 +1789,14 @@ internal void cmd_plan(char *out, const char *args) {
+         REPLY(" %d:%d", plan_node_get_unknown_c(nd), plan_node_get_unknown_10(nd));
+     REPLY("\n");
+ }
+-internal int field_worked(ee_resource_mgr *rm, ee_unit *f) {   // a citizen of this AI farms it or is on its way
++internal int field_worked(ee_resource_mgr *rm, ee_unit *f) {   // both places taken, including farmers on the way
++    int workers = 0;
+     // (0x52E5F7 counts only those at the field - one carrying food to the granary left it "free")
+     for (int r = 0; r < 7; r++) {
+         uint8_t *list = resource_mgr_list_at(rm, r);
+         for (unsigned k = 0, first = deque_front(list), cnt = deque_count(list); k < cnt; k++) {
+             ee_unit *u = deque_at(list, first + k); ee_goal *goal = u ? unit_get_goal(u) : NULL;
+-            if (goal && !strcmp(rtti_name(goal), "EEUGGather@@") && goal_get_site(goal) == f) return 1;   // the kind first: a smaller goal ends before the site
++            if (goal && goal_is_gather(goal) && goal_get_site(goal) == f && ++workers >= 2) return 1;   // the kind first: a smaller goal ends before the site
+         }
+     }
+     return 0;
+@@ -2086,7 +2087,7 @@ internal void econ_fields(ee_resource_mgr *rm) {   // before the citizen assignm
+         farmers++;
+     }
+     if (farmers && g_log)
+-        fprintf(g_log, "# fields: P%u at %.1f min: %d finished fields without a farmer, %d farmers sent\n", idx, now / 60000.0,
++        fprintf(g_log, "# fields: P%u at %.1f min: %d finished fields with a free place, %d farmers sent\n", idx, now / 60000.0,
+                 nd, farmers);
+     if (ordered && g_log)
+         fprintf(g_log, "# fields: P%u at %.1f min: %d unfinished fields, %d builders sent\n", idx, now / 60000.0,
+diff --git a/dll/engine/ambulance.c b/dll/engine/ambulance.c
+index c033cb6f..60a0a2cc 100644
+--- a/dll/engine/ambulance.c
++++ b/dll/engine/ambulance.c
+@@ -33,6 +33,7 @@ internal void nh_medical_install(void) {
+ }
+ 
+ // Observations and explicit injuries in the existing test pipe; no orders are changed by inspection.
++internal int sr_is_ship(ee_unit *u);
+ internal void cmd_newh(char *out, const char *args) {
+     char mode[16] = ""; unsigned id = 0, amount = 0;
+     sscanf(args, "%15s %u %u", mode, &id, &amount);
+@@ -59,6 +60,19 @@ internal void cmd_newh(char *out, const char *args) {
+         if (u) unit_halt(u);
+         REPLY("stopped=%d\n", u != NULL); return;
+     }
++    if (!strcmp(mode, "orders")) {
++        if (!u) { REPLY("missing\n"); return; }
++        ee_goal *g = unit_get_goal(u);
++        REPLY("ship=%d water=%u dock=%d active=%s orders=%d repairs=%d\n",
++              sr_is_ship(u), map_area(unit_get_tile(u), 1), (int)UT(B_DOCK),
++              g ? rtti_name(g) : "none", unit_orders(u), g_set.naval_explore_repairs);
++        for (int i = 0; i < unit_orders(u); i++) {
++            ee_goal *order = unit_order_at(u, i);
++            REPLY("%d: %s%s%s\n", i, order ? rtti_name(order) : "none",
++                  order && order == g ? " active" : "", order && order == unit_get_goal_object(u) ? " object" : "");
++        }
++        return;
++    }
+     if (!strcmp(mode, "info")) {
+         if (!u) { REPLY("missing\n"); return; }
+         ee_unit_stats *s = unit_get_stats(u);
+diff --git a/dll/engine/buildretry.c b/dll/engine/buildretry.c
+index 1eaef545..4dfcfdb8 100644
+--- a/dll/engine/buildretry.c
++++ b/dll/engine/buildretry.c
+@@ -25,6 +25,9 @@ internal int g_br_on;
+ internal struct br_entry { uint32_t unit, bld, at; int tries, due; } g_br[BR_MAX];
+ internal int g_br_n;
+ internal unsigned g_br_retried, g_br_gave_up;   // tests: `sitecheck`'s line
++internal uint32_t g_br_scan;
++internal struct br_assignment { uint32_t serial, at; } g_br_assigned[65536];
++internal uint32_t g_br_crewed[65536];
+ 
+ internal int br_needs_work(ee_unit *bld) {
+     ee_unit_type *td = bld ? unit_get_type_data(bld) : NULL;
+@@ -77,7 +80,96 @@ internal void build_retry_tick(void) {
+     }
+ }
+ 
+-internal void build_retry_new_game(void) { g_br_n = 0; g_br_retried = g_br_gave_up = 0; }
++internal void build_resume_notice(ee_player *player, const char *text) {
++    void *ui = game_get_ui();
++    if (!ui) return;
++    __attribute__((aligned(8))) uint8_t line[GAME_STRING_ROOM];
++    wstring_init(line);
++    wstring_set(line, text);
++    ui_show_line(ui, player_color_at(player), player_name_at(player), line, 6500);
++    wstring_free(line);
++}
++
++internal int br_open_foundation(ee_unit *building) {
++    ee_unit *physics = unit_get_physics(building);
++    return physics && unit_alive(building) && unit_is_foundation(physics) && !unit_is_built(building);
++}
++
++// Use only citizens with no current order. A distant replacement uses the same route checks as the AI.
++internal void build_resume_tick(void) {
++    uint32_t now = game_time();
++    if (!g_br_on || g_mp || g_set.vanilla_compatible || now - g_br_scan < 2000) return;
++    g_br_scan = now;
++    ee_player *player = local_player();
++    if (!player || !player_is_human(player)) return;
++    ee_unit *idle[4096];
++    unsigned idle_count = 0;
++    memset(g_br_crewed, 0, sizeof g_br_crewed);
++    FOR_PLAYER_UNITS(u, player) {
++        if (!gold_citizen(u) || !unit_alive(u) || !unit_on_map(u)) continue;
++        ee_goal *goal = unit_get_goal(u);
++        ee_unit *site = goal && goal_is_build(goal) ? goal_get_building(goal) : NULL;
++        if (site && br_open_foundation(site)) {
++            uint32_t serial = (uint32_t)unit_get_serial(site);
++            g_br_crewed[serial & 65535] = serial;
++        } else if (!goal && !unit_orders(u) && !unit_get_frozen(u) && !unit_get_busy(u) &&
++                   !unit_get_amount(u) && unit_ai_state_id(u) == STATE_IDLE && idle_count < 4096) {
++            uint32_t serial = (uint32_t)unit_get_serial(u);
++            struct br_assignment *recent = &g_br_assigned[serial & 65535];
++            if (recent->serial != serial || now - recent->at >= 12000) idle[idle_count++] = u;
++        }
++    }
++    if (!idle_count) return;
++    unsigned sent = 0;
++    FOR_PLAYER_UNITS(building, player) {
++        if (sent == 2 || !idle_count) break;
++        if (!br_open_foundation(building)) continue;
++        uint32_t serial = (uint32_t)unit_get_serial(building);
++        if (g_br_crewed[serial & 65535] == serial) continue;
++        ivec2 at = unit_get_tile(building), low, high;
++        if (!unit_footprint(building, &low, &high)) continue;
++        struct rm_round way;
++        rm_round_unit(&way, player_get_index(player), building);
++        int best = -1, best_rank = 4, best_distance = INT_MAX;
++        for (unsigned i = 0; i < idle_count; i++) {
++            ee_unit *u = idle[i];
++            ivec2 from = unit_get_tile(u);
++            int dx = from.x - at.x, dy = from.y - at.y, distance = dx * dx + dy * dy;
++            int rank = (distance > 144 ? 2 : 0) + (unit_type_id(u) == 480 ? 0 : 1);
++            if (rank > best_rank || (rank == best_rank && distance >= best_distance)) continue;
++            unsigned region = map_area(from, 2);
++            if (!region || !rm_round_walks(&way, from)) continue;
++            int same_land = 0;
++            for (int y = low.y - 1; y <= high.y + 1 && !same_land; y++)
++                for (int x = low.x - 1; x <= high.x + 1; x++)
++                    if (map_area(iv2(x, y), 2) == region) { same_land = 1; break; }
++            if (!same_land) continue;
++            best = (int)i;
++            best_rank = rank;
++            best_distance = distance;
++        }
++        if (best < 0) continue;
++        ee_unit *worker = idle[best];
++        idle[best] = idle[--idle_count];
++        uint32_t worker_serial = (uint32_t)unit_get_serial(worker);
++        g_br_assigned[worker_serial & 65535] = (struct br_assignment){ worker_serial, now };
++        unit_build_next(worker, building);
++        sent++;
++        if (best_distance > 144) {
++            char text[160];
++            snprintf(text, sizeof text, "%s is travelling to finish an unfinished building at (%d, %d).",
++                     unit_type_id(worker) == 480 ? "A female citizen" : "A citizen", at.x, at.y);
++            build_resume_notice(player, text);
++        }
++        if (g_log) fprintf(g_log, "# build resume: %u sent to %u (distance squared %d)\n", worker_serial, serial, best_distance);
++    }
++}
++
++internal void build_retry_new_game(void) {
++    g_br_n = 0;
++    g_br_scan = g_br_retried = g_br_gave_up = 0;
++    memset(g_br_assigned, 0, sizeof g_br_assigned);
++}
+ 
+ // A GATE'S BUILDERS (always): a citizen's work on a building of the walls family (0x60C0F5) asks for the piece that
+ // replaces it as the pieces join up (0x6311A8) and hands it to the build goal's replacement (EEUGBuildRepair vf27,
+diff --git a/dll/engine/display.c b/dll/engine/display.c
+index 870b86b5..612c3d54 100644
+--- a/dll/engine/display.c
++++ b/dll/engine/display.c
+@@ -151,6 +151,7 @@ internal void mv_after(void *uim) {
+ // redraws what the new form leaves uncovered of the old one - the scenario editor's own screen, whose redraw went through
+ // a group it never filled (UIForm::RedrawIntersectControls read a null: its second Load crashed in the engine). The view
+ // shows nothing of the old screen: its rectangle is none while the swap compares them, and its own again after.
++internal void idle_rally_refresh(ee_ui_form *form);
+ internal long mv_form_op(int op, void *uim, void *edx, ee_ui_form *f) {
+     ee_ui_form *out = NULL;   // a swap into the view: the screen it replaces
+     if (op < 2 && g_mv_on && mv_form(f)) {
+@@ -174,6 +175,8 @@ internal long mv_form_op(int op, void *uim, void *edx, ee_ui_form *f) {
+     if (out) ui_form_set_bottom(out, ob), ui_form_set_left(out, ol), ui_form_set_right(out, orr), ui_form_set_top(out, ot);
+     if (win) window_set_width(win, w), window_set_height(win, h);
+     mv_after(uim);
++    ee_ui_form *active = ui_current_form(uim);
++    if (ui_form_is_game(active)) idle_rally_refresh(active);
+     os_atomic_xchg(&g_redraw_whole, 4);   // (the new screen on: its first frames drawn whole)
+     return r;
+ }
+@@ -1529,12 +1532,50 @@ internal void window_mouse_to(ee_mouse *m, ee_window *win, const RECT *rc, POINT
+     InterlockedIncrement(&g_mouse_updates);
+ }
+ 
++internal volatile LONG g_nh_mouse_triple;
++internal volatile LONG g_nh_mouse_triple_at;
++internal void nh_check_mouse_triple(ee_mouse *m) {
++    static unsigned down, count, last_id;
++    static uint32_t at, down_at;
++    static float x, y;
++    ee_input_mouse *mouse = g_headless ? is_mouse() : input_mouse();
++    if (!mouse) return;
++    unsigned pressed = input_mouse_buttons_at(mouse)[0] & 1;
++    if (pressed == down) return;
++    down = pressed;
++    uint32_t now = GetTickCount();
++    if (pressed) {
++        x = mouse_get_x(m);
++        y = mouse_get_y(m);
++        down_at = now;
++        return;
++    }
++    void *uim = ui_manager();
++    ee_ui_form *form = uim ? ui_current_form(uim) : NULL;
++    if (g_mp || g_set.vanilla_compatible || !ui_form_is_game(form) || now - down_at > 500u ||
++        fabsf(x - mouse_get_x(m)) > 6.0f || fabsf(y - mouse_get_y(m)) > 6.0f) {
++        count = 0;
++        return;
++    }
++    const float *view = select_rect();
++    if (x < view[1] || x >= view[2] || y < view[3] || y >= view[0]) { count = 0; return; }
++    unsigned id = editor_unit_under_mouse();
++    if (id == UNIT_NONE) { count = 0; return; }
++    count = last_id == id && now - at <= 650u ? count + 1 : 1;
++    last_id = id;
++    at = now;
++    if (count != 3) return;
++    count = 0;
++    os_atomic_xchg(&g_nh_mouse_triple_at, (LONG)now);
++    os_atomic_xchg(&g_nh_mouse_triple, (LONG)id);
++}
+ internal void __thiscall hook_mouse_update(ee_mouse *m) {
+     uint8_t frozen = mouse_get_frozen(m);
+     mouse_set_frozen(m, 1);   // the original then only reads the wheel
+     mouse_update(m);
+     mouse_set_frozen(m, frozen);
+     window_mouse(m, frozen);
++    if (!frozen) nh_check_mouse_triple(m);
+ }
+ #else
+ // Linux and macOS have no window of the mod's to follow (OpenEE64 owns it): the game's own update
+@@ -1763,7 +1804,7 @@ internal void display_install(const char *autotest_ini) {
+ #endif
+ 
+     g_mv_on = g_set.menus_sharp && g_rd_on;
+-    if (g_mv_on || g_set.interface_redraw) {   // the screen changes: the menu view, the interface redrawn whole after one
++    if (g_mv_on || g_set.interface_redraw || !g_set.vanilla_compatible) {   // includes the idle citizens control on the game form
+         int ops = patch_ui_form_ops(hook_ui_push, hook_ui_swap, hook_ui_pop_to, hook_ui_pop, g_mv_orig);
+         if (g_log) fprintf(g_log, "# display: screen changes hooked %d/4 (%s)\n", ops,
+                            g_mv_on && g_set.interface_redraw ? "the menu screens in a game at the menus' size; the interface redrawn whole after one"
+diff --git a/dll/engine/godmode.c b/dll/engine/godmode.c
+index 10cb749a..9e448068 100644
+--- a/dll/engine/godmode.c
++++ b/dll/engine/godmode.c
+@@ -219,6 +219,27 @@ internal int god_resent_take(uint32_t id) {
+         }
+     return 0;
+ }
++internal volatile LONG g_nh_female_double_at;
++internal uint32_t g_nh_female_click_id, g_nh_female_click_at;
++internal unsigned g_nh_female_clicks;
++internal int nh_select_visible_females(ee_player *pl, uint32_t clicked);
++internal int nh_select_female_group(ee_player *pl, uint32_t id, uint8_t clear) {
++    if (!clear || g_mp || g_set.vanilla_compatible || !pl || pl != local_player()) return 0;
++    uint32_t now = GetTickCount(), interval = GetDoubleClickTime();
++    uint32_t double_at = (uint32_t)os_atomic_xchg(&g_nh_female_double_at, 0);
++    ee_unit *clicked = object_by_id(id);
++    if (!clicked || unit_type_id(clicked) != 480 || unit_get_owner(clicked) != pl) {
++        g_nh_female_clicks = 0;
++        return 0;
++    }
++    int same = g_nh_female_click_id == id;
++    g_nh_female_clicks = same && now - g_nh_female_click_at <= interval ? g_nh_female_clicks + 1 : 1;
++    g_nh_female_click_id = id;
++    g_nh_female_click_at = now;
++    if (g_nh_female_clicks < 3 && !(same && double_at && now - double_at <= interval)) return 0;
++    g_nh_female_clicks = 0;
++    return nh_select_visible_females(pl, id);
++}
+ internal void __thiscall hook_select_unit(ee_player *pl, uint32_t id, uint8_t fog_check, uint8_t clear) {
+     g_god_sim_tid = os_thread_id();
+     if (god_resent_take(id)) { player_select_unit(pl, id, fog_check, clear); return; }
+@@ -241,7 +262,7 @@ internal void __thiscall hook_select_unit(ee_player *pl, uint32_t id, uint8_t fo
+             god_resent_take(id), god_resent_take(id);
+         }
+     }
+-    player_select_unit(pl, id, fog_check, clear);
++    if (!nh_select_female_group(pl, id, clear)) player_select_unit(pl, id, fog_check, clear);
+     god_deselected(pl);   // (pl: the sender's - a click on nothing)
+ }
+ 
+diff --git a/dll/engine/gold_initiative_ui.c b/dll/engine/gold_initiative_ui.c
+index efb62109..aded2e1a 100644
+--- a/dll/engine/gold_initiative_ui.c
++++ b/dll/engine/gold_initiative_ui.c
+@@ -1,16 +1,23 @@
+ // Native buttons in the selected citizen's information pane. Only policy words change on the UI thread;
+ // the simulation reads those atomically and continues to own all gathering orders and unit goals.
++internal void build_resume_notice(ee_player *player, const char *text);
+ internal struct {
+     ee_ui_form *form;
+     ee_ui_control *bar, *button[2];
+     void *vt[2][UI_EVENT_SLOTS], *control_vt[2][UI_VT_ROOM];
+-    ee_bitmap *pictures[9][3];
++    ee_bitmap *pictures[10][3];
+     ui_control_draw_text_fn original_draw_text;
+     int enabled, range;
+ } g_gold_ui;
++internal struct {
++    ee_ui_form *form;
++    ee_ui_control *button;
++    void *event_vt[UI_EVENT_SLOTS], *control_vt[UI_VT_ROOM];
++    volatile LONG select;
++} g_idle_rally;
+ 
+ internal int gold_ui_allowed(ee_unit *u) {
+-    return u && unit_type_id(u) == 32 && unit_alive(u) && unit_get_owner(u) == local_player();
++    return gold_citizen(u) && unit_alive(u) && unit_get_owner(u) == local_player();
+ }
+ internal int gold_ui_selection(unsigned *ids, int max, int *enabled, int *range) {
+     ee_player *pl = local_player();
+@@ -47,7 +54,7 @@ internal int gold_ui_still(ee_ui_form *form) {
+ // Original medallions are loaded by the game's texture manager. The cache owns the constructor's
+ // reference; UIButton's native setters retain their own references and release replaced pictures.
+ internal ee_bitmap *gold_ui_picture(int state, int appearance, ee_ui_control *control) {
+-    static const char *names[] = { "initiative-on", "initiative-off", "initiative-mixed", "range-10", "range-15", "range-20", "range-30", "range-40", "range-mixed" };
++    static const char *names[] = { "initiative-on", "initiative-off", "initiative-mixed", "range-10", "range-15", "range-20", "range-30", "range-40", "range-mixed", "idle-rally" };
+     static const char *looks[] = { "normal", "hover", "pressed" };
+     ee_bitmap *pic = g_gold_ui.pictures[state][appearance];
+     uint32_t screen = ui_control_get_screen_index(control);
+@@ -74,7 +81,7 @@ internal ee_bitmap *gold_ui_picture(int state, int appearance, ee_ui_control *co
+     ui_bitmap_location(pic, rect[1], rect[3]);
+     return pic;
+ }
+-internal int gold_ui_label(int which, int value) {
++internal int gold_ui_bitmaps(ee_ui_control *button, int state) {
+     static void (__thiscall *set[3])(void *, void *);
+     if (!set[0]) {
+         HMODULE dll = GetModuleHandleA("Low-Level Engine.dll");
+@@ -82,13 +89,17 @@ internal int gold_ui_label(int which, int value) {
+         set[1] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetFocusedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
+         set[2] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetPressedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
+     }
+-    int state = which ? (value < 0 ? 8 : 3 + value) : (value == -2 ? 2 : value ? 0 : 1), ok = 0;
++    int ok = 0;
+     for (int i = 0; i < 3; i++) {
+-        ee_bitmap *pic = gold_ui_picture(state, i, g_gold_ui.button[which]);
+-        if (set[i] && pic) { set[i](g_gold_ui.button[which], pic); ok++; }
++        ee_bitmap *pic = gold_ui_picture(state, i, button);
++        if (set[i] && pic) { set[i](button, pic); ok++; }
+     }
+     return ok == 3;
+ }
++internal int gold_ui_label(int which, int value) {
++    int state = which ? (value < 0 ? 8 : 3 + value) : (value == -2 ? 2 : value ? 0 : 1);
++    return gold_ui_bitmaps(g_gold_ui.button[which], state);
++}
+ internal uint8_t __thiscall gold_ui_help(ee_ui_control *control, void *text) {
+     char tip[512];
+     if (control == g_gold_ui.button[0]) {
+@@ -147,10 +158,81 @@ internal uint32_t __thiscall gold_ui_click(void *ev, ee_ui_form *form, uint32_t
+     }
+     return 0;
+ }
++internal uint8_t __thiscall idle_rally_help(ee_ui_control *control, void *text) {
++    (void)control;
++    wstring_set(text, "Rally Idle Citizens. Selects your idle citizens. Right-click open ground to mark their meeting point.");
++    return 1;
++}
++internal uint32_t __thiscall idle_rally_click(void *event, ee_ui_form *form, uint32_t arg) {
++    (void)event;
++    (void)arg;
++    if (form == g_idle_rally.form && !g_mp && !g_set.vanilla_compatible)
++        os_atomic_xchg(&g_idle_rally.select, 1);
++    return 0;
++}
++internal void idle_rally_tick(void) {
++    if (!os_atomic_xchg(&g_idle_rally.select, 0) || g_mp || g_set.vanilla_compatible) return;
++    ee_player *player = local_player();
++    if (!player || !player_is_human(player)) return;
++    uint32_t ids[4096];
++    unsigned count = 0;
++    FOR_PLAYER_UNITS(u, player) {
++        if (count == sizeof ids / sizeof ids[0]) break;
++        if (gold_citizen(u) && unit_alive(u) && unit_on_map(u) && !unit_get_holder(u) &&
++            !unit_get_frozen(u) && !unit_get_busy(u) && !unit_get_goal(u) && !unit_orders(u) &&
++            unit_ai_state_id(u) == 5000) ids[count++] = unit_get_serial(u);
++    }
++    if (count && select_these_send(ids, count))
++        build_resume_notice(player, "Idle citizens selected. Right-click the ground to set their meeting point.");
++    else if (!count)
++        build_resume_notice(player, "No idle citizens to rally.");
++}
++internal void idle_rally_refresh(ee_ui_form *form) {
++    ee_ui_control *anchor = NULL, *minimap = NULL, *button = NULL;
++    unsigned n = ui_form_control_count(form);
++    for (unsigned i = 0; i < n; i++) {
++        ee_ui_control *c = ui_form_control_at(form, i);
++        if (!c) continue;
++        if (ui_control_get_id(c) == 826) anchor = c;
++        if (ui_control_get_id(c) == 265) minimap = c;
++        if (g_idle_rally.form == form && c == g_idle_rally.button) button = c;
++    }
++    if (!anchor || !minimap) return;
++    int group = ui_form_group_of(form, anchor);
++    if (group < 0) return;
++    float top = ui_control_get_top(anchor), bottom = ui_control_get_bottom(anchor);
++    float width = ui_control_get_right(anchor) - ui_control_get_left(anchor);
++    float right = ui_control_get_left(minimap) - 17, lower = top - 26;
++    float rect[4] = { lower, right - width, right, lower - (bottom - top) };
++    if (!button) {
++        if (g_mp || g_set.vanilla_compatible) return;
++        button = button_new(47002, NULL, NULL, NULL, rect, form, n, 0);
++        void *event = button ? ui_event_own(g_idle_rally.event_vt, (void *)idle_rally_click) : NULL;
++        if (!button || !event || ui_form_grow(form, button) < 0) return;
++        ui_control_vtable_copy(g_idle_rally.control_vt, button);
++        *ui_vt_help_string(g_idle_rally.control_vt) = (void *)idle_rally_help;
++        *ui_vt_draw_text(g_idle_rally.control_vt) = (void *)gold_ui_draw;
++        *(void ***)button = g_idle_rally.control_vt + 1;
++        ui_control_set_always_dirty(button, 1);
++        ui_control_set_bg_opacity(button, 0.0f);
++        ui_button_on_click(button, event);
++        action_release(event);
++        ui_form_add_control(form, button, (unsigned long)group);
++        g_idle_rally.form = form;
++        g_idle_rally.button = button;
++        gold_ui_bitmaps(button, 9);
++    }
++    if (ui_control_get_bottom(button) != rect[0] || ui_control_get_left(button) != rect[1] ||
++        ui_control_get_right(button) != rect[2] || ui_control_get_top(button) != rect[3])
++        ui_control_set_rectangle(button, rect);
++    ui_control_set_display_mode(button, !g_mp && !g_set.vanilla_compatible ? 1 : 0);
++    ui_control_set_dirty(button, 1);
++}
+ internal void gold_ui_refresh(ee_icon_bar *bar) {
+     ee_ui_control *anchor = (ee_ui_control *)bar;
+     ee_ui_form *form = ui_control_get_form(anchor);
+     if (!ui_form_is_game(form)) return;
++    idle_rally_refresh(form);
+     if (!gold_ui_still(form)) {
+         ee_ui_control *slot = gold_ui_anchor(form, 0);
+         int group = slot ? ui_form_group_of(form, slot) : -1;
+diff --git a/dll/engine/gold_mining.c b/dll/engine/gold_mining.c
+index 0279e4a2..e2ff4ae7 100644
+--- a/dll/engine/gold_mining.c
++++ b/dll/engine/gold_mining.c
+@@ -1,18 +1,23 @@
+ // Gold Customizations: single-player human mining recovery; never takes a soldier's idle time as work permission.
+ #define GOLD_TRACK 65536
+-// Zero/unmatched entries mean the default: initiative on, range index 2 (20% of map width).
++// Unmatched entries use range index 2. Men start on and women start off.
+ internal struct gold_policy { uint32_t serial, bits; } g_gold_policy[GOLD_TRACK];
+ internal const unsigned g_gold_ranges[5] = { 10, 15, 20, 30, 40 };
++internal int gold_citizen(ee_unit *u) {
++    int type = u ? unit_type_id(u) : -1;
++    return type == 32 || type == 480;
++}
+ internal unsigned gold_policy_bits(ee_unit *u) {
+-    if (!u || unit_type_id(u) != 32) return 4;
++    if (!gold_citizen(u)) return 4;
++    unsigned default_bits = unit_type_id(u) == 480 ? 5 : 4;
+     unsigned id = (unsigned)unit_get_serial(u);
+     struct gold_policy *p = &g_gold_policy[id & (GOLD_TRACK - 1)];
+     unsigned tag = (unsigned)os_atomic_cas((volatile LONG *)&p->serial, 0, 0);
+     unsigned bits = (unsigned)os_atomic_cas((volatile LONG *)&p->bits, 0, 0);
+-    return tag == id && id && tag == (unsigned)os_atomic_cas((volatile LONG *)&p->serial, 0, 0) && (bits >> 1) < 5 ? bits : 4;
++    return tag == id && id && tag == (unsigned)os_atomic_cas((volatile LONG *)&p->serial, 0, 0) && (bits >> 1) < 5 ? bits : default_bits;
+ }
+ internal int gold_policy_set(ee_unit *u, unsigned bits) {
+-    if (!u || unit_type_id(u) != 32 || !unit_alive(u) || (bits >> 1) >= 5) return 0;
++    if (!gold_citizen(u) || !unit_alive(u) || (bits >> 1) >= 5) return 0;
+     unsigned id = (unsigned)unit_get_serial(u);
+     struct gold_policy *p = &g_gold_policy[id & (GOLD_TRACK - 1)];
+     os_atomic_xchg((volatile LONG *)&p->serial, 0);
+@@ -146,7 +151,7 @@ internal void gold_mining_tick(void) {
+                 // A full carrier needs its storage, not another mining order.
+                 if (amount >= 10 && unit_drop_off(u)) { w->attempt = now; continue; }
+                 if (gold_gather_order(u, s)) { g_gold_retry++; w->attempt = now; w->progress = now; }
+-            } else if (!g && type == 32 && !(gold_policy_bits(u) & 1) && !amount && !unit_orders(u) && now - w->progress >= 30000) {
++            } else if (!g && gold_citizen(u) && !(gold_policy_bits(u) & 1) && !amount && !unit_orders(u) && now - w->progress >= 30000) {
+                 ee_unit *s = gold_mine_near(u, cap);
+                 w->attempt = now;
+                 if (s && gold_gather_order(u, s)) {
+@@ -172,7 +177,7 @@ internal void cmd_goldmine(char *out, const char *args) {
+     if (!strcmp(mode, "select")) { REPLY("selected=%d\n", u ? select_unit_msg_send((int)id) : 0); return; }
+     if (!strcmp(mode, "pair")) { uint32_t ids[2] = { id, other }; REPLY("selected=%d\n", select_these_send(ids, 2)); return; }
+     if (!strcmp(mode, "probe")) {
+-        if (!u || unit_type_id(u) != 32) { REPLY("error: male citizen required\n"); return; }
++        if (!gold_citizen(u)) { REPLY("error: citizen required\n"); return; }
+         gold_mines_refresh(); gold_mine_count();
+         unsigned percent = g_gold_ranges[gold_policy_bits(u) >> 1];
+         ee_unit *s = gold_mine_near(u, gold_mining_cap(unit_get_owner(u)));
+diff --git a/dll/engine/groupmove.c b/dll/engine/groupmove.c
+index 1fe8d25f..473ef94f 100644
+--- a/dll/engine/groupmove.c
++++ b/dll/engine/groupmove.c
+@@ -3542,12 +3542,16 @@ internal float __thiscall hook_ripple_speed(ee_unit *u) {
+ // whose leader stopped goes on behind another still on the move (ff_hand_over), none: it is over. At the message's
+ // execution, the same step on every PC
+ internal unsigned g_ff_stops;   // units let go by a stop
++internal void naval_explore_cancel(ee_unit *u);
+ internal void ff_stop_selected(int8_t from) {
+     ee_player *pl = game_player((uint8_t)from);
++    ee_player *me = local_player();
++    if (me && player_get_msg_id(me) == from) pl = me;
+     void *grp = pl ? player_get_selected_group(pl) : NULL;
+     unsigned n = grp ? group_count(grp) : 0;
+     for (unsigned i = 0; i < n; i++) {
+         ee_unit *u = group_get(grp, i);
++        if (u && pl == me) naval_explore_cancel(u);
+         struct ff_unit *e = u ? ff_find((uint32_t)unit_get_serial(u), 0) : NULL;
+         if (!e || (e->g < 0 && !e->pend)) continue;
+         e->g = -1;
+@@ -3567,7 +3571,7 @@ internal void groupmove_install(void) {
+     g_ff_on = goals && g_set.formation_follow ? patch_land_speed_step(hook_ff_speed) == 2 : 0;   // the turn: shiproute.c's hook
+     int ripples = g_ff_on ? patch_ripple_speed(hook_ripple_speed) : 0;
+     int of = 0, past = g_ff_on ? target_skip_add(ff_target_skip, &of) : 0;
+-    int stops = g_ff_on ? patch_msg_stop(hook_stop_msg) + patch_msg_halt(hook_halt_msg) : 0;
++    int stops = (g_ff_on || !g_set.vanilla_compatible) ? patch_msg_stop(hook_stop_msg) + patch_msg_halt(hook_halt_msg) : 0;
+     if (g_log) fprintf(g_log, "# groupmove: formations=%d (%d formation vtables, goals hooked %d), goal markers for every unit: %d, queued moves laid out from the last order: %d, march at the slowest speed: %d, follow a leader: %d (ripples at most at the top speed's rate: %d; attack-moves past buildings that can't shoot: %d/%d; the stop and halt let the units go: %d/2)\n",
+                        g_fo_on, n, goals, markers, queued, march, g_ff_on, ripples, past, of, stops);
+ }
+diff --git a/dll/engine/select.c b/dll/engine/select.c
+index a0401251..c832fa39 100644
+--- a/dll/engine/select.c
++++ b/dll/engine/select.c
+@@ -72,6 +72,11 @@ internal unsigned __cdecl hook_sel_pack(uint8_t *list, uint32_t player_byte, uin
+ // the lasso makes them (its rectangle and type; the pack takes the rest instead of what it finds) and sent the same way
+ internal void __thiscall hook_lasso_send(ee_lasso *self) {
+     ee_select_msg *m = lasso_get_message(self);
++    if (m && select_msg_get_kind(m) == 0x4E) {
++        int kind = select_msg_get_select_kind(m);
++        LONG tick = kind == 480 || kind == 32 ? (LONG)GetTickCount() : 0;
++        os_atomic_xchg(&g_nh_female_double_at, tick);
++    }
+     int more = m && g_sel_rest_out && select_msg_packed_at(m) == g_sel_rest_out;
+     float rect[4];
+     int type = 0, kind = 0;
+@@ -98,6 +103,46 @@ internal void __thiscall hook_lasso_send(ee_lasso *self) {
+     }
+     g_sel_rest_out = NULL;
+ }
++
++internal int nh_select_visible_females(ee_player *pl, uint32_t clicked) {
++    float rect[4];
++    memcpy(rect, select_rect(), sizeof rect);
++    g_sel_last_in = 0;
++    ee_select_msg *msg = select_msg_new(rect, 480, 0x4E);
++    if (!msg) return 0;
++    const uint32_t *begin = select_msg_get_ids_begin(msg);
++    unsigned count = begin ? (unsigned)(select_msg_get_ids_end(msg) - begin) : 0;
++    if (g_big_selection && g_sel_last_in && g_sel_ids) {
++        begin = g_sel_ids;
++        count = g_sel_last_in;
++    }
++    g_sel_rest_out = NULL;
++    uint32_t ids[4096];
++    unsigned used = 0;
++    int contains = 0;
++    for (unsigned i = 0; i < count && used < sizeof ids / sizeof ids[0]; i++) {
++        ee_unit *u = object_by_id(begin[i]);
++        if (!u || unit_type_id(u) != 480 || !unit_alive(u) || unit_get_owner(u) != pl) continue;
++        ids[used++] = begin[i];
++        if (begin[i] == clicked) contains = 1;
++    }
++    OBJ_DELETE(msg);
++    if (!contains) return 0;
++    uint32_t *selection[3] = { NULL, ids, ids + used };
++    player_select(pl, selection);
++    return 1;
++}
++
++internal void nh_mouse_triple_tick(void) {
++#ifdef _WIN32
++    if (!g_nh_mouse_triple || (uint32_t)(GetTickCount() - g_nh_mouse_triple_at) < 120u) return;
++    uint32_t clicked = (uint32_t)os_atomic_xchg(&g_nh_mouse_triple, 0);
++    ee_player *pl = local_player();
++    ee_unit *u = object_by_id(clicked);
++    if (pl && u && !g_mp && !g_set.vanilla_compatible && unit_type_id(u) == 480 && unit_get_owner(u) == pl)
++        nh_select_visible_females(pl, clicked);
++#endif
++}
+ internal uint32_t __cdecl hook_selection_sound(ee_player *pl, void *sound) {
+     if (g_sel_quiet) {
+         g_sel_quieted++;
+diff --git a/dll/engine/unitsfirst.c b/dll/engine/unitsfirst.c
+index 087c2403..c5e7871a 100644
+--- a/dll/engine/unitsfirst.c
++++ b/dll/engine/unitsfirst.c
+@@ -217,7 +217,11 @@ internal void nearest_first_tick(void) {
+     }
+ }
+ 
+-internal void units_first_new_game(void) { g_uf_looked = g_uf_switched = g_af_looked = g_af_sent = g_nf_looked = g_nf_switched = 0; }
++internal void naval_explore_new_game(void);
++internal void units_first_new_game(void) {
++    g_uf_looked = g_uf_switched = g_af_looked = g_af_sent = g_nf_looked = g_nf_switched = 0;
++    naval_explore_new_game();
++}
+ 
+ internal void units_first_install(void) {
+     g_uf_on = g_set.units_first;
+@@ -233,3 +237,306 @@ internal void units_first_install(void) {
+     }
+     if (g_log) fprintf(g_log, "# units_first: %d, answer_fire %d, nearest_first %d (players %05x)\n", g_uf_on, g_af_on, g_nf_on, g_nf_mask);
+ }
++
++// Keep the native Explore goal in the queue while a ship clears a jam or fights.
++struct naval_explore_watch {
++    uint32_t serial, progress;
++    ee_goal *explore, *detour;
++    vec3 pos;
++    unsigned attempt;
++    uint32_t dock, repair_progress, retry_repair;
++    int repair_hp;
++};
++internal struct naval_explore_watch g_naval_watch[8192];
++internal uint32_t g_naval_scan, g_citizen_defend_scan;
++internal void naval_explore_new_game(void) {
++    memset(g_naval_watch, 0, sizeof g_naval_watch);
++    g_naval_scan = g_citizen_defend_scan = 0;
++}
++internal void naval_explore_cancel(ee_unit *u) {
++    uint32_t serial = unit_get_serial(u);
++    struct naval_explore_watch *watch = &g_naval_watch[serial % 8192];
++    if (watch->serial != serial || !watch->explore) return;
++    if (watch->dock) unit_set_idle_ask_until(u, 0);
++    memset(watch, 0, sizeof *watch);
++}
++
++internal void nh_naval_restart(ee_unit *u) {
++    ee_goal *g = unit_get_goal(u);
++    if (g && !goal_is_explore(g)) return;
++    if (!g) {
++        if (unit_orders(u)) return;
++        g = goal_explore_new();
++        if (!g) return;
++        unit_assign_goal(u, g, 0, 0);
++    }
++    unit_reset_movement(u);
++    unit_set_state(u, 0x2afa);
++    unit_type_goal_assigned(unit_get_type_data(u), u);
++}
++
++internal int nh_water_tile(ee_unit *u, ee_unit_type *td, int x, int y, unsigned area) {
++    ee_tile *tile = map_tile_at(x, y);
++    if (!tile || map_area(iv2(x, y), 1) != area || !unit_type_terrain_ok(td, tile_get_kind(tile))) return 0;
++    int depth = tile_get_sea_class(tile), mode = unit_get_sea_mode(u);
++    if ((depth < 0 && mode != 0) || (depth > 0 && mode == 3)) return 0;
++    for (void *node = tile_get_objects(tile); node; node = tilenode_get_next(node)) {
++        ee_unit *obstacle = tilenode_get_object(node);
++        if (obstacle && obstacle != u && !unit_lets_pass(obstacle, u)) return 0;
++    }
++    return 1;
++}
++
++internal ee_goal *nh_naval_detour(ee_unit *u, ee_unit_type *td, const struct naval_explore_watch *watch, unsigned pi) {
++    static const ivec2 directions[] = {{1,0},{1,1},{0,1},{-1,1},{-1,0},{-1,-1},{0,-1},{1,-1}};
++    ivec2 from = unit_get_tile(u);
++    unsigned area = map_area(from, 1);
++    if (!area) return NULL;
++    int best = -1;
++    float target[2] = {0};
++    for (unsigned i = 0; i < 8; ++i) {
++        ivec2 step = directions[(watch->serial + watch->attempt * 3 + i) % 8];
++        for (int n = 2; n <= 12; n += 2) {
++            int x = from.x + n * step.x, y = from.y + n * step.y;
++            if (!nh_water_tile(u, td, x, y, area)) break;
++            ee_tile *tile = map_tile_at(x, y);
++            int rank = (uint8_t)tile_get_sight(tile)[pi] ? n : n + 20;
++            if (rank <= best) continue;
++            best = rank;
++            target[0] = x + 0.5f;
++            target[1] = y + 0.5f;
++        }
++    }
++    void *mem = best >= 0 ? goal_move_alloc() : NULL;
++    return mem ? goal_attack_move_init(mem, target) : NULL;
++}
++
++internal ee_goal *nh_naval_reply(ee_unit *u, ee_unit_type *td, ee_player *player) {
++    if (!af_fighter(td)) return NULL;
++    ivec2 from = unit_get_tile(u);
++    unsigned pi = (unsigned)player_get_index(player);
++    float range = unit_range(u);
++    if (range < 1.0f) range = 1.0f;
++    if (range > 20.0f) range = 20.0f;
++    ee_unit *target = NULL;
++    int nearest = (int)(range * range) + 1;
++    for (struct grid_it it = grid_it_box(from.x, from.y, (int)range + 1, 1); grid_it_next(&it); ) {
++        ee_unit *enemy = it.u;
++        ee_player *owner = unit_get_owner(enemy);
++        if (!it.td || !owner || !is_enemy(player, owner) || !unit_alive(enemy) ||
++            !uf_seen(enemy, pi) || !af_reachable(u, td, enemy) ||
++            !af_fighter(it.td) || attack_bonus(td, it.td, (int)pi, player_get_index(owner)) <= 0) continue;
++        int distance = ivec2_dist2(from, unit_get_tile(enemy));
++        if (distance < nearest) {
++            target = enemy;
++            nearest = distance;
++        }
++    }
++    void *mem = target ? goal_attack_alloc() : NULL;
++    return mem ? goal_attack_init(mem, u, target) : NULL;
++}
++
++internal ee_goal *nh_naval_dock_order(ee_unit *u, ee_unit_type *td, ee_player *player, uint32_t *dock) {
++    ivec2 from = unit_get_tile(u);
++    unsigned area = map_area(from, 1);
++    if (!area) return NULL;
++    int best = INT_MAX;
++    uint32_t chosen = 0;
++    float target[2] = {0};
++    for (unsigned i = 1; i < game_player_count(); i++) {
++        ee_player *owner = game_players()[i];
++        if (!owner || (owner != player && !is_ally(player, owner))) continue;
++        FOR_PLAYER_UNITS(building, owner) {
++            if (unit_type_id(building) != UT(B_DOCK) || !unit_is_built(building) ||
++                !unit_alive(building) || !unit_on_map(building)) continue;
++            ivec2 at = unit_get_tile(building);
++            for (int dy = -3; dy <= 3; dy++)
++                for (int dx = -3; dx <= 3; dx++) {
++                    if (dx * dx + dy * dy > 9) continue;
++                    ivec2 water = iv2(at.x + dx, at.y + dy);
++                    int d = ivec2_dist2(water, from);
++                    if (d >= best || !nh_water_tile(u, td, water.x, water.y, area)) continue;
++                    best = d;
++                    chosen = unit_get_serial(building);
++                    target[0] = water.x + 0.5f;
++                    target[1] = water.y + 0.5f;
++                }
++        }
++    }
++    void *mem = chosen ? goal_move_alloc() : NULL;
++    if (!mem) return NULL;
++    *dock = chosen;
++    return goal_move_init(mem, target);
++}
++
++// Keep the temporary order at the front while the dock performs native healing.
++internal int nh_naval_repair_wait(ee_unit *u, ee_player *owner, struct naval_explore_watch *watch, uint32_t now) {
++    if (!watch->dock) return 0;
++    ee_unit *dock = unit_by_id(watch->dock);
++    ee_player *dock_owner = dock ? unit_get_owner(dock) : NULL;
++    int hp = unit_get_hp(u);
++    if (!g_set.naval_explore_repairs || !dock_owner || !unit_alive(dock) ||
++        (dock_owner != owner && !is_ally(owner, dock_owner)) || hp * 5 >= unit_hp_max(u) * 4) return -1;
++    if (ivec2_dist2(unit_get_tile(dock), unit_get_tile(u)) > 9) return 0;
++    if (!watch->repair_progress || hp > watch->repair_hp) {
++        watch->repair_progress = now;
++        watch->repair_hp = hp;
++    }
++    if (now - watch->repair_progress >= 20000) return -1;
++    unit_reset_movement(u);
++    unit_set_state(u, 5000);
++    unit_set_idle_ask_until(u, now + 2000);
++    return 1;
++}
++
++internal void naval_explore_tick(void) {
++    uint32_t now = game_time();
++    if (now < g_naval_scan) naval_explore_new_game();
++    if (g_mp || g_set.vanilla_compatible || now - g_naval_scan < 1000) return;
++    g_naval_scan = now;
++    ee_player *player = local_player();
++    if (!player || !player_is_human(player)) return;
++    unsigned budget = 8;
++    FOR_PLAYER_UNITS(u, player) {
++        if (!unit_alive(u) || !unit_on_map(u) || sr_is_ship(u) != 1) continue;
++        uint32_t serial = unit_get_serial(u);
++        struct naval_explore_watch *watch = &g_naval_watch[serial % 8192];
++        ee_goal *active = unit_get_goal(u);
++        vec3 pos = unit_get_pos(u);
++        if (active && watch->serial == serial && watch->detour == active && unit_order_at(u, 1) == watch->explore) {
++            int repair = nh_naval_repair_wait(u, player, watch, now);
++            if (repair > 0) continue;
++            int moved = vec2_dist2(v2(pos.x, pos.y), v2(watch->pos.x, watch->pos.y)) >= 0.36f;
++            if (moved) {
++                watch->pos = pos;
++                watch->progress = now;
++            }
++            if (repair < 0 || now - watch->progress >= 14000) {
++                if (watch->dock)
++                    log_line("# naval explore: %u leaves dock at %d/%d hp\n", serial, unit_get_hp(u), unit_hp_max(u));
++                unit_set_idle_ask_until(u, 0);
++                unit_drop_goals(u, 0);
++                nh_naval_restart(u);
++                watch->detour = NULL;
++                if (watch->dock) watch->retry_repair = now + 30000;
++                watch->dock = 0;
++                watch->progress = now;
++            }
++            continue;
++        }
++        if (!active || !goal_is_explore(active)) {
++            if (watch->serial == serial) {
++                if (!active && !unit_orders(u) && watch->detour) nh_naval_restart(u);
++                watch->explore = watch->detour = NULL;
++            }
++            continue;
++        }
++        if (watch->serial != serial || watch->explore != active || watch->detour) {
++            int same = watch->serial == serial && watch->explore == active;
++            *watch = (struct naval_explore_watch){
++                .serial = serial, .progress = now, .explore = active, .pos = pos,
++                .attempt = same ? watch->attempt : 0, .retry_repair = same ? watch->retry_repair : 0
++            };
++        }
++        if (vec2_dist2(v2(pos.x, pos.y), v2(watch->pos.x, watch->pos.y)) >= 0.36f) {
++            watch->pos = pos;
++            watch->progress = now;
++        }
++        if (!budget || unit_get_frozen(u) || unit_order_at(u, 0) != active) continue;
++        ee_unit_type *td = unit_get_type_data(u);
++        uint32_t dock = 0;
++        ee_goal *next = NULL;
++        if (g_set.naval_explore_repairs && now >= watch->retry_repair &&
++            unit_get_hp(u) * 20 < unit_hp_max(u) * 7) {
++            next = nh_naval_dock_order(u, td, player, &dock);
++            if (!next) watch->retry_repair = now + 15000;
++        }
++        if (!next) next = nh_naval_reply(u, td, player);
++        int fight = next && !dock;
++        if (!next && now - watch->progress >= 8000) {
++            watch->attempt++;
++            next = nh_naval_detour(u, td, watch, (unsigned)player_get_index(player));
++            watch->progress = now;
++        }
++        if (!next || !unit_interrupt_order(u, next)) continue;
++        watch->detour = next;
++        watch->dock = dock;
++        watch->repair_progress = 0;
++        watch->progress = now;
++        if (dock) nh_naval_repair_wait(u, player, watch, now);
++        budget--;
++        log_line("# naval explore: %u %s\n", serial, dock ? "returns to dock" : fight ? "defends" : "detours");
++    }
++}
++
++internal int nh_citizen_working(ee_unit *u) {
++    ee_goal *g = unit_get_goal(u);
++    return gold_citizen(u) && !unit_get_frozen(u) && g &&
++           (goal_is_gather(g) || goal_is_build(g)) && unit_order_at(u, 0) == g;
++}
++
++internal ee_unit *nh_citizen_threat(ee_unit *u, ee_player *player) {
++    ivec2 from = unit_get_tile(u);
++    unsigned area = map_area(from, 2), pi = (unsigned)player_get_index(player);
++    if (!area) return NULL;
++    int workers = 0, hostiles = 0, nearest = 37;
++    ee_unit *target = NULL;
++    ee_unit_type *td = unit_get_type_data(u);
++    for (struct grid_it it = grid_it_box(from.x, from.y, 8, 1); grid_it_next(&it); ) {
++        ee_unit *other = it.u;
++        ee_player *owner = unit_get_owner(other);
++        ivec2 at = unit_get_tile(other);
++        int d = ivec2_dist2(from, at);
++        if (!it.td || !owner || !unit_alive(other) || d > 64) continue;
++        if (owner == player) {
++            ee_goal *g = unit_get_goal(other);
++            if (gold_citizen(other) && !unit_get_frozen(other) && d <= 36 && area == map_area(at, 2) &&
++                (!g || goal_is_gather(g) || goal_is_build(g) || goal_is_attack(g))) workers++;
++            continue;
++        }
++        if (!is_enemy(player, owner) || !uf_seen(other, pi)) continue;
++        int cls = unit_type_get_class_id(it.td);
++        int church = cls == CLS_LAND_PRIEST;
++        int attack = unit_type_get_attack(it.td);
++        if (!church && attack <= 0) continue;
++        if (++hostiles > 2 || area != map_area(at, 2)) return NULL;
++        if (!church && ((cls != CLS_LAND && cls != CLS_LAND_CITIZEN) ||
++            attack > 2 * unit_type_get_attack(td) || unit_range(other) > 2.0f ||
++            unit_get_hp(other) > 2 * unit_get_hp(u))) return NULL;
++        if (d < nearest && attack_bonus(td, it.td, (int)pi, player_get_index(owner)) > 0) {
++            target = other;
++            nearest = d;
++        }
++    }
++    return workers >= 5 && workers >= 3 * hostiles ? target : NULL;
++}
++
++internal void citizen_defend_tick(void) {
++    uint32_t now = game_time();
++    if (now < g_citizen_defend_scan) g_citizen_defend_scan = 0;
++    if (g_mp || g_set.vanilla_compatible || now - g_citizen_defend_scan < 1700) return;
++    g_citizen_defend_scan = now;
++    ee_player *player = local_player();
++    if (!player || !player_is_human(player)) return;
++    unsigned budget = 16;
++    FOR_PLAYER_UNITS(u, player) {
++        if (!budget) break;
++        if (!gold_citizen(u) || !unit_alive(u) || !unit_on_map(u) || unit_get_frozen(u)) continue;
++        int working = nh_citizen_working(u);
++        if (!working && (unit_get_goal(u) || unit_orders(u) || unit_ai_state_id(u) != 5000)) continue;
++        ee_unit *target = nh_citizen_threat(u, player);
++        void *mem = target ? goal_attack_alloc() : NULL;
++        ee_goal *attack = mem ? goal_attack_init(mem, u, target) : NULL;
++        if (!attack) continue;
++        if (working) {
++            if (!unit_interrupt_order(u, attack)) continue;
++        } else {
++            unit_assign_goal(u, attack, 0, 0);
++            unit_set_state(u, 0x1F40);
++            unit_type_goal_assigned(unit_get_type_data(u), u);
++        }
++        budget--;
++        if (g_log) fprintf(g_log, "# citizen defend: %u targets %u\n",
++                           (unsigned)unit_get_serial(u), (unsigned)unit_get_serial(target));
++    }
++}
+diff --git a/dll/engine/work_places.c b/dll/engine/work_places.c
+index f55ef880..1516ffa6 100644
+--- a/dll/engine/work_places.c
++++ b/dll/engine/work_places.c
+@@ -17,7 +17,7 @@
+ // (site_gatherers), so a second click while the first ones still walked gave their places away again. A field not built
+ // yet is a place for its builder, who farms it after; a Robotic Farm is none (it farms itself).
+ // Several citizens on a field itself: one silo beside it - the silo's command, the game's choice; none or two - the
+-// field's one place. The game's own command stays: for one citizen on a field, a field to be built, a tree, animals; a
++// field's available places. The game's own command stays for a field to be built, a tree, animals; a
+ // mine's or a patch's queued with shift; a selection without citizens; the mod's own orders (msg_as_begin: the scenario
+ // editor's).
+ // Both commands are carried out in the simulation on every PC, on the sender's selection (kept in step by the select
+@@ -61,12 +61,12 @@ internal int wp_selected(void *grp, unsigned n, ee_unit *u) {
+     for (unsigned i = 0; i < n; i++) if (group_get(grp, i) == u) return 1;
+     return 0;
+ }
+-// how many work at a site of the gather command: a mine (stone, gold, iron) or a forage patch the game's 6, a field one;
++// how many work at a site of the gather command: a mine (stone, gold, iron) or a forage patch the game's 6, a finished field two;
+ // 0 empty or none of these
+ internal int wp_site_room(ee_unit *s) {
+     int r = s && unit_get_amount(s) > 0 ? unit_get_resource(s) : 0;
+     if ((r >= 4 && r <= 6) || (r == 2 && unit_type_id(s) == UT(RES_FORAGE_BUSH))) return (int)table_value(0x16);
+-    return r && field_farmed(unit_type_id(s)) ? 1 : 0;
++    return r && unit_is_built(s) && field_farmed(unit_type_id(s)) ? 2 : 0;
+ }
+ // New Horizons: AoC Advanced Mining has a per-player quota, above the global normal limit.
+ internal int wp_player_room(ee_player *pl, ee_unit *s) {
+@@ -115,7 +115,7 @@ internal int wp_click(ee_player *pl, ee_unit *site, ee_msg *click, enum wp_kind
+         list_add(cit, nc, u);
+         list_add(job, nj, 0);
+     }
+-    if (!nc || nj != nc || (kind == WP_SITE && nc == 1 && field_farmed(unit_type_id(site)))) return 0;
++    if (!nc || nj != nc) return 0;
+ 
+     ee_unit *place[WP_FIELDS] = { NULL };   // the silo's fields; a site is one place for several
+     int room[WP_FIELDS] = { 0 }, id[WP_FIELDS], np = 0;
+@@ -132,7 +132,7 @@ internal int wp_click(ee_player *pl, ee_unit *site, ee_msg *click, enum wp_kind
+             ivec2 p = unit_get_tile(f);
+             int dx = abs(p.x - c.x), dy = abs(p.y - c.y);
+             if ((dx != 0 && dx != 2) || (dy != 0 && dy != 2) || !(dx + dy)) continue;   // the game's 8 (0x636C0E)
+-            place[np] = f; room[np++] = 1;
++            place[np] = f; room[np++] = unit_is_built(f) ? 2 : 1;
+         }
+     }
+     for (int k = 0; k < np; k++) id[k] = unit_get_serial(place[k]);
+@@ -165,8 +165,9 @@ internal int wp_click(ee_player *pl, ee_unit *site, ee_msg *click, enum wp_kind
+         }
+         if (bi < 0) break;
+         room[bk]--; job[bi] = 1; sent++;
+-        if (kind != WP_SILO) list_add(go, ngo, cit[bi]);
+-        else send_to_field(place[bk], cit[bi]);   // built: he farms it; else he builds it, then farms it
++        int farm = kind == WP_SILO || (kind == WP_SITE && field_farmed(unit_type_id(place[bk])));
++        if (farm) send_to_field(place[bk], cit[bi]);
++        else list_add(go, ngo, cit[bi]);
+     }
+ 
+     // who stays selected: all but the citizens with a place (a soldier too)
+diff --git a/dll/game/api/goal.c b/dll/game/api/goal.c
+index 7c699e46..024ed296 100644
+--- a/dll/game/api/goal.c
++++ b/dll/game/api/goal.c
+@@ -72,6 +72,12 @@ internal inline int goal_is_build(const ee_goal *g) { return *(const uintptr_t *
+ internal inline int goal_is_load(const ee_goal *g) { return *(const uintptr_t *)g == data_goal_vt_goal_load; }
+ internal inline int goal_is_unload(const ee_goal *g) { return *(const uintptr_t *)g == data_goal_vt_goal_unload; }
+ internal inline int goal_is_garrison(const ee_goal *g) { return *(const uintptr_t *)g == vt_eeug_load_garrison; }
++internal inline int goal_is_explore(const ee_goal *g) { return *(const uintptr_t *)g == vt_eeug_explore; }
++internal ee_goal *goal_explore_new(void) {
++    void *mem = game_new(0x4c);
++    uintptr_t ctor = build_is("aoc") ? 0x621420 : 0x60ec79;
++    return mem ? ((ee_goal *(__thiscall *)(void *, int))ctor)(mem, 0) : NULL;
++}
+ internal inline int goal_is_gather(const ee_goal *g) { return *(const uintptr_t *)g == vt_eeug_gather; }
+ internal inline int goal_is_cast(const ee_goal *g) { return *(const uintptr_t *)g == vt_eeug_cast_calamity; }   // a power cast (EEUGCastCalamity)
+ internal inline int goal_is_heal(const ee_goal *g) { return *(const uintptr_t *)g == vt_eeug_heal_unit; }   // a heal (EEUGHealUnit)
+diff --git a/dll/game/api/unit.c b/dll/game/api/unit.c
+index cd3f5fa8..38f6cfcc 100644
+--- a/dll/game/api/unit.c
++++ b/dll/game/api/unit.c
+@@ -71,6 +71,30 @@ internal inline ee_goal *unit_order_at(ee_unit *u, int i) {
+     if (blk >= blocks) blk -= blocks;
+     return ((ee_goal ***)*(void **)(q + 4))[blk][pos & 0x3FF];
+ }
++
++// In both editions assign_goal with append set preserves the old orders
++// and inserts the temporary goal at the front.
++internal inline void unit_type_goal_assigned(ee_unit_type *td, ee_unit *u);
++internal void unit_reset_movement(ee_unit *u) {
++    while (unit_get_waypoints_left(u) > 0 && !unit_pop_waypoint(u)) {}
++    unit_set_speed(u, 0);
++    unit_set_moving(u, 0);
++    unit_set_arrived(u, 0);
++}
++internal int unit_interrupt_order(ee_unit *u, ee_goal *next) {
++    int count = unit_orders(u);
++    ee_goal *current = unit_get_goal(u);
++    if (count < 1 || !current || unit_order_at(u, 0) != current || unit_get_goal_object(u) != current) {
++        OBJ_DELETE(next);
++        return 0;
++    }
++    unit_assign_goal(u, next, 1, 0);
++    if (unit_orders(u) != count + 1 || unit_order_at(u, 0) != next) return 0;
++    unit_reset_movement(u);
++    unit_set_state(u, 0x1F40);
++    unit_type_goal_assigned(unit_get_type_data(u), u);
++    return 1;
++}
+ // its orders dropped and at rest, as the player's Halt leaves it - all of them: the slot emptied first, as
+ // EEMStopActiveGroup does (the Halt's drop_goals alone left a hunting citizen its attack and its gathering) - and its
+ // next behaviour as the Halt asks it (its idle case: the unit settled as the game's own Halt leaves it). The player's AoC
+diff --git a/dll/settings/rows.h b/dll/settings/rows.h
+index 96ccc354..57724e9c 100644
+--- a/dll/settings/rows.h
++++ b/dll/settings/rows.h
+@@ -1,6 +1,6 @@
+ // GENERATED by scripts/build/gen_settings.py from dll_cs/settings/*.cs (ageofai.ini's keys) - not edited by hand:
+ // a setting is a field there (dll_cs/settings/settings.cs: the format), config/ageofai.ini is made of them too.
+-// generated: rows.h d0a9e5128ecb03d1, ageofai.ini 6b852499eeb101b5
++// generated: rows.h 2ee9c307dd4588e1, ageofai.ini 2a9a321063014683
+ // THE SETTINGS: the keys of ageofai.ini (and the test ini's own), one row each - its kind, section, key, default and
+ // the kind's limits - in the shipped file's order. settings.c makes the rows g_set (g_set.lead_targets: the value in
+ // force), read once when the DLL loads; what a setting means is told in config/ageofai.ini above its key (the file is the
+@@ -82,6 +82,7 @@
+     X(FLAG,   general,  transport_unload_spread,  1, 0, 0) \
+     X(FLAG,   general,  gather_places,            1, 0, 0) \
+     X(FLAG,   general,  build_retry,              1, 0, 0) \
++    X(FLAG,   general,  naval_explore_repairs,    0, 0, 0) \
+     X(FLAG,   general,  units_first,              0, 0, 0) \
+     X(CHOICE, general,  answer_fire,              "game", "game,all,computers", 0) \
+     X(CHOICE, general,  nearest_first,            "all", "game,all,computers", 0) \
+@@ -866,6 +867,7 @@
+     W(transport_unload_spread,  "0") \
+     W(gather_places,            "0") \
+     W(build_retry,              "0") \
++    W(naval_explore_repairs,    "0") \
+     W(units_first,              "0") \
+     W(answer_fire,              "game") \
+     W(nearest_first,            "game") \
+diff --git a/dll/test/control.c b/dll/test/control.c
+index 0b0b35fa..5ea98df0 100644
+--- a/dll/test/control.c
++++ b/dll/test/control.c
+@@ -714,10 +714,15 @@ internal void script_triggers(uint32_t now);   // scripts.c: the setup scripts'
+ internal void fm_tick(void);            // fleetmove.c: `fmove trace`
+ internal void ff_linger_tick(void);     // groupmove.c: units of an arrived formation back to their spots
+ internal void build_retry_tick(void);   // buildretry.c: citizens that stopped a tile off a building site sent again
++internal void build_resume_tick(void);
+ internal void work_places_tick(void);   // work_places.c: citizens that gave up their way into a building to populate sent again
+ internal void walls_safe_point(void);   // walls.c: the scenario editor's walls, after its place actions
+ internal void units_first_tick(void);   // unitsfirst.c: a unit shooting a building looks for an enemy unit between shots
+ internal void mapgen_safe_point(int running);  // mapgen.c: a start's citizens taken aboard (THE START)
++internal void naval_explore_tick(void);
++internal void citizen_defend_tick(void);
++internal void idle_rally_tick(void);
++internal void nh_mouse_triple_tick(void);
+ internal void answer_fire_tick(void);   // unitsfirst.c: an idle unit shot from beyond its reply range goes for its attacker
+ internal void nearest_first_tick(void);   // unitsfirst.c: a unit walking after its own pick turns on a nearer enemy
+ internal void spoils_tick(void);        // spoils.c: a resigned player's buildings and units
+@@ -825,6 +830,8 @@ internal int sim_started(void);
+ internal void god_orders_step(void);   // engine/editor_orders.c
+ internal void safe_point(void) {
+     if (sim_started()) {
++        idle_rally_tick();
++        nh_mouse_triple_tick();
+         gold_mining_tick();
+         neutral_safe_point();   // the simulation's thread noted: the neutral stance's flips (game/neutral.c)
+         god_orders_step();   // IN GODVIEW TOO: the one selected unit's orders drawn - paused too
+@@ -833,9 +840,12 @@ internal void safe_point(void) {
+         aim_tick();
+         ff_linger_tick();
+         build_retry_tick();
++        build_resume_tick();
+         work_places_tick();
+         units_first_tick();
+         answer_fire_tick();
++        naval_explore_tick();
++        citizen_defend_tick();
+         nearest_first_tick();
+         spoils_tick();
+         fm_tick();
+diff --git a/dll_cs/settings/general.cs b/dll_cs/settings/general.cs
+index 1afb5d5a..1efbdff0 100644
+--- a/dll_cs/settings/general.cs
++++ b/dll_cs/settings/general.cs
+@@ -154,6 +154,9 @@ class general
+         /// 0 = the original (it stands idle next to the site)
+         [vanilla(false)]
+         bool build_retry = true;
++        /// Naval exploration repairs: ships below 35% health return to a reachable friendly dock, then resume exploring at 80%.
++        [vanilla(false)]
++        bool naval_explore_repairs = false;
+         /// A unit that picked a building to attack by itself turns on the nearest enemy unit within its range + 4 tiles between
+         /// its shots (the original keeps shooting the building while the enemy's soldiers shoot it). Every player's units; an
+         /// ordered attack is never changed. 0 = the original

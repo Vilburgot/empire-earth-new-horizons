@@ -10,6 +10,8 @@ As mudanças da integração publicada na 2.4.0 e mantidas na 2.5.0 estão em [N
 
 A versão 2.5.0 acrescenta [ambulâncias, maior raio destrutivo dos mísseis e vozes robotizadas](25-ambulancias-misseis-e-vozes-robotizadas.md). Esse capítulo explica a produção pelo hospital, o tratamento apenas com o veículo parado, os dois modelos por período e os novos conjuntos de voz. Esses recursos estão incluídos no instalador completo 2.5.0.
 
+A versão 2.7.3 inclui dois trabalhadores por campo, um botão para reunir cidadãos ociosos, defesa em grupo e retomada de obras, exploração naval com reparo opcional na doca e dez falas por herói. O [capítulo de jogabilidade da 2.7.3](31-citizen-orders-and-naval-exploration.md) explica as novidades e os novos padrões de Initiative.
+
 ## Initiative: iniciativa do aldeão
 
 **Initiative** permite que um aldeão homem ocioso procure trabalho em uma mina de pedra, ouro ou ferro. A ideia é ajudar no abastecimento da colônia quando o jogador está ocupado em outra parte do mapa. Essa iniciativa se limita à mineração: não escolhe construções, não pesquisa tecnologias e não organiza toda a economia.

@@ -4,6 +4,16 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.3
+
+- **Reúna os cidadãos ociosos.** Clique na bandeira à esquerda do minimapa e depois clique com o botão direito em terreno livre para marcar o ponto de encontro. Quem já tem trabalho ou ordem na fila continua na tarefa.
+- **Organize os trabalhadores em grupo.** Clique três vezes em uma aldeã para selecionar só as aldeãs na tela. A Initiative delas começa desligada e pode ser ativada no botão redondo. Cada campo pronto aceita dois trabalhadores.
+- **Retome tarefas interrompidas.** Um grupo de cidadãos pode enfrentar até dois inimigos fracos próximos, incluindo sacerdotes, e voltar à tarefa que estava na fila. Uma obra sem trabalhadores pode receber um substituto. O jogo avisa quando alguém precisa vir de mais longe.
+- **Mantenha os barcos explorando.** Os barcos podem tentar outra rota quando ficam presos. Os armados podem enfrentar inimigos próximos e retomar a exploração. Ative **Naval exploration repairs** no Age of AI Config para barcos com menos de 35% de vida procurarem uma doca amiga alcançável e saírem quando chegarem a 80%. A opção vem desligada.
+- **Ouça mais falas dos heróis.** Cada herói tem dez falas originais em inglês com vozes sintéticas. Cinco são de seleção e cinco respondem a ordens. O instalador inclui 1.400 falas para Empire Earth e 1.500 para The Art of Conquest.
+
+[Guia de jogabilidade](docs/31-citizen-orders-and-naval-exploration.md).
+
 ## 2.7.2
 
 - Corrige uma queda nos dois jogos, presente desde a 2.7.0, que podia acontecer quando um jogador da IA tinha um dos 150 personagens por época e procurava melhorias para comprar. Os personagens apontavam para uma tabela de melhorias que não existe. Agora cada um usa a tabela da unidade original em que se baseia, e tanto a IA quanto o jogador podem melhorá-los como as outras unidades.

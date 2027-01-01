@@ -228,6 +228,14 @@
     {
       "en": "reports/release-2.7.2-notes.md",
       "pt": "reports/release-2.7.2-notes.pt-BR.md"
+    },
+    {
+      "en": "docs/en/31-citizen-orders-and-naval-exploration.md",
+      "pt": "docs/31-citizen-orders-and-naval-exploration.md"
+    },
+    {
+      "en": "reports/release-2.7.3-notes.md",
+      "pt": "reports/release-2.7.3-notes.pt-BR.md"
     }
   ],
   "unchanged": [
@@ -249,5 +257,5 @@
     "setup/licenses/Tcl-license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
     "setup/licenses/Tk-license.terms": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
   },
-  "chapter_count": 30
+  "chapter_count": 31
 }

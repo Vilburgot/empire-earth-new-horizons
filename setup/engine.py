@@ -46,9 +46,19 @@ def atomic(path, data):
             os.unlink(name)
 
 
-def ensure_closed():
+def ensure_closed(games):
     if os.name != 'nt':
         return
+    import ctypes
+    from ctypes import wintypes
+
+    kernel = ctypes.WinDLL('kernel32', use_last_error=True)
+    kernel.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
+    kernel.OpenProcess.restype = wintypes.HANDLE
+    kernel.CloseHandle.argtypes = (wintypes.HANDLE,)
+    kernel.QueryFullProcessImageNameW.argtypes = (wintypes.HANDLE, wintypes.DWORD, wintypes.LPWSTR,
+                                                 ctypes.POINTER(wintypes.DWORD))
+    roots = {Path(game).resolve() for game in games.values()}
     for executable in ['Empire Earth.exe', 'EE-AOC.exe']:
         result = subprocess.run(['tasklist', '/FI', 'IMAGENAME eq ' + executable, '/FO', 'CSV', '/NH'],
                                 capture_output=True, creationflags=0x08000000)
@@ -56,8 +66,24 @@ def ensure_closed():
             raise RuntimeError('Não foi possível consultar os processos do Windows.')
         # Image names are ASCII; tasklist messages use the local Windows code page.
         for row in csv.reader(io.StringIO(result.stdout.decode('utf8', errors='replace'))):
-            if row and row[0].lower() == executable.lower():
-                raise RuntimeError('Feche ' + executable + ' antes de instalar ou desinstalar.')
+            if not row or row[0].lower() != executable.lower():
+                continue
+            process = kernel.OpenProcess(0x1000, False, int(row[1]))
+            if not process:
+                if ctypes.get_last_error() == 87:  # Process exited after tasklist.
+                    continue
+                raise RuntimeError('Não foi possível localizar o processo ' + executable + '.')
+            try:
+                path = ctypes.create_unicode_buffer(32768)
+                size = wintypes.DWORD(len(path))
+                if not kernel.QueryFullProcessImageNameW(process, 0, path, ctypes.byref(size)):
+                    if ctypes.get_last_error() in (6, 31, 87):  # Process exited.
+                        continue
+                    raise RuntimeError('Não foi possível localizar o processo ' + executable + '.')
+                if Path(path.value).resolve().parent in roots:
+                    raise RuntimeError('Feche o jogo desta pasta antes de continuar: ' + path.value)
+            finally:
+                kernel.CloseHandle(process)
 
 
 def folders(args, manifest):

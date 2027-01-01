@@ -16,17 +16,19 @@ Version **2.7.1** rebuilds the models, textures and icons of those characters to
 
 Version **2.7.2** fixes a crash in matches where an AI player recruited one of these characters. Anyone on 2.7.0 or 2.7.1 should update.
 
+Version **2.7.3** adds a rally button for idle citizens, two workers per field, construction recovery, naval exploration improvements and ten voice lines per hero. [Gameplay and controls](docs/en/31-citizen-orders-and-naval-exploration.md).
+
 Changes use game databases, differential executable patches and an Age of AI extension. The installer checks files and keeps backups for updating or reversing installation.
 
 **New here? Read the [features and gameplay guide](docs/en/23-guia-de-funcoes-e-jogabilidade.md).** It explains what each feature does, where to find it, why it was added and how it changes a match, including Initiative, search radius, mining, transports and special units. [All documentation](docs/README.md), including technical and historical chapters, is available in English and Brazilian Portuguese through each page's language links.
 
 ## Install and update
 
-**[Download Windows installer 2.7.2](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.2)** · **[Installation and update guide](INSTALL.md)**
+**[Download Windows installer 2.7.3](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.3)** · **[Installation and update guide](INSTALL.md)**
 
 The offline installer includes the complete roster, both original New Horizons ambulance models, Age of AI and all additional voice lines. It requires a compatible game installation.
 
-Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.7.1**.
+Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.7.2**.
 
 Updates are **always manual**: download the new EXE from GitHub, choose the same folder and click **Instalar / atualizar** (install/update). Managed versions from 2.0.0 are recognized, INI preferences are retained and the original backup is preserved. **Voltar versão** rolls back the last update; **Desinstalar** restores the state before the first managed installation. There are no background version checks, downloads or updates.
 
