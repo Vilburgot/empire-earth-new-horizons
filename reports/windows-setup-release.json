@@ -1,32 +1,26 @@
 {
   "published": true,
-  "tag": "setup-v2.6.0",
-  "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.6.0",
-  "commit": "458688c60ffa4a32698a85e21623110a2c82bf78",
+  "tag": "setup-v2.7.0",
+  "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.0",
+  "commit": "e4f9b608b98b710889a874d4d7ec4517eeabec94",
   "assets": [
     {
-      "name": "EmpireEarthNewHorizons-Setup-2.6.0.exe",
-      "bytes": 45841208,
-      "sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
-      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.6.0/EmpireEarthNewHorizons-Setup-2.6.0.exe"
+      "name": "EmpireEarthNewHorizons-Setup-2.7.0.exe",
+      "bytes": 68958865,
+      "sha256": "cb7016878985a4fc10efd667840015da9d9e1c30c1bf5b4d72078a3a3c5c1c3a",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.0/EmpireEarthNewHorizons-Setup-2.7.0.exe"
     },
     {
-      "name": "LEIA-ME.txt",
-      "bytes": 3574,
-      "sha256": "000d52718e33d22e3dff54e0ec273fcf36da142907abc4ac145641092eedf64a",
-      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.6.0/LEIA-ME.txt"
+      "name": "NewHorizons-2.7.0-Corresponding-Source.zip",
+      "bytes": 56338367,
+      "sha256": "6c4026f9d687ebc640dc7ab83dc4f1c7bd6a739bb7f103c8ff749416989bfddb",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.0/NewHorizons-2.7.0-Corresponding-Source.zip"
     },
     {
-      "name": "NewHorizons-2.6.0-Corresponding-Source.zip",
-      "bytes": 46485837,
-      "sha256": "f4adf62eceae7995dddf697d7a45817076b8b85752196358ef16f410a1a2ffe9",
-      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.6.0/NewHorizons-2.6.0-Corresponding-Source.zip"
-    },
-    {
-      "name": "SHA256SUMS.txt",
-      "bytes": 295,
-      "sha256": "d7a501a48f7b3c736791be0f0addcd2c94690dfc727fee8d63c738486ee195bc",
-      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.6.0/SHA256SUMS.txt"
+      "name": "SHA256SUMS-2.7.0.txt",
+      "bytes": 216,
+      "sha256": "d215761cf998c734dc57d6747ca4f7104e7fcc55bc665ae1495547fe3573eb8d",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.0/SHA256SUMS-2.7.0.txt"
     }
   ],
   "downloads_verified": true
