@@ -8,7 +8,7 @@ O New Horizons pode melhorar os modelos das unidades a pé e montadas do própri
 
 ## Como usar
 
-O instalador 2.7.0 não faz isso. As unidades modernizadas derivam da arte do jogo, e este projeto não distribui essa arte. Por isso publicamos uma ferramenta que lê o `data.ssa` da sua instalação e gera os arquivos no seu computador. Ela precisa de Python 3, numpy e Pillow.
+O instalador não faz isso. As unidades modernizadas derivam da arte do jogo, e este projeto não distribui essa arte. Por isso publicamos uma ferramenta que lê o `data.ssa` da sua instalação e gera os arquivos no seu computador. Ela precisa de Python 3, numpy e Pillow.
 
 Para gerar numa pasta `modernized-units` e conferir, sem tocar no jogo:
 

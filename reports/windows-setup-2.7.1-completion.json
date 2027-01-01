@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "version": "2.7.1",
+  "exe": "EmpireEarthNewHorizons-Setup-2.7.1.exe",
+  "exe_sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
+  "exe_bytes": 75028558,
+  "upstream_commit": "afa962e82a976a9fc3f081b7f86346406214d182",
+  "offline": true,
+  "clean_install": true,
+  "direct_upgrade_paths": [
+    "2.0.0",
+    "2.1.0",
+    "2.2.0",
+    "2.3.0",
+    "2.4.0",
+    "2.5.0",
+    "2.6.0",
+    "2.7.0"
+  ],
+  "rollback_and_uninstall": true,
+  "interrupted_recovery": true,
+  "hero_native": [
+    {
+      "game": "ee",
+      "hero": "Conan",
+      "id": 724,
+      "produced": true,
+      "model_loaded": true,
+      "recruitment_expires": true,
+      "recruit_survives": true
+    },
+    {
+      "game": "aoc",
+      "hero": "Pit",
+      "id": 871,
+      "produced": true,
+      "model_loaded": true,
+      "recruitment_expires": true,
+      "recruit_survives": true
+    }
+  ],
+  "available_heroes": {
+    "ee": 140,
+    "aoc": 150
+  },
+  "voice_files": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "public_ambulance_assets": "Original New Horizons models",
+  "documentation_pairs": 55
+}

@@ -173,7 +173,7 @@ def main():
             import probe_installed_heroes
             hero_cases = list(probe_installed_heroes.run(w, root))
             assert len(hero_cases) == 2
-            (r / 'reports/windows-setup-2.7.0-heroes-native.json').write_text(json.dumps(hero_cases, indent=2))
+            (r / f"reports/windows-setup-{manifest['version']}-heroes-native.json").write_text(json.dumps(hero_cases, indent=2))
             events.append('Native recruitment completed and expired at the correct epoch in both games, with the AoC expanded type table in use')
             # Remove only prerequisites created by this test, retaining setup-managed files.
             managed = {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in info['patches']}

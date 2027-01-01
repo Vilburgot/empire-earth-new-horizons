@@ -220,6 +220,10 @@
     {
       "en": "reports/release-2.7-notes.md",
       "pt": "reports/release-2.7-notes.pt-BR.md"
+    },
+    {
+      "en": "reports/release-2.7.1-notes.md",
+      "pt": "reports/release-2.7.1-notes.pt-BR.md"
     }
   ],
   "unchanged": [

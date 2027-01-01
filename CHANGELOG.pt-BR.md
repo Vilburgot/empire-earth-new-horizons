@@ -4,10 +4,11 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
-## Depois da 2.7.0 (no repositório, sem instalador novo)
+## 2.7.1
 
 - Refaz os modelos, as texturas e os ícones dos 150 personagens por época para acompanhar o visual das unidades originais: proporções do jogo, roupa na cor do jogador, sombra pintada e poses conforme a arma. Custos, atributos e locais de recrutamento não mudam. [Modelos, skins e ícones](docs/29-herois-por-epoca.md#modelos-skins-e-ícones).
-- Acrescenta uma ferramenta que moderniza as unidades a pé e montadas originais: mais triângulos e texturas de 256×256, geradas a partir da sua cópia do jogo, com backup e opção de desfazer. [Como usar](docs/30-unidades-modernizadas.md).
+- Acrescenta uma ferramenta que moderniza as unidades a pé e montadas originais: mais triângulos e texturas de 256×256, geradas a partir da sua cópia do jogo, com backup e opção de desfazer. Ela roda separada do instalador. [Como usar](docs/30-unidades-modernizadas.md).
+- O instalador completo funciona offline no jogo original compatível e atualiza diretamente as versões gerenciadas da 2.0.0 à 2.7.0. [Guia de instalação](INSTALL.pt-BR.md).
 
 ## 2.7.0
 

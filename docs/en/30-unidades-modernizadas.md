@@ -8,7 +8,7 @@ New Horizons can improve Empire Earth's own models for on-foot and mounted units
 
 ## How to use it
 
-Installer 2.7.0 does not do this. The modernized units derive from the game's artwork, which this project does not distribute. Instead, we publish a tool that reads `data.ssa` from your installation and generates the files on your computer. It needs Python 3, numpy and Pillow.
+The installer does not do this. The modernized units derive from the game's artwork, which this project does not distribute. Instead, we publish a tool that reads `data.ssa` from your installation and generates the files on your computer. It needs Python 3, numpy and Pillow.
 
 To generate into a `modernized-units` folder for inspection, leaving the game alone:
 

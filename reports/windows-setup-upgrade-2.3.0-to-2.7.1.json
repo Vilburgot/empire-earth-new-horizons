@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "version": "2.7.1",
+  "exe_sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
+  "isolated_fixture": "${TEMP}/eegc-setup-sg3olext",
+  "cases": [
+    "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+  ],
+  "actual_game_written": false,
+  "patched_files": 29,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "gui_visual_review": false,
+  "native_fixture_tested": false,
+  "target_has_python_requirement": false,
+  "previous_release_upgrade_tested": true,
+  "previous_exe_sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
+  "previous_exe_name": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "game": "ee",
+    "hero": "Conan",
+    "id": 724,
+    "produced": true,
+    "model_loaded": true,
+    "recruitment_expires": true,
+    "recruit_survives": true
+  },
+  {
+    "game": "aoc",
+    "hero": "Pit",
+    "id": 871,
+    "produced": true,
+    "model_loaded": true,
+    "recruitment_expires": true,
+    "recruit_survives": true
+  }
+]

@@ -12,7 +12,7 @@ The project was formerly Empire Earth Gold Customizations. Its repository is now
 
 Version **2.7.0** adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks and Archery Range. The release also updates the Age of AI base to `afa962e8`. [Character guide](docs/en/29-herois-por-epoca.md) · [Age of AI changes](docs/en/27-atualizacao-ageofai-afa962e8.md).
 
-After 2.7.0, the repository gained rebuilt models for these characters and a tool that [modernizes the original units](docs/en/30-unidades-modernizadas.md) from your own copy of the game. Installer 2.7.0 does not include either one.
+Version **2.7.1** rebuilds the models, textures and icons of those characters to match the original units. The repository also has a tool that [modernizes the original units](docs/en/30-unidades-modernizadas.md) from your own copy of the game; it runs separately from the installer.
 
 Changes use game databases, differential executable patches and an Age of AI extension. The installer checks files and keeps backups for updating or reversing installation.
 
@@ -20,11 +20,11 @@ Changes use game databases, differential executable patches and an Age of AI ext
 
 ## Install and update
 
-**[Download Windows installer 2.7.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.0)** · **[Installation and update guide](INSTALL.md)**
+**[Download Windows installer 2.7.1](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.1)** · **[Installation and update guide](INSTALL.md)**
 
 The offline installer includes the complete roster, both original New Horizons ambulance models, Age of AI and all additional voice lines. It requires a compatible game installation.
 
-Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.6.0**.
+Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.7.0**.
 
 Updates are **always manual**: download the new EXE from GitHub, choose the same folder and click **Instalar / atualizar** (install/update). Managed versions from 2.0.0 are recognized, INI preferences are retained and the original backup is preserved. **Voltar versão** rolls back the last update; **Desinstalar** restores the state before the first managed installation. There are no background version checks, downloads or updates.
 

@@ -12,7 +12,7 @@ O projeto se chamava Empire Earth Gold Customizations. O repositório agora est�
 
 A versão **2.7.0** acrescenta dez personagens recrutáveis por época, com 140 no Empire Earth e 150 no Art of Conquest. Recrute-os no Barracks e no Archery Range. A versão também atualiza a base do Age of AI para `afa962e8`. [Guia dos personagens](docs/29-herois-por-epoca.md) · [Mudanças do Age of AI](docs/27-atualizacao-ageofai-afa962e8.md).
 
-Depois da 2.7.0, o repositório recebeu modelos refeitos para esses personagens e uma ferramenta que [moderniza as unidades originais](docs/30-unidades-modernizadas.md) a partir da sua cópia do jogo. O instalador 2.7.0 não inclui nenhum dos dois.
+A versão **2.7.1** refaz os modelos, as texturas e os ícones desses personagens para acompanhar as unidades originais. O repositório também tem uma ferramenta que [moderniza as unidades originais](docs/30-unidades-modernizadas.md) a partir da sua cópia do jogo; ela roda separada do instalador.
 
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 
@@ -20,11 +20,11 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.7.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.0)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
+**[Baixar o instalador Windows 2.7.1](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.1)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
 
 O instalador offline inclui o elenco completo, os dois modelos de ambulância do próprio New Horizons, o Age of AI e todas as falas adicionais. É necessária uma instalação compatível do jogo.
 
-Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.6.0**.
+Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.0**.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 

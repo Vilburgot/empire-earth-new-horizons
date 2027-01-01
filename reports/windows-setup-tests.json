@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "version": "2.7.0",
-  "exe_sha256": "cb7016878985a4fc10efd667840015da9d9e1c30c1bf5b4d72078a3a3c5c1c3a",
-  "isolated_fixture": "${TEMP}/eegc-setup-uw56nwkp",
+  "version": "2.7.1",
+  "exe_sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
+  "isolated_fixture": "${TEMP}/eegc-setup-g7ndebcj",
   "cases": [
     "Frozen GUI constructed; button bindings and busy states checked",
     "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",

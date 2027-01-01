@@ -194,7 +194,7 @@ def main():
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md', 'CHANGELOG.md',
                          'README.pt-BR.md', 'INSTALL.pt-BR.md', 'CONTRIBUTING.pt-BR.md', 'NOTICE.pt-BR.md', 'CHANGELOG.pt-BR.md',
                          'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1',
-                         'assets/heroes/catalog.json', 'assets/heroes/models.json']:
+                         'assets/heroes/catalog.json', 'assets/heroes/models.json', 'assets/heroes/looks.txt']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
     with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as v02:

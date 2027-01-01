@@ -114,7 +114,7 @@ O jogo permanece de **32 bits**. Large Address Aware permite até **4 GiB de esp
 
 ## Instalar e consultar os detalhes
 
-A instalação de desenvolvimento avançou para o [Age of AI afa962e8](27-atualizacao-ageofai-afa962e8.md), com preservação das preferências e dos recursos anteriores. A [ambulância convertida da instalação local de GTA](28-ambulancia-modelo-local.md) muda a aparência e conserva o funcionamento médico; seus arquivos derivados ficam fora dos pacotes públicos. O [elenco de ficção por época](29-herois-por-epoca.md) também está instalado localmente, com dez personagens por período e recrutamento nos prédios normais. O instalador 2.7.0 reúne a atualização do Age of AI, o elenco e os modelos de ambulância do próprio projeto.
+A instalação de desenvolvimento avançou para o [Age of AI afa962e8](27-atualizacao-ageofai-afa962e8.md), com preservação das preferências e dos recursos anteriores. A [ambulância convertida da instalação local de GTA](28-ambulancia-modelo-local.md) muda a aparência e conserva o funcionamento médico; seus arquivos derivados ficam fora dos pacotes públicos. O [elenco de ficção por época](29-herois-por-epoca.md) também está instalado localmente, com dez personagens por período e recrutamento nos prédios normais. O instalador atual reúne a atualização do Age of AI, o elenco e os modelos de ambulância do próprio projeto.
 
 As unidades a pé e montadas do jogo podem receber [modelos mais arredondados e texturas maiores](30-unidades-modernizadas.md), gerados no seu computador. É uma mudança visual opcional, sem efeito em custos, atributos ou regras.
 
