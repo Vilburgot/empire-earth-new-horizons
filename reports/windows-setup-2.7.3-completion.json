@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "version": "2.7.3",
+  "exe": "EmpireEarthNewHorizons-Setup-2.7.3.exe",
+  "exe_sha256": "60faae2357316cd5891dce638ebfdceab97173f8639ebcaf70e772231609b975",
+  "exe_bytes": 131809041,
+  "offline": true,
+  "clean_install": true,
+  "vanilla_verified_files": 4445,
+  "exact_previous_github_executables": true,
+  "direct_upgrade_paths": [
+    {
+      "from": "2.0.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthGoldCustomizations-Setup-2.0.0.exe",
+        "digest": "sha256:90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.1.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthGoldCustomizations-Setup-2.1.0.exe",
+        "digest": "sha256:4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.2.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthGoldCustomizations-Setup-2.2.0.exe",
+        "digest": "sha256:532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.3.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe",
+        "digest": "sha256:d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.4.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.4.0.exe",
+        "digest": "sha256:100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.5.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.5.0.exe",
+        "digest": "sha256:588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.6.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.6.0.exe",
+        "digest": "sha256:819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.7.0",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.7.0.exe",
+        "digest": "sha256:cb7016878985a4fc10efd667840015da9d9e1c30c1bf5b4d72078a3a3c5c1c3a"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": false
+    },
+    {
+      "from": "2.7.1",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.7.1.exe",
+        "digest": "sha256:4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": true
+    },
+    {
+      "from": "2.7.2",
+      "to": "2.7.3",
+      "asset": {
+        "name": "EmpireEarthNewHorizons-Setup-2.7.2.exe",
+        "digest": "sha256:b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df"
+      },
+      "updated": true,
+      "verified_files": 4445,
+      "rollback_confirmed": false
+    }
+  ],
+  "rollback_to_2_7_2": true,
+  "original_game_folders_written": false,
+  "voices_per_game": {
+    "ee": 1620,
+    "aoc": 1726
+  },
+  "native_checks": {
+    "ee_female_triple_click": true,
+    "aoc_idle_citizen_rally": true,
+    "two_farmers_both_engines": true,
+    "citizens_return_to_same_field_after_combat": true,
+    "replacement_builder_finished": true,
+    "distant_replacement_notice_with_coordinates": true,
+    "twelve_ships_moved_after_explore": true,
+    "exploring_fleet_engaged_hostile_ship": true,
+    "stop_preserved": true,
+    "dock_repair_resumed_explore_at_176_of_220": true,
+    "dock_repairs_disabled_by_default": true
+  },
+  "test_scope": "Clean install, all direct upgrades and file verification, plus rollback round trip from 2.7.2. The comprehensive parallel regression run also exercised other paths separately."
+}
