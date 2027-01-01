@@ -1,8 +1,8 @@
 {
-  "version": "2.7.1",
-  "file": "EmpireEarthNewHorizons-Setup-2.7.1.exe",
-  "bytes": 75028558,
-  "sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
+  "version": "2.7.2",
+  "file": "EmpireEarthNewHorizons-Setup-2.7.2.exe",
+  "bytes": 75174166,
+  "sha256": "b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df",
   "patches": 29,
   "voices": 226,
   "voices_per_game": {

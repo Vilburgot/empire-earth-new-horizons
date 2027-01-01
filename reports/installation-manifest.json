@@ -4357,7 +4357,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
       "bytes": 1746364,
-      "sha256": "959e3e48b101ead8b43d022d727c680aae1025750a0a84fa9f2cd669bba79fe0"
+      "sha256": "f564edf55d3ba5fc5eedc6c7b70a75a8913098bd8333d26350db042bcfb307e5"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
@@ -8492,7 +8492,7 @@
     {
       "path": "Empire Earth/Data/db/dbobjects.dat",
       "bytes": 1496068,
-      "sha256": "474e7dd3825b12d61260600f49b5f65ed3a0641fcae18b30207d00136271813d"
+      "sha256": "373de8de761a5cc7378f62fc5d9988f14952a4e2429dab5601008f661eea40e8"
     },
     {
       "path": "Empire Earth/Data/db/dbsounds.dat",

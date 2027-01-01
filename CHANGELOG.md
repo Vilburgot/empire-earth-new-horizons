@@ -4,6 +4,12 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.2
+
+- Fixes a crash in both games, present since 2.7.0, that could happen when an AI player owned one of the 150 epoch characters and looked for improvements to buy. The characters pointed to an improvement table that does not exist. Each now uses the table of the original unit it is based on, so the AI and the player can improve them like other units.
+- Adds an installer test in which the AI owns every character and buys improvements for them.
+- The complete offline installer handles compatible vanilla installations and direct updates from managed versions 2.0.0 through 2.7.1. [Installation guide](INSTALL.md).
+
 ## 2.7.1
 
 - Rebuilds the models, textures and icons of the 150 epoch characters to match the original units: the game's proportions, clothing in the player color, painted shadows and weapon-specific poses. Costs, stats and recruitment buildings stay the same. [Models, skins and icons](docs/en/29-herois-por-epoca.md#models-skins-and-icons).

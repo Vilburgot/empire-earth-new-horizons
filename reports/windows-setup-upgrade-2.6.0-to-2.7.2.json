@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "version": "2.7.2",
+  "exe_sha256": "b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df",
+  "isolated_fixture": "${TEMP}/eegc-setup-6_jzbey1",
+  "cases": [
+    "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+  ],
+  "actual_game_written": false,
+  "patched_files": 29,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "gui_visual_review": false,
+  "native_fixture_tested": false,
+  "target_has_python_requirement": false,
+  "previous_release_upgrade_tested": true,
+  "previous_exe_sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+  "previous_exe_name": "EmpireEarthNewHorizons-Setup-2.6.0.exe"
+}

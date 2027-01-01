@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "version": "2.7.1",
-  "exe_sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
-  "isolated_fixture": "${TEMP}/eegc-setup-g7ndebcj",
+  "version": "2.7.2",
+  "exe_sha256": "b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df",
+  "isolated_fixture": "${TEMP}/eegc-setup-vm3weqqh",
   "cases": [
     "Frozen GUI constructed; button bindings and busy states checked",
     "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
@@ -10,6 +10,7 @@
     "Installed ambulance: native hospital production/cost, healing and Digital model change in both games",
     "Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games",
     "Native recruitment completed and expired at the correct epoch in both games, with the AoC expanded type table in use",
+    "AI owned every hero in both games: all improvement tables valid, improvements bought for heroes, no crash",
     "Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed",
     "Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte",
     "220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",

@@ -1,0 +1,20 @@
+[
+  {
+    "game": "ee",
+    "heroes": 140,
+    "invalid_improvement_tables": 0,
+    "alive_types": 140,
+    "hero_types_improved_by_ai": 5,
+    "game_ms": 75000,
+    "passed": true
+  },
+  {
+    "game": "aoc",
+    "heroes": 150,
+    "invalid_improvement_tables": 0,
+    "alive_types": 150,
+    "hero_types_improved_by_ai": 5,
+    "game_ms": 75000,
+    "passed": true
+  }
+]

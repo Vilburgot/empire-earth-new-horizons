@@ -1,22 +1,22 @@
 {
   "passed": true,
   "default": "en",
-  "pairs": 55,
+  "pairs": 56,
   "chapters": 30,
-  "documents": 110,
+  "documents": 112,
   "links_checked": true,
   "evidence": [
     {
       "en": "README.md",
       "pt": "README.pt-BR.md",
-      "english_sha256": "8e071f92c58d4df20218a067bf319a796a61bff84c0e6a3643684369ecb5a366",
-      "portuguese_sha256": "d16a41a575078a7d6935914a7c6fec74d59e18a6dd58330b49848bf46787fd5e"
+      "english_sha256": "40067728499bd2c96e2bd00d394e786dcd1e41f85e26dbd10b3c4d0ed8ccc100",
+      "portuguese_sha256": "432a4f62e81bb0fd0b36a666dd7c5ea5d6ddd79c678ee4cfdf970dee7639a96b"
     },
     {
       "en": "INSTALL.md",
       "pt": "INSTALL.pt-BR.md",
-      "english_sha256": "71fee4c3c827165c5af772ffa3215292b8a6457ceb7d237666f04fbb74f3e37e",
-      "portuguese_sha256": "03803724ea16bc87f93b9e7a7e0462d0458fbbe973798757914047e63b11000b"
+      "english_sha256": "d7c5453329df83b06f0611e0a4f374b9e81cf5207702350f650031e8165fa65a",
+      "portuguese_sha256": "c5821039b39721fc8b80995410aabafcbfc55c113bf4801eb2afb7a75c6c3d5a"
     },
     {
       "en": "CONTRIBUTING.md",
@@ -33,8 +33,8 @@
     {
       "en": "CHANGELOG.md",
       "pt": "CHANGELOG.pt-BR.md",
-      "english_sha256": "409a1b7a7d3d5d5f71d8d641407d721a037f81aa51f934a428633c860bf2fe44",
-      "portuguese_sha256": "2fe85d9683a713b9a89a597e5fa61caa3d39fdc7039af938c5ba89a42498a0a2"
+      "english_sha256": "e38eba2c5da69b51ff317b30d5868e20f582fb00bf178af425e8f5b19685b386",
+      "portuguese_sha256": "599df42c8e544fbf8139604ad0e3f8506ce35699594b7ae571e9f8d17bd79806"
     },
     {
       "en": "docs/en/01-historico.md",
@@ -297,8 +297,8 @@
     {
       "en": "docs/en/29-herois-por-epoca.md",
       "pt": "docs/29-herois-por-epoca.md",
-      "english_sha256": "86b387388abe2f8f7b0bc645a0c35be349754b30f6035d1e98374de671f77aec",
-      "portuguese_sha256": "088f50a8e8b0cc34db25bc1a756a4d7ff1d2033c896abed2f077ac920650258b"
+      "english_sha256": "aad97030877fa1940aab8ebf8fbcfc3cae94e33cc77667d89aa18a5e230432ba",
+      "portuguese_sha256": "a17cb7dc7c6b18d25cd23c5cdcef7322d694c0b94f607fb0fec4935b4acef705"
     },
     {
       "en": "docs/en/30-unidades-modernizadas.md",
@@ -335,6 +335,12 @@
       "pt": "reports/release-2.7.1-notes.pt-BR.md",
       "english_sha256": "03963aea5c040990472e234a20341a175ac5959c05757bf96641119090240100",
       "portuguese_sha256": "1a7da8f5cf8ad9b4916242c6a073b4933a506ce25990542f596e9a3c4a6d8bc7"
+    },
+    {
+      "en": "reports/release-2.7.2-notes.md",
+      "pt": "reports/release-2.7.2-notes.pt-BR.md",
+      "english_sha256": "4b13811cf572134afb284f8982bb86aaadad8b8b8d23ca50e7af53464f6d3655",
+      "portuguese_sha256": "8df5803e94093b204af68108abd4ffa996c90a1dd5ce7d5b0eacdfff0d8b169f"
     }
   ],
   "official_license_texts_unchanged": true,

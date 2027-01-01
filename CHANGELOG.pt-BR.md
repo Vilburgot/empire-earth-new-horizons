@@ -4,6 +4,12 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.2
+
+- Corrige uma queda nos dois jogos, presente desde a 2.7.0, que podia acontecer quando um jogador da IA tinha um dos 150 personagens por época e procurava melhorias para comprar. Os personagens apontavam para uma tabela de melhorias que não existe. Agora cada um usa a tabela da unidade original em que se baseia, e tanto a IA quanto o jogador podem melhorá-los como as outras unidades.
+- Acrescenta ao teste do instalador uma partida em que a IA tem todos os personagens e compra melhorias para eles.
+- O instalador completo funciona offline no jogo original compatível e atualiza diretamente as versões gerenciadas da 2.0.0 à 2.7.1. [Guia de instalação](INSTALL.pt-BR.md).
+
 ## 2.7.1
 
 - Refaz os modelos, as texturas e os ícones dos 150 personagens por época para acompanhar o visual das unidades originais: proporções do jogo, roupa na cor do jogador, sombra pintada e poses conforme a arma. Custos, atributos e locais de recrutamento não mudam. [Modelos, skins e ícones](docs/29-herois-por-epoca.md#modelos-skins-e-ícones).

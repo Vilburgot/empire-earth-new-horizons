@@ -49,7 +49,9 @@ def prepare(key,folder,schema):
   damage=int((11+epoch*4)*(1.2 if weapon in ['greatsword','hammer','axe'] else .8 if ranged else 1))
   gold=100+epoch*20;iron=0 if epoch<2 else 50+epoch*15;food=110+epoch*12
   new=t.add(node['ID'],tid,group,Name=name,**{'Starting epoch':epoch,'Ending epoch':epoch,'Event ID':-1,'Object ID':id,'Is object?':1,'Language ID':row['description_string'],'dbbuttons.dat:0':bid,'Only in scenario':0,'Unlocked by tech':-1,'Unlocked by power':0,'Food cost':food,'Wood cost':60 if ranged else 0,'Stone cost':0,'Gold cost':gold,'Iron cost':iron,'Build time':45000+epoch*1500,'Last build object':prod,'Num of tech builders':1,'Hotkey ID':-1});new.extra=struct.pack('<i',prod)
-  unit=o.add(donor,id,Name=name,Health=hp,Attack=damage,Speed=.45 if epoch<7 else .5,**{'Language ID':row['name_string'],'dbgraphics.dat:0':gid,'dbbuttons.dat:0':bid,'dbtechtree.dat:0':tid,'Num techs it can build':0,'Graphic size':.43,'Population count':2,'Build rate':0.,'Iron gather rate':0.,'Gold gather rate':0.,'Stone gather rate':0.,'Wood gather rate':0.,'Hunt gather rate':0.,'Forage gather rate':0.,'Farm gather rate':0.,'Carry capacity':0.,'Updrade ID':-1,'Morale bonus':0})
+  unit=o.add(donor,id,Name=name,Health=hp,Attack=damage,Speed=.45 if epoch<7 else .5,**{'Language ID':row['name_string'],'dbgraphics.dat:0':gid,'dbbuttons.dat:0':bid,'dbtechtree.dat:0':tid,'Num techs it can build':0,'Graphic size':.43,'Population count':2,'Build rate':0.,'Iron gather rate':0.,'Gold gather rate':0.,'Stone gather rate':0.,'Wood gather rate':0.,'Hunt gather rate':0.,'Forage gather rate':0.,'Farm gather rate':0.,'Carry capacity':0.,'Morale bonus':0})
+  # The improvement table stays the donor's: the engine indexes dbupgrade.dat with it and never checks for -1.
+  assert unit['Updrade ID']>0
   for slot in slots:unit.set(**{slot:-1})
   # Avoid inheriting swordsman's obsolete upgrade or scenario-power effects; clone native damage family.
   for field in ['dbareaeffect.dat:0','dbareaeffect.dat:0 #2','dbareaeffect.dat:0 #3','dbareaeffect.dat:0 #4']:unit.set(**{field:0})

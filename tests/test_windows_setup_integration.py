@@ -175,6 +175,10 @@ def main():
             assert len(hero_cases) == 2
             (r / f"reports/windows-setup-{manifest['version']}-heroes-native.json").write_text(json.dumps(hero_cases, indent=2))
             events.append('Native recruitment completed and expired at the correct epoch in both games, with the AoC expanded type table in use')
+            import probe_installed_hero_ai
+            ai_cases = probe_installed_hero_ai.run(w, root)
+            (r / f"reports/windows-setup-{manifest['version']}-hero-ai.json").write_text(json.dumps(ai_cases, indent=2))
+            events.append('AI owned every hero in both games: all improvement tables valid, improvements bought for heroes, no crash')
             # Remove only prerequisites created by this test, retaining setup-managed files.
             managed = {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in info['patches']}
             managed |= {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in manifest['runtime']}
