@@ -103,9 +103,9 @@ def main():
             assert mining['quota']['16']['max_workers'] == 16
     migration = json.loads((root / 'reports/new-horizons-7e6164b/old-saves.json').read_text())
     assert len(migration) == 2 and all(r['passed'] and r['previous_save_unchanged'] for r in migration)
-    setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
-    setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
-    setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
+    setup_manifest = json.loads((root / 'setup/compatibility/2.6.0.json').read_text(encoding='utf8'))
+    setup_build = json.loads((root / 'reports/windows-setup-2.6.0-build.json').read_text())
+    setup_tests = json.loads((root / 'reports/windows-setup-2.6.0-tests.json').read_text())
     assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.6.0'
     assert setup_manifest['upstream_commit'] == nh_comp['upstream_commit']
     assert setup_manifest['update_policy'] == 'manual-github-download'
@@ -115,7 +115,7 @@ def main():
     assert setup_tests['passed'] and setup_tests['native_fixture_tested']
     assert setup_tests['exe_sha256'] == setup_build['sha256']
     updates = json.loads((root / 'reports/manual-update-regressions.json').read_text())
-    recovery = json.loads((root / 'reports/windows-setup-recovery-tests.json').read_text())
+    recovery = json.loads((root / 'reports/windows-setup-2.6.0-recovery-tests.json').read_text())
     assert updates['passed'] and updates['tests_run'] >= 8 and not updates['network_calls']
     assert recovery['passed'] and recovery['explicit_recovery_tested']
     assert recovery['exe_sha256'] == setup_build['sha256']
@@ -125,7 +125,7 @@ def main():
     assert (root / 'LICENSE').is_file() and (root / 'CONTRIBUTING.md').is_file()
     initiative = json.loads((root / 'reports/initiative-installation.json').read_text())
     direct = json.loads((root / 'reports/windows-setup-skip-2.0-to-2.2-tests.json').read_text())
-    build = json.loads((root / 'reports/windows-setup-build.json').read_text())
+    build = json.loads((root / 'reports/windows-setup-2.6.0-build.json').read_text())
     assert direct['passed'] and direct['previous_version'] == '2.0.0'
     historical_build = json.loads((root / 'reports/windows-setup-2.2.0-build.json').read_text())
     assert direct['version'] == historical_build['version'] and direct['exe_sha256'] == historical_build['sha256']
@@ -143,7 +143,7 @@ def main():
         prefix = 'EmpireEarthNewHorizons' if previous in ['2.4.0', '2.5.0'] else 'EmpireEarthGoldCustomizations'
         assert path_test['previous_exe_name'] == f'{prefix}-Setup-{previous}.exe'
     for game in ['ee', 'aoc']:
-        installed_ui = json.loads((root / f'reports/windows-setup-circular-ui-{game}.json').read_text())
+        installed_ui = json.loads((root / f'reports/windows-setup-2.6.0-circular-ui-{game}.json').read_text())
         assert installed_ui['passed'] and installed_ui['installed_by_frozen_exe']
         assert not installed_ui['mod_files_copied_after_install'] and installed_ui['consecutive_frames'] == 12
         assert installed_ui['dll_sha256'] == next(row['sha256'] for row in setup_manifest['runtime'] if row['target'] == 'ageofai.dll')
@@ -154,9 +154,9 @@ def main():
         assert {r['range'] for r in control['range_cycle']} == {10, 15, 20, 30, 40}
         assert all(r['radius'] == r['map'] * r['range'] // 100 for r in control['range_cycle'])
     for game in ['ee', 'aoc']:
-        report = json.loads((root / f'reports/windows-setup-native-{game}.json').read_text())
+        report = json.loads((root / f'reports/windows-setup-2.6.0-native-{game}.json').read_text())
         assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == (220 if game == 'ee' else 226)
-        medical = json.loads((root / f'reports/windows-setup-medical-{game}.json').read_text())
+        medical = json.loads((root / f'reports/windows-setup-2.6.0-medical-{game}.json').read_text())
         assert medical['passed'] and medical['installed_by_frozen_exe'] and not medical['mod_files_copied_after_install']
         assert medical['native_hospital_production'] and medical['exact_cost'] and medical['healing'] and medical['digital_model_change']
 

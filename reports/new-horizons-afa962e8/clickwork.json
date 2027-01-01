@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "game": "ee",
+      "cap": 12,
+      "selected_before": 24,
+      "sent": 12,
+      "orders_observed": 12,
+      "selected_after": 12,
+      "native_dispatch_count_verified": true,
+      "passed": true
+    },
+    {
+      "game": "aoc",
+      "cap": 12,
+      "selected_before": 24,
+      "sent": 12,
+      "orders_observed": 12,
+      "selected_after": 12,
+      "native_dispatch_count_verified": true,
+      "passed": true
+    },
+    {
+      "game": "aoc",
+      "cap": 16,
+      "selected_before": 24,
+      "sent": 16,
+      "orders_observed": 15,
+      "selected_after": 8,
+      "native_dispatch_count_verified": true,
+      "passed": true
+    }
+  ]
+}

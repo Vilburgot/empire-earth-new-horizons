@@ -4,6 +4,12 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.0
+
+- Adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks or Archery Range during their listed epoch. [Character guide](docs/en/29-herois-por-epoca.md).
+- Updates Age of AI to development revision `afa962e8`. Group mine orders honor the 12-worker limit and the 16-worker Advanced Mining limit in Art of Conquest. [Integration notes](docs/en/27-atualizacao-ageofai-afa962e8.md).
+- The complete offline installer handles compatible vanilla installations and direct updates from managed versions 2.0.0 through 2.6.0. [Installation guide](INSTALL.md).
+
 ## 2026-12-18 — 2.6.0: Age of AI 00166b37 and bilingual documentation
 
 - Complete English/Brazilian Portuguese documentation with English as the entry page and language links, including technical chapters, history and installation guidance.

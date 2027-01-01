@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "units": 150,
+  "ee_units": 140,
+  "aoc_units": 150,
+  "models": 150,
+  "icons": 150,
+  "textures": 150,
+  "frames_per_model": 28,
+  "triangles_min": 323,
+  "triangles_max": 411,
+  "source_files": 18,
+  "native_tests_separate": true
+}

@@ -1,0 +1,2378 @@
+[
+  {
+    "address": 4200385,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4223023,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4365500,
+    "expected": 9845704,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4367851,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4367866,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4368593,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4370095,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4381564,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 4381760,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4386203,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, 0x9636ac"
+  },
+  {
+    "address": 4386271,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp ebx, 0x964448"
+  },
+  {
+    "address": 4444522,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444540,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444561,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444585,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444606,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444628,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444653,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4444677,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4451797,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4546620,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4553536,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4553898,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4554472,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4554544,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4554879,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4555279,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4555615,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4558142,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4617332,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4617506,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4618781,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4620268,
+    "expected": 9844660,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4620279,
+    "expected": 9845356,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4620857,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4622494,
+    "expected": 9844604,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4625128,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4626337,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 4627834,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4629058,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4629067,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "lea esi,"
+  },
+  {
+    "address": 4630632,
+    "expected": 9845356,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4631032,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4631364,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4631604,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 4631927,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4632488,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4632659,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4633969,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4649386,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "lea esi,"
+  },
+  {
+    "address": 4649793,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4650800,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4651134,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4652170,
+    "expected": 9847308,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4652296,
+    "expected": 9844660,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4657073,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4657146,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4657692,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4658446,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4669141,
+    "expected": 9845048,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4670274,
+    "expected": 9847308,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4673833,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4684216,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4701297,
+    "expected": 9847360,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4702041,
+    "expected": 9847396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4714204,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4716286,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4716327,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4716760,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4717189,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4717576,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4743555,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4761473,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4761670,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4762800,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4763006,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4763408,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4763541,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4764399,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4767371,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4772034,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4783291,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4791651,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4791714,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4798236,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4798659,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4800269,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 4800411,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4800603,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4800691,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4801372,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4802278,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4802861,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4803161,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4803231,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4803438,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4803549,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4803860,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4804539,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4804626,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4807322,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4807615,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4812818,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4812865,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4815615,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4816397,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4817236,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4817348,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4817628,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4817735,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4818011,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4818118,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4818394,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4818480,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4819195,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4819515,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4820237,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4820955,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4821751,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4822651,
+    "expected": 9847344,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4822800,
+    "expected": 9844400,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4823548,
+    "expected": 9845260,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4824277,
+    "expected": 9845056,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4824995,
+    "expected": 9844900,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4826290,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4830578,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4830889,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4830952,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4831453,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4833162,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 4837515,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4838531,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4839142,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4843577,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4844009,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4909984,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4915423,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4919884,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 4921417,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4925454,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4935013,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4936026,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 4936290,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4964814,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 4978114,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "mov eax, 0x367"
+  },
+  {
+    "address": 4978146,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 4986241,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 4986250,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4986322,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 4986331,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 4999790,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5063303,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5067516,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5093708,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5094117,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5317594,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5421719,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 5467749,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp esi, 0x367"
+  },
+  {
+    "address": 5467845,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5473949,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5474021,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "push 0x367"
+  },
+  {
+    "address": 5481629,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5638759,
+    "expected": 9845288,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 5645473,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp edi, 0x367"
+  },
+  {
+    "address": 5645983,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5646631,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5650528,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5650927,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5651054,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5651508,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5651581,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 5651831,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5651902,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5651942,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5651978,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5652014,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5652050,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5652086,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5656508,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5658430,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 5658441,
+    "expected": 9846316,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 5658514,
+    "expected": 9844524,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 5658525,
+    "expected": 9846316,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 5659068,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "push 0x367"
+  },
+  {
+    "address": 5659087,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5659093,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "lea ebp,"
+  },
+  {
+    "address": 5659570,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 5660031,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, 0x9636ac"
+  },
+  {
+    "address": 5660046,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp eax, 0x964448"
+  },
+  {
+    "address": 5660075,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 5660163,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5661772,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, 0x9636ac"
+  },
+  {
+    "address": 5661787,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp eax, 0x964448"
+  },
+  {
+    "address": 5661816,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 5661904,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5663654,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, 0x9636ac"
+  },
+  {
+    "address": 5663669,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp eax, 0x964448"
+  },
+  {
+    "address": 5663698,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 5663786,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5665642,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, 0x9636ac"
+  },
+  {
+    "address": 5665657,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp eax, 0x964448"
+  },
+  {
+    "address": 5665686,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 5665774,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5667935,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5667970,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5668101,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5668375,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5670969,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "push dword ptr"
+  },
+  {
+    "address": 5674626,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5675769,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5682185,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5682658,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5682686,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5682721,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 5682792,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 5686467,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5686553,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5687106,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5687230,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5711157,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5711347,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5711473,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 5726179,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 5768519,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5769372,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5769448,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5812369,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5822130,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5822707,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5822857,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5823004,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5840583,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5840633,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5840767,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5845808,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5845848,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5865060,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5865177,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5867472,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5867521,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5869244,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5869293,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5872766,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5872793,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5872849,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5873039,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5873057,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5873138,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5873166,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5873228,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5873246,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 5875407,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5882903,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5882964,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 5883686,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 5883857,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5929614,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 5934626,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5936803,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5937414,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 5939525,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5949465,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 5949514,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 5974784,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6011558,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6013302,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6015650,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6017698,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6024040,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6038942,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6039026,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6039179,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6053998,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6054023,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6056955,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6057220,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6059407,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6072871,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6073101,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6073311,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6073811,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6074149,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6078297,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 6078306,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6078576,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6079006,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6080083,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6080146,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6090835,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6092648,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6236068,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6241237,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6241330,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6250476,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6250629,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6250695,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6251344,
+    "expected": 9845436,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6254158,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6254273,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6278841,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6281510,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6281785,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6282650,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6282748,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6282788,
+    "expected": 9846316,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6286032,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6290463,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6305328,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6308487,
+    "expected": 9845356,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6308499,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6308779,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6309663,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6310849,
+    "expected": 9844660,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6338527,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6340215,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6359204,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6371654,
+    "expected": 9847344,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6414819,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6419372,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6450280,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6451624,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 6492245,
+    "expected": 9847504,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6499508,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6499954,
+    "expected": 9845356,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6501383,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp esi, 0x367"
+  },
+  {
+    "address": 6505521,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6508277,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, 0x9636ac"
+  },
+  {
+    "address": 6508331,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp esi, 0x964448"
+  },
+  {
+    "address": 6510910,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "mov ecx, 0x367"
+  },
+  {
+    "address": 6510915,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, 0x9636ac"
+  },
+  {
+    "address": 6512356,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6512404,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6512430,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6512456,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6512482,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6512508,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6512534,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6515388,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6515514,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6515524,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "lea esi,"
+  },
+  {
+    "address": 6526305,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6529482,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6529510,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6558766,
+    "expected": 9847704,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6568322,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6573197,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6574855,
+    "expected": 9844568,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6574875,
+    "expected": 9844536,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 6574925,
+    "expected": 9844560,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6574947,
+    "expected": 9844568,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6575080,
+    "expected": 9844604,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6575100,
+    "expected": 9847188,
+    "kind": "table_or_end",
+    "instruction": "mov edx, dword ptr"
+  },
+  {
+    "address": 6575159,
+    "expected": 9844604,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6601295,
+    "expected": 9844604,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6613567,
+    "expected": 9844568,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613660,
+    "expected": 9844464,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613668,
+    "expected": 9844456,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613676,
+    "expected": 9844436,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613731,
+    "expected": 9844952,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613739,
+    "expected": 9844944,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613747,
+    "expected": 9844488,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613755,
+    "expected": 9844484,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6613789,
+    "expected": 9844400,
+    "kind": "table_or_end",
+    "instruction": "mov ebx, dword ptr"
+  },
+  {
+    "address": 6615692,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6616349,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov esi, dword ptr"
+  },
+  {
+    "address": 6647238,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6654966,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6695210,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6695541,
+    "expected": 9847876,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6695935,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6706060,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6710497,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6710718,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6742863,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6745822,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6745899,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6746648,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6824978,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6835218,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 6835231,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6836530,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 6836552,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6837059,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 0x367"
+  },
+  {
+    "address": 6837072,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov eax, dword ptr"
+  },
+  {
+    "address": 6844211,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov dword ptr"
+  },
+  {
+    "address": 6844427,
+    "expected": 9847880,
+    "kind": "table_or_end",
+    "instruction": "cmp dword ptr"
+  },
+  {
+    "address": 6847734,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov ecx, dword ptr"
+  },
+  {
+    "address": 6850036,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp edi, 0x367"
+  },
+  {
+    "address": 6850115,
+    "expected": 9844396,
+    "kind": "table_or_end",
+    "instruction": "mov edi, dword ptr"
+  },
+  {
+    "address": 6076480,
+    "expected": 871,
+    "kind": "count",
+    "instruction": "cmp eax, 871"
+  },
+  {
+    "address": 4204784,
+    "expected": 870,
+    "kind": "count",
+    "instruction": "cmp edi, last type"
+  },
+  {
+    "address": 5421840,
+    "expected": 870,
+    "kind": "count",
+    "instruction": "cmp loop, last type"
+  },
+  {
+    "address": 5862757,
+    "expected": 870,
+    "kind": "count",
+    "instruction": "push last type"
+  },
+  {
+    "address": 6659184,
+    "expected": 870,
+    "kind": "count",
+    "instruction": "push last type"
+  },
+  {
+    "address": 5659153,
+    "expected": 3484,
+    "kind": "bytes",
+    "instruction": "cmp edi, type-stats bytes"
+  },
+  {
+    "address": 5667920,
+    "expected": 3484,
+    "kind": "bytes",
+    "instruction": "cmp edi, type-stats bytes"
+  }
+]

@@ -23,7 +23,10 @@ def main():
     parser.add_argument('--native', action='store_true', help='Also run the native all-epochs/media probe on the isolated installation')
     parser.add_argument('--previous-exe', type=Path, help='Previous published EXE for a real upgrade/rollback round trip')
     parser.add_argument('--report-json', type=Path, help='Separate result file for each direct upgrade path')
+    parser.add_argument('--upgrade-only', action='store_true', help='Run only the direct-update path on a vanilla fixture')
     args = parser.parse_args()
+    if args.upgrade_only and (not args.previous_exe or args.native):
+        parser.error('--upgrade-only requires --previous-exe and cannot be combined with --native')
     w = args.workspace.resolve()
     g = args.game_root.resolve()
     r = Path(__file__).resolve().parents[1]
@@ -85,170 +88,176 @@ def main():
         print(action or 'gui', more, result['passed'], result.get('error', result.get('log', '').strip()), flush=True)
         return result
     initial = snap()
-    run(None, '--self-test-gui')
-    events.append('Frozen GUI constructed; button bindings and busy states checked')
-    run('install', '--dry-run')
-    assert snap() == initial and not (root / '.ee-gold-customizations').exists()
-    events.append('Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations')
-    target = root / 'Empire Earth/Empire Earth.exe'
-    data = target.read_bytes()
-    bad = bytearray(data)
-    bad[4096] ^= 1
-    target.write_bytes(bad)
-    corrupted = snap()
-    run('install', '--dry-run', passed=False)
-    assert snap() == corrupted
-    target.write_bytes(data)
-    target = root / 'Empire Earth/Data/db/dbobjects.dat'
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_bytes(b'foreign-mod')
-    corrupted = snap()
-    run('install', '--dry-run', passed=False)
-    assert snap() == corrupted
-    target.unlink()
-    target = root / 'Empire Earth/ageofai.dll'
-    target.write_bytes(b'unknown-dll')
-    corrupted = snap()
-    run('install', '--dry-run', passed=False)
-    assert snap() == corrupted
-    target.unlink()
-    events.append('Unknown EXE, database override and Age of AI DLL refused before writes')
-    run('install')
-    run('verify')
-    if args.native:
-        # Add only vanilla runtime prerequisites and read-only archive/save links.
-        # Managed EXE/database/runtime files above remain produced by the setup EXE.
-        for info in manifest['games'].values():
-            game = root / info['folder']
-            donor = g / info['folder']
-            for path in donor.iterdir():
-                if path.is_file() and not (game / path.name).exists():
-                    (game / path.name).write_bytes(path.read_bytes())
-            # Miles loads its original codec/3D-driver plugins from redist/win32.
-            for path in (donor / 'redist').rglob('*'):
-                if path.is_file():
-                    dest = game / 'redist' / path.relative_to(donor / 'redist')
-                    dest.parent.mkdir(parents=True, exist_ok=True)
-                    os.link(path, dest)
-            for path in (donor / 'Data').glob('*.ssa'):
-                if not (game / 'Data' / path.name).exists():
-                    os.link(path, game / 'Data' / path.name)
-            for directory in ['Random Map Scripts', 'Music', 'Movies', 'WONLobby Resources', 'Campaigns', 'Scenarios']:
-                for path in (donor / 'Data' / directory).rglob('*'):
-                    if not path.is_file():
-                        continue
-                    dest = game / 'Data' / directory / path.relative_to(donor / 'Data' / directory)
-                    if not dest.exists():
+    if not args.upgrade_only:
+        run(None, '--self-test-gui')
+        events.append('Frozen GUI constructed; button bindings and busy states checked')
+        run('install', '--dry-run')
+        assert snap() == initial and not (root / '.ee-gold-customizations').exists()
+        events.append('Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations')
+        target = root / 'Empire Earth/Empire Earth.exe'
+        data = target.read_bytes()
+        bad = bytearray(data)
+        bad[4096] ^= 1
+        target.write_bytes(bad)
+        corrupted = snap()
+        run('install', '--dry-run', passed=False)
+        assert snap() == corrupted
+        target.write_bytes(data)
+        target = root / 'Empire Earth/Data/db/dbobjects.dat'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(b'foreign-mod')
+        corrupted = snap()
+        run('install', '--dry-run', passed=False)
+        assert snap() == corrupted
+        target.unlink()
+        target = root / 'Empire Earth/ageofai.dll'
+        target.write_bytes(b'unknown-dll')
+        corrupted = snap()
+        run('install', '--dry-run', passed=False)
+        assert snap() == corrupted
+        target.unlink()
+        events.append('Unknown EXE, database override and Age of AI DLL refused before writes')
+        run('install')
+        run('verify')
+        if args.native:
+            # Add only vanilla runtime prerequisites and read-only archive/save links.
+            # Managed EXE/database/runtime files above remain produced by the setup EXE.
+            for info in manifest['games'].values():
+                game = root / info['folder']
+                donor = g / info['folder']
+                for path in donor.iterdir():
+                    if path.is_file() and not (game / path.name).exists():
+                        (game / path.name).write_bytes(path.read_bytes())
+                # Miles loads its original codec/3D-driver plugins from redist/win32.
+                for path in (donor / 'redist').rglob('*'):
+                    if path.is_file():
+                        dest = game / 'redist' / path.relative_to(donor / 'redist')
                         dest.parent.mkdir(parents=True, exist_ok=True)
                         os.link(path, dest)
-            save = sorted((donor / 'Data/Saved Games').glob('*.ees'))[0]
-            dest = game / 'Data/Saved Games' / save.name
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            os.link(save, dest)
-        spec = importlib.util.spec_from_file_location('native_citizen_probe', w / 'work/test_citizen_voices_native.py')
-        probe = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(probe)
-        probe.G = root
-        native_reports = report_dir / 'native'
-        native_reports.mkdir()
-        for key in ['ee', 'aoc']:
-            folder = native_reports / ('prepared-' + key)
-            folder.mkdir()
-            (folder / 'manifest.json').write_bytes((w / 'outputs/vozes-aldeoes' / ('prepared-' + key) / 'manifest.json').read_bytes())
-        probe.OUT = native_reports
-        probe.run(True)
-        probe.run(False)
-        for key in ['ee', 'aoc']:
-            (r / 'reports' / ('windows-setup-native-' + key + '.json')).write_bytes((native_reports / ('native-' + key + '.json')).read_bytes())
-        import probe_installed_medical
-        assert all(row['passed'] for row in probe_installed_medical.run(w, root))
-        events.append('Installed ambulance: native hospital production/cost, healing and Digital model change in both games')
-        import probe_installed_circular_ui
-        assert all(row['passed'] for row in probe_installed_circular_ui.run(w, root))
-        events.append('Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games')
-        # Remove only prerequisites created by this test, retaining setup-managed files.
-        managed = {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in info['patches']}
-        managed |= {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in manifest['runtime']}
-        managed |= {info['folder'] + '/Data/Sounds/eevox/' + item['file'] for info in manifest['games'].values() for item in manifest['audio']}
-        managed |= {info['folder'] + '/ageofai/ageofai.ini' for info in manifest['games'].values()}
-        for path in list(root.rglob('*')):
-            if path.is_file() and '.ee-gold-customizations' not in path.parts:
-                rel = path.relative_to(root).as_posix()
-                if rel not in managed and rel not in initial and path.name != 'data.ssa':
-                    path.unlink()
-        events.append('Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed')
-    installed = snap()
-    for info in manifest['games'].values():
-        for item in info['patches']:
-            assert (root / info['folder'] / item['target']).read_bytes() == (g / info['folder'] / item['target']).read_bytes()
-        assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == next(row['sha256'] for row in manifest['runtime'] if row['target'] == 'ageofai.dll')
-    run('install')
-    assert snap() == installed
-    events.append('Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte')
-    events.append('220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE')
-    target = root / 'Empire Earth/ageofai/ageofai.ini'
-    original = target.read_bytes()
-    target.write_bytes(original + b'\n; user edit\n')
-    edited = snap()
-    run('uninstall', '--dry-run', passed=False)
-    assert snap() == edited
-    target.write_bytes(original)
-    run('uninstall', '--dry-run')
-    assert snap() == installed
-    run('uninstall')
-    assert snap() == initial
-    events.append('Later edits protected; uninstall dry-run and full restore preserve all original bytes')
-    run('install', '--game', 'ee', '--performance-profile')
-    run('verify', '--game', 'ee')
-    assert not (root / 'Empire Earth - The Art of Conquest/ageofai.dll').exists()
-    run('uninstall')
-    assert snap() == initial
-    run('install', '--game', 'aoc')
-    run('verify', '--game', 'aoc')
-    assert not (root / 'Empire Earth/ageofai.dll').exists()
-    run('uninstall')
-    assert snap() == initial
-    events.append('Individual EE/AoC selection and optional performance profile install/restore correctly')
-    # Fault injection exercises the same source engine transaction without changing the production bundle.
-    sys.path[:0] = [str(r / 'setup'), str(r / 'installer')]
-    engine = importlib.import_module('engine')
-    engine.BUNDLE = w / 'work/setup-build/payload'
-    ns = argparse.Namespace(root=root, ee_dir=None, aoc_dir=None, game='both', performance_profile=False, dry_run=False)
-    _, games = engine.folders(ns, manifest)
-    real_atomic = engine.atomic
-    writes = 0
-    def fail_once(path, data):
-        nonlocal writes
-        writes += 1
-        if writes == 6:
-            raise OSError('Injected write failure')
-        return real_atomic(path, data)
-    try:
-        with patch.object(engine, 'atomic', fail_once):
-            engine.install(ns, manifest, root, games)
-        raise AssertionError('Fault was not reached')
-    except OSError as error:
-        assert str(error) == 'Injected write failure'
-    assert snap() == initial and not (root / '.ee-gold-customizations/installation.json').exists()
-    events.append('Injected mid-install write failure restores originals and leaves no active installation')
-    # Known official 0.2 runtime is a supported starting point, not a requirement.
-    with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as z:
+                for path in (donor / 'Data').glob('*.ssa'):
+                    if not (game / 'Data' / path.name).exists():
+                        os.link(path, game / 'Data' / path.name)
+                for directory in ['Random Map Scripts', 'Music', 'Movies', 'WONLobby Resources', 'Campaigns', 'Scenarios']:
+                    for path in (donor / 'Data' / directory).rglob('*'):
+                        if not path.is_file():
+                            continue
+                        dest = game / 'Data' / directory / path.relative_to(donor / 'Data' / directory)
+                        if not dest.exists():
+                            dest.parent.mkdir(parents=True, exist_ok=True)
+                            os.link(path, dest)
+                save = sorted((donor / 'Data/Saved Games').glob('*.ees'))[0]
+                dest = game / 'Data/Saved Games' / save.name
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                os.link(save, dest)
+            spec = importlib.util.spec_from_file_location('native_citizen_probe', w / 'work/test_citizen_voices_native.py')
+            probe = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(probe)
+            probe.G = root
+            native_reports = report_dir / 'native'
+            native_reports.mkdir()
+            for key in ['ee', 'aoc']:
+                folder = native_reports / ('prepared-' + key)
+                folder.mkdir()
+                (folder / 'manifest.json').write_bytes((w / 'outputs/vozes-aldeoes' / ('prepared-' + key) / 'manifest.json').read_bytes())
+            probe.OUT = native_reports
+            probe.run(True)
+            probe.run(False)
+            for key in ['ee', 'aoc']:
+                (r / 'reports' / ('windows-setup-native-' + key + '.json')).write_bytes((native_reports / ('native-' + key + '.json')).read_bytes())
+            import probe_installed_medical
+            assert all(row['passed'] for row in probe_installed_medical.run(w, root))
+            events.append('Installed ambulance: native hospital production/cost, healing and Digital model change in both games')
+            import probe_installed_circular_ui
+            assert all(row['passed'] for row in probe_installed_circular_ui.run(w, root))
+            events.append('Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games')
+            import probe_installed_heroes
+            hero_cases = list(probe_installed_heroes.run(w, root))
+            assert len(hero_cases) == 2
+            (r / 'reports/windows-setup-2.7.0-heroes-native.json').write_text(json.dumps(hero_cases, indent=2))
+            events.append('Native recruitment completed and expired at the correct epoch in both games, with the AoC expanded type table in use')
+            # Remove only prerequisites created by this test, retaining setup-managed files.
+            managed = {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in info['patches']}
+            managed |= {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in manifest['runtime']}
+            managed |= {info['folder'] + '/Data/Sounds/eevox/' + item['file'] for info in manifest['games'].values() for item in manifest['audio']}
+            managed |= {info['folder'] + '/ageofai/ageofai.ini' for info in manifest['games'].values()}
+            for path in list(root.rglob('*')):
+                if path.is_file() and '.ee-gold-customizations' not in path.parts:
+                    rel = path.relative_to(root).as_posix()
+                    if rel not in managed and rel not in initial and path.name != 'data.ssa':
+                        path.unlink()
+            events.append('Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed')
+        installed = snap()
         for info in manifest['games'].values():
-            game = root / info['folder']
-            (game / 'ageofai').mkdir(exist_ok=True)
-            (game / 'ageofai.dll').write_bytes(z.read('ageofai.dll'))
-            (game / 'ageofai/ageofai.ini').write_bytes(z.read('ageofai/ageofai.ini'))
-    with_old_mod = snap()
-    run('install')
-    run('verify')
-    run('uninstall')
-    assert snap() == with_old_mod
-    events.append('Known Age of AI 0.2 upgraded and restored with original DLL/INI intact')
-    # Return the fixture to vanilla before exercising the exact previous release binary.
-    for info in manifest['games'].values():
-        (root / info['folder'] / 'ageofai.dll').unlink()
-        (root / info['folder'] / 'ageofai/ageofai.ini').unlink()
-    assert snap() == initial
+            for item in info['patches']:
+                assert sha((root / info['folder'] / item['target']).read_bytes()) == item['target_sha256']
+            assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == next(row['sha256'] for row in manifest['runtime'] if row['target'] == 'ageofai.dll')
+        run('install')
+        assert snap() == installed
+        events.append('Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte')
+        events.append('220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE')
+        target = root / 'Empire Earth/ageofai/ageofai.ini'
+        original = target.read_bytes()
+        target.write_bytes(original + b'\n; user edit\n')
+        edited = snap()
+        run('uninstall', '--dry-run', passed=False)
+        assert snap() == edited
+        target.write_bytes(original)
+        run('uninstall', '--dry-run')
+        assert snap() == installed
+        run('uninstall')
+        assert snap() == initial
+        events.append('Later edits protected; uninstall dry-run and full restore preserve all original bytes')
+        run('install', '--game', 'ee', '--performance-profile')
+        run('verify', '--game', 'ee')
+        assert not (root / 'Empire Earth - The Art of Conquest/ageofai.dll').exists()
+        run('uninstall')
+        assert snap() == initial
+        run('install', '--game', 'aoc')
+        run('verify', '--game', 'aoc')
+        assert not (root / 'Empire Earth/ageofai.dll').exists()
+        run('uninstall')
+        assert snap() == initial
+        events.append('Individual EE/AoC selection and optional performance profile install/restore correctly')
+        # Fault injection exercises the same source engine transaction without changing the production bundle.
+        sys.path[:0] = [str(r / 'setup'), str(r / 'installer')]
+        engine = importlib.import_module('engine')
+        engine.BUNDLE = w / 'work' / ('setup-build-' + manifest['version']) / 'payload'
+        ns = argparse.Namespace(root=root, ee_dir=None, aoc_dir=None, game='both', performance_profile=False, dry_run=False)
+        _, games = engine.folders(ns, manifest)
+        real_atomic = engine.atomic
+        writes = 0
+        def fail_once(path, data):
+            nonlocal writes
+            writes += 1
+            if writes == 6:
+                raise OSError('Injected write failure')
+            return real_atomic(path, data)
+        try:
+            with patch.object(engine, 'atomic', fail_once):
+                engine.install(ns, manifest, root, games)
+            raise AssertionError('Fault was not reached')
+        except OSError as error:
+            assert str(error) == 'Injected write failure'
+        assert snap() == initial and not (root / '.ee-gold-customizations/installation.json').exists()
+        events.append('Injected mid-install write failure restores originals and leaves no active installation')
+        # Known official 0.2 runtime is a supported starting point, not a requirement.
+        with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as z:
+            for info in manifest['games'].values():
+                game = root / info['folder']
+                (game / 'ageofai').mkdir(exist_ok=True)
+                (game / 'ageofai.dll').write_bytes(z.read('ageofai.dll'))
+                (game / 'ageofai/ageofai.ini').write_bytes(z.read('ageofai/ageofai.ini'))
+        with_old_mod = snap()
+        run('install')
+        run('verify')
+        run('uninstall')
+        assert snap() == with_old_mod
+        events.append('Known Age of AI 0.2 upgraded and restored with original DLL/INI intact')
+        # Return the fixture to vanilla before exercising the exact previous release binary.
+        for info in manifest['games'].values():
+            (root / info['folder'] / 'ageofai.dll').unlink()
+            (root / info['folder'] / 'ageofai/ageofai.ini').unlink()
+        assert snap() == initial
     if args.previous_exe:
         previous_exe = args.previous_exe.resolve()
         run('install', binary=previous_exe)
@@ -256,15 +265,18 @@ def main():
         ini = root / 'Empire Earth/ageofai/ageofai.ini'
         ini.write_bytes(ini.read_bytes() + b'\n[customization_test]\npreference=preserved\n')
         edited_previous = snap()
-        run('update', '--dry-run')
-        assert snap() == edited_previous
+        if not args.upgrade_only:
+            run('update', '--dry-run')
+            assert snap() == edited_previous
         run('update')
         run('verify')
         assert b'preference=preserved' in ini.read_bytes()
-        run('rollback', '--dry-run')
+        if not args.upgrade_only:
+            run('rollback', '--dry-run')
         run('rollback')
         assert snap() == edited_previous
-        run('verify')
+        if not args.upgrade_only:
+            run('verify')
         run('update')
         run('uninstall')
         assert snap() == initial

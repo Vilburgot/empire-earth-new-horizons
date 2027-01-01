@@ -34,7 +34,7 @@ def main():
         evidence.append(dict(pair, english_sha256=hashlib.sha256((root / pair['en']).read_bytes()).hexdigest(),
                              portuguese_sha256=hashlib.sha256((root / pair['pt']).read_bytes()).hexdigest()))
     chapters = sorted((root / 'docs').glob('[0-9][0-9]-*.md'))
-    assert len(chapters) == 26
+    assert len(chapters) == manifest.get('chapter_count', 26)
     assert all(p.relative_to(root).as_posix() in seen for p in chapters)
     authored = {p.relative_to(root).as_posix() for p in root.rglob('*.md')}
     omitted = authored - seen - set(manifest['internal_maintenance'])

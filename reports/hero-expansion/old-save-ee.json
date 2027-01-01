@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "game": "ee",
+  "old_save": "NHPreAfa962e8_ee.ees",
+  "new_unit": "Wonder Woman",
+  "new_id": 760,
+  "info": "unit=16777221 type=760 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=1de11d28 model=1 anim=7 frame=0 state=5000\n",
+  "originals_unchanged": true
+}

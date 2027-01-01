@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "game": "ee",
+  "installed_by_frozen_exe": true,
+  "mod_files_copied_after_install": false,
+  "consecutive_frames": 12,
+  "native_clicks_and_help_passed": true,
+  "dll_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e"
+}

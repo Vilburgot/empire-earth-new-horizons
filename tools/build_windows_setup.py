@@ -9,6 +9,7 @@ import hashlib
 import importlib.metadata
 import json
 import shutil
+import struct
 import subprocess
 import sys
 import zipfile
@@ -36,10 +37,10 @@ def main():
             if not compatibility.exists():
                 compatibility.write_bytes(previous_path.read_bytes())
     g = args.game_root.resolve()
-    source = w / 'work/ageofai-update-00166b37'
+    source = w / 'work/ageofai-update-afa962e8'
     upstream_commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=source, text=True).strip()
-    assert upstream_commit == '00166b3715e0dd40fb9b91caa3e5bdd9b4685e69', 'Unvalidated upstream revision'
-    stage = w / 'work/setup-build'
+    assert upstream_commit == 'afa962e82a976a9fc3f081b7f86346406214d182', 'Unvalidated upstream revision'
+    stage = w / 'work' / f'setup-build-{package_version}'
     payload = stage / 'payload'
     payload.mkdir(parents=True, exist_ok=True)
     sys.path.insert(0, str(r / 'installer'))
@@ -62,10 +63,10 @@ def main():
                           json.loads((r / 'audio/citizens-expansion-manifest.json').read_text()))
     robot_audio = json.loads((r / 'audio/robot-citizens-manifest.json').read_text())
     manifest['audio'] += [dict(row, games=['aoc']) for row in robot_audio]
-    dll = (source / 'dll/ageofai.dll').read_bytes()
+    dll = (source / 'dll/ageofai-heroes-release.dll').read_bytes()
     installed_dlls = {row['sha256'] for row in snapshot['files'] if row['path'].endswith('/ageofai.dll')}
     assert len(installed_dlls) == 1 and sha(dll) in installed_dlls, 'Source DLL differs from the validated installation snapshot'
-    manifest['supported_ageofai_sha256'][sha(dll)] = '00166b37 + New Horizons extension'
+    manifest['supported_ageofai_sha256'][sha(dll)] = 'afa962e8 + New Horizons heroes'
     menus = {Path(x['path']).name: Path(x['backup']) for x in json.loads((w / 'work/menu-patch-manifest.json').read_text())}
     starts = {Path(x['path']): Path(x['backup']) for x in json.loads((w / 'work/start-units-manifest.json').read_text()) if x['path'].endswith('.rmv')}
     for key, folder, exe in [('ee', 'Empire Earth', 'Empire Earth.exe'),
@@ -75,6 +76,14 @@ def main():
         def add(target, before, kind, resource_name=None, laa=False):
             before = canonical(before, dict(normalize_laa=laa))
             after = (game / target).read_bytes()
+            if target == 'Data/db/dbgraphics.dat':
+                local = b'textures\\nh_gta_local_palette\0'
+                own = b'textures\\nh_ambulance_palette\0'
+                old = struct.pack('<I', len(local)) + local
+                if old in after:
+                    assert after.count(old) == 2
+                    after = after.replace(old, struct.pack('<I', len(own)) + own)
+                assert b'nh_gta_local_palette' not in after
             if before == after:
                 return
             delta = bsdiff4.diff(before, after)
@@ -112,7 +121,8 @@ def main():
         manifest['games'][key] = dict(folder=folder, exe=exe, patches=patches)
     # Runtime data comes only from the pinned source tree, not local logs/user files.
     runtime = {}
-    for name in ['ageofai.dll', 'ageofai_config.exe', 'ageofai_check.exe']:
+    runtime['ageofai.dll'] = dll
+    for name in ['ageofai_config.exe', 'ageofai_check.exe']:
         runtime[name] = (source / 'dll' / name).read_bytes()
     for path in (source / 'config').rglob('*'):
         if path.is_file() and path.name != 'ageofai.ini':
@@ -125,9 +135,17 @@ def main():
         assert sha(data) == icon['sha256'] and len(data) == icon['bytes']
         runtime['Data/Textures/eegc/' + icon['file']] = data
     for target in ['Data/Models/nh_ambulance_classic.cem', 'Data/Models/nh_ambulance_future.cem', 'Data/Textures/nh_ambulance_palette.sst', 'Data/Textures/but_nh_ambulance_classic.sst', 'Data/Textures/but_nh_ambulance_future.sst']:
-        data = (g / 'Empire Earth' / target).read_bytes()
-        assert data == (g / 'Empire Earth - The Art of Conquest' / target).read_bytes()
+        # Public packages use project-owned assets, never optional meshes extracted from another local game.
+        data = (r / 'assets/ambulance' / Path(target).name).read_bytes()
         runtime[target] = data
+    hero_catalog = r / 'assets/heroes/catalog.json'
+    if hero_catalog.exists():
+        heroes = json.loads(hero_catalog.read_text(encoding='utf8'))['units']
+        assert len(heroes) == 150
+        for hero in heroes:
+            for directory, prefix, extension in [('Models', '', 'cem'), ('Textures', '', 'sst'), ('Textures', 'but_', 'sst')]:
+                filename = prefix + hero['model'] + '.' + extension
+                runtime['Data/' + directory + '/' + filename] = (r / 'assets/heroes/generated' / filename).read_bytes()
     runtime['ageofai/changelog.md'] = (source / 'docs/changelog.md').read_bytes()
     runtime['ageofai/LICENSE.txt'] = (source / 'LICENSE').read_bytes()
     runtime['ageofai/LICENSE-EXCEPTION.txt'] = (source / 'LICENSE-EXCEPTION').read_bytes()
@@ -156,7 +174,7 @@ def main():
     with zipfile.ZipFile(source_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for relative in sorted(set(paths)):
             path = source / relative
-            if not relative or not path.is_file() or path.suffix.lower() in ['.exe', '.dll', '.ssa', '.dat', '.ees', '.scn']:
+            if not relative or not path.is_file() or path.suffix.lower() in ['.exe', '.dll', '.ssa', '.dat', '.ees', '.scn', '.log']:
                 continue
             assert not relative.startswith('local/')
             z.write(path, 'ageofai-source/' + relative)
@@ -169,13 +187,14 @@ def main():
     runtime['ageofai/source/ageofai-corresponding-source.zip'] = source_zip.read_bytes()
     custom_zip = stage / 'customizations-installer-source.zip'
     with zipfile.ZipFile(custom_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for directory in ['setup', 'installer', 'tools', 'tests', 'docs', 'catalogs', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'archive/source/new-horizons-00166b37', 'assets/ui/citizen-initiative', 'assets/ambulance', 'archive/source/new-horizons-medical-7e6164b', 'archive/development/medical-update']:
+        for directory in ['setup', 'installer', 'tools', 'tests', 'docs', 'catalogs', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'archive/source/new-horizons-00166b37', 'archive/source/new-horizons-afa962e8', 'archive/source/new-horizons-heroes-afa962e8', 'assets/ui/citizen-initiative', 'assets/ambulance', 'archive/source/new-horizons-medical-7e6164b', 'archive/development/medical-update', 'archive/development/hero-expansion']:
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md', 'CHANGELOG.md',
                          'README.pt-BR.md', 'INSTALL.pt-BR.md', 'CONTRIBUTING.pt-BR.md', 'NOTICE.pt-BR.md', 'CHANGELOG.pt-BR.md',
-                         'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1']:
+                         'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1',
+                         'assets/heroes/catalog.json', 'assets/heroes/models.json']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
     with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as v02:

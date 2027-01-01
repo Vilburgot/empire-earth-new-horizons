@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "game": "aoc",
+  "old_save": "NHPreAfa962e8_aoc.ees",
+  "new_unit": "Pit",
+  "new_id": 871,
+  "info": "unit=16777221 type=871 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=1c9efe78 model=1 anim=7 frame=0 state=5000\n",
+  "originals_unchanged": true
+}

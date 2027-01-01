@@ -10,7 +10,7 @@ Empire Earth: New Horizons is a mod for **Empire Earth and The Art of Conquest**
 
 The project was formerly Empire Earth Gold Customizations. Its repository is now [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), with redirection from the old URL. Historical releases, filenames and the `.ee-gold-customizations` maintenance folder retain the old identity for installation and backup compatibility.
 
-Version **2.6.0** integrates Age of AI development revision `00166b37` while retaining New Horizons features. It adds first diplomatic contact, need-based resource trade and revised alliance/vassal rules. [How the update affects matches](docs/en/26-atualizacao-ageofai-00166b37.md). The preceding [military and diplomatic changes](docs/en/24-new-horizons-e-atualizacao-ageofai.md) remain included, as do ambulances, expanded missile radius and robot-citizen voices.
+Version **2.7.0** adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks and Archery Range. The release also updates the Age of AI base to `afa962e8`. [Character guide](docs/en/29-herois-por-epoca.md) · [Age of AI changes](docs/en/27-atualizacao-ageofai-afa962e8.md).
 
 Changes use game databases, differential executable patches and an Age of AI extension. The installer checks files and keeps backups for updating or reversing installation.
 
@@ -18,11 +18,11 @@ Changes use game databases, differential executable patches and an Age of AI ext
 
 ## Install and update
 
-**[Download Windows installer 2.6.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.6.0)** · **[Installation and update guide](INSTALL.md)**
+**[Download Windows installer 2.7.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.0)** · **[Installation and update guide](INSTALL.md)**
 
-The EXE includes Age of AI with the Gold extension, 29 differential patches, both ambulance models and complete audio. It works offline, without Python, a prior Age of AI installation or running AI models. A compatible legitimate game copy is required.
+The offline installer includes the complete roster, both original New Horizons ambulance models, Age of AI and all additional voice lines. It requires a compatible game installation.
 
-**Download only the latest installer.** Every release contains the complete mod for both compatible vanilla games and supported managed installations. Version 2.6.0 installs cleanly or updates directly from 2.0.0, 2.1.0, 2.2.0, 2.3.0, 2.4.0 and 2.5.0, without intermediate installers.
+Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.6.0**.
 
 Updates are **always manual**: download the new EXE from GitHub, choose the same folder and click **Instalar / atualizar** (install/update). Managed versions from 2.0.0 are recognized, INI preferences are retained and the original backup is preserved. **Voltar versão** rolls back the last update; **Desinstalar** restores the state before the first managed installation. There are no background version checks, downloads or updates.
 
@@ -30,7 +30,8 @@ Updates are **always manual**: download the new EXE from GitHub, choose the same
 
 | Feature | Empire Earth | Art of Conquest |
 |---|---|---|
-| Age of AI 00166b37 with New Horizons extension | Yes | Yes |
+| Age of AI afa962e8 with New Horizons extension | Yes | Yes |
+| Recruitable characters across the epochs | 140 | 150 |
 | Up to 250 starting citizens on expanded original maps | Yes | Yes |
 | 1,000 civilization customization points | Yes | Yes |
 | Up to 12 gatherers per stone, gold or iron mine | Yes | Yes |

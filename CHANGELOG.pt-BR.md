@@ -4,6 +4,12 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.0
+
+- Acrescenta dez personagens recrutáveis por época, somando 140 no Empire Earth e 150 no Art of Conquest. Recrute-os no Barracks ou no Archery Range durante a época indicada. [Guia dos personagens](docs/29-herois-por-epoca.md).
+- Atualiza o Age of AI para a revisão de desenvolvimento `afa962e8`. Ordens de mineração em grupo respeitam o limite de 12 trabalhadores e o de 16 com Advanced Mining no Art of Conquest. [Notas da integração](docs/27-atualizacao-ageofai-afa962e8.md).
+- O instalador completo funciona offline no jogo original compatível e atualiza diretamente as versões gerenciadas da 2.0.0 à 2.6.0. [Guia de instalação](INSTALL.pt-BR.md).
+
 ## 2026-12-18 — 2.6.0: Age of AI 00166b37 e documentação bilíngue
 
 - Documentação completa em inglês e português brasileiro, com inglês como entrada e links de idioma, incluindo capítulos técnicos, históricos e instalação.

@@ -1,0 +1,84 @@
+{
+  "upstream_commit": "afa962e82a976a9fc3f081b7f86346406214d182",
+  "files": [
+    {
+      "path": "dll/ai/sites.c",
+      "sha256": "e3aa5253885b63ec87a8bec073b74262483be7248b44bb7faea65d758479e93f"
+    },
+    {
+      "path": "dll/ai/work.c",
+      "sha256": "cdd5aef0a0144e070ca76df5bc653e49f54816bfb342300c93ae772124d2ea02"
+    },
+    {
+      "path": "dll/eeaimod.c",
+      "sha256": "68b70598b936a674b9aff8235c1e5048e31c1d8bda98d1136e8f3e4733161853"
+    },
+    {
+      "path": "dll/engine/ambulance.c",
+      "sha256": "003ce7bfacf771bc58ddcc4702db4bfe61d72e3f2f3ff9608481bfcfcf71926e"
+    },
+    {
+      "path": "dll/engine/cards.c",
+      "sha256": "664c00bf0f02be4ae92176e82b2c24f94424a3e98bf168ad25285afc69ddc2f9"
+    },
+    {
+      "path": "dll/engine/gold_initiative_ui.c",
+      "sha256": "397302ef3abac9a1991b60a7d28e3b62dbc1ab5ee3e4828c32e457a8efef6ab6"
+    },
+    {
+      "path": "dll/engine/gold_mining.c",
+      "sha256": "5d542486d7fd6a48755a79928396b6634c92ba6dfa559b21466aed8990178974"
+    },
+    {
+      "path": "dll/engine/work_places.c",
+      "sha256": "db1aba74cdb03e03ed9c5804ca959c61ca85066bbf508a8d5cc36982896ae0b2"
+    },
+    {
+      "path": "dll/game/api/api.c",
+      "sha256": "ef71855d85b00c5162f1d34cdc88dfbd36b55c3d890c7dde34a0135000838026"
+    },
+    {
+      "path": "dll/game/api/gold_mining.c",
+      "sha256": "31cd0eeb04f7c370d103aa8c2bbd1d5bb5a8fb9616923b45c1db920f40c5b109"
+    },
+    {
+      "path": "dll/game/api/hero_type_operands.h",
+      "sha256": "7c97005d010ed9ba302a0920d55115e55174d126832e77df5e67dcd74c109979"
+    },
+    {
+      "path": "dll/game/api/hero_types.c",
+      "sha256": "6a16c82f19465f9acf7b77afcb5ff9e6fe5e8bc6a91b3bd608be4a1173b31054"
+    },
+    {
+      "path": "dll/game/api/ui.c",
+      "sha256": "1e59814cc703b0043b1b11dbbdd05890b7bc872466704355269407c400f9aa80"
+    },
+    {
+      "path": "dll/persist.c",
+      "sha256": "d30682298dc667802148e29a32dd3fe6d784b57b3a6f4a3090d0783c1f8fd2f1"
+    },
+    {
+      "path": "dll/persist_layout.h",
+      "sha256": "0600bd21472910e4a8cbd8ae332c6a2684a7cb47c1a7275e98c35f34a2866d83"
+    },
+    {
+      "path": "dll/test/cmd_verbs.h",
+      "sha256": "c22e82ac760983daa5e2d95e7c3b225693fbc033fddc10279af380b2329718fc"
+    },
+    {
+      "path": "dll/test/control.c",
+      "sha256": "e2cc0f45c0f5806889c5de5a08a1b61bf22efd8697d92f332f2e80df4af98612"
+    },
+    {
+      "path": "scripts/build/persist_layout.py",
+      "sha256": "5685121349384e20cf95b7519fba4400642ebd3cee75cee8df00acdeb06bd4ae"
+    }
+  ],
+  "patch_sha256": "9a8d6b6afb4133dbaf79fd6e44def10fa5f484a09ecca93e40abb6c1e6fcb993",
+  "patch_applies_to_clean_upstream": true,
+  "patched_sources_match_after_line_ending_normalization": true,
+  "dll_sha256": "e84fe810b509b20a35185a3089493acdcc88c549e3afe6028d35f2dad998ac16",
+  "compiler": "llvm-mingw clang 23, i686, -O2 -mstackrealign -fno-strict-aliasing",
+  "aoc_type_capacity": 896,
+  "checked_operands": 396
+}

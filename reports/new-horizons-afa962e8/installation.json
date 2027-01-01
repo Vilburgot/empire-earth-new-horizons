@@ -1,0 +1,602 @@
+{
+  "installed": true,
+  "date": "2027-01-01",
+  "project_name": "Empire Earth: New Horizons",
+  "upstream_commit": "afa962e82a976a9fc3f081b7f86346406214d182",
+  "previous_upstream_commit": "00166b3715e0dd40fb9b91caa3e5bdd9b4685e69",
+  "dll_sha256": "a97c6052afab52dfb390ec34772eb646f593d8bd4344d1fc85e21722c7bbf04b",
+  "ageofai_check_sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512",
+  "ageofai_config_sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a",
+  "backup": "backup-new-horizons-20270101-010713",
+  "changed_files_count": 96,
+  "changed_files": [
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai.dll",
+      "before_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+      "after_sha256": "a97c6052afab52dfb390ec34772eb646f593d8bd4344d1fc85e21722c7bbf04b",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
+      "before_sha256": "34252d333b57879ebbf7dae745970b02d2659a462a31b30835d66df97cf3e5ce",
+      "after_sha256": "133ffddc1e928f942c529f2093482c51dab2fd5bf1923cf19500bf827278b0d7",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/changelog.md",
+      "before_sha256": "8e6c7462ec61286219199f6f9d734ad53e6b443f4c5ca58b84bb4d40165af7b0",
+      "after_sha256": "7f4f5a51b83c2e3ebc67d36aac72b6ef04e95049e3a9d734404f318eb9828e30",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/language.eeai",
+      "before_sha256": "47d10e1133a49494d86e28fcdee7fe8c87813c34aebc6aa8b1872ea1430dbe34",
+      "after_sha256": "64f0a07cc8b9a158f94f140742287ec0a5d2fc7db6589453d8f63d36dfd7a60f",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/README.md",
+      "before_sha256": "12307d3b8aad66070b28dfc646dead1ceb51cc417d3939576a8a0ad6fca99234",
+      "after_sha256": "8928a9f68c8dd293a7daf7dda787bcd1ab00fa3cb7033870c76a13ef79e9940d",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/_template.eeai",
+      "before_sha256": "0fc6264c768e947393789c4d0805abe20422a537c90e8425d2f6beb47f6b7628",
+      "after_sha256": "88d2671c3c747108beee2414305d1d4c498768c183ae5fbc34aa3ee262dc4cd9",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/amalia.eeai",
+      "before_sha256": null,
+      "after_sha256": "94146c458a811ffc5433a0dce59971e46a55a35bb33fa9cda852eeeade42ae86",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/arslan.eeai",
+      "before_sha256": null,
+      "after_sha256": "9eafcf308f41d528501ce1a505443ea361a004ea317a637db6b8df81a145d5fc",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/baumeister.eeai",
+      "before_sha256": "c6ee91bbbd050c12777bbcc96d747cdc63eace81b05803dfa012a18560313b65",
+      "after_sha256": "be6ea8bdf02b81cb6aba14c9de273c9f317e80717fab4c2796bb4872be477f52",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/benedict.eeai",
+      "before_sha256": null,
+      "after_sha256": "49ecb34ac094ca47a0c127ff8ed5b388181c997fd33d21726efad8a833f38e21",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/brann.eeai",
+      "before_sha256": null,
+      "after_sha256": "f62897bf5b30b031053149354874b4930f69e3bf7cd7bc15890d13f64549bc36",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/eroberer.eeai",
+      "before_sha256": "bff5c43cebc84c2660423e23b9e3f5bb4d59a3c59d91cde40b06afc257126507",
+      "after_sha256": "c578f387130c7b4e9ff954e7d31ece5bf97793b0b85790e8de6894e376425293",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/fuchs.eeai",
+      "before_sha256": "bd6a8adba73dc3e15f6a5b5f71a900061c9092782f4ce793a3f12a246616710b",
+      "after_sha256": "378fdd6fd84024c904ee52cf778250ebf8210b716111b4999b3b177fbd687c0f",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/gunther.eeai",
+      "before_sha256": null,
+      "after_sha256": "8e4ce7ff198bbb81e78c4baafdf20de1453273f490482a5653ff8d0e096bdd20",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/haendler.eeai",
+      "before_sha256": "92c4a93441ded11aeeb530e264097b6ddd48dcada6b580b2e8cc9349be8a7030",
+      "after_sha256": "2d9821c5933da8496a9032dd4a0c066da6dad45890f7d0fe81701e352ac70a6d",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/hedda.eeai",
+      "before_sha256": null,
+      "after_sha256": "8943ec70c3d6bf6981d8be1be2b69c6a10730b8dbc675e694dd5c6161171b957",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/hitzkopf.eeai",
+      "before_sha256": "eab4e3b316a8eb07ad18cc376956e62763adfcab1bf47906716a0b50e43309c7",
+      "after_sha256": "3f49ce64814ca8b9f9cb46f9ea8da1490d203a91220d09dfc8e3688a046a1b60",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/livia.eeai",
+      "before_sha256": null,
+      "after_sha256": "43cd69d8cf6795c3efe75ed8dc84291e688a70e3a6c4a5d63887fb2503e081e5",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/lucius.eeai",
+      "before_sha256": null,
+      "after_sha256": "13f29858191d936bfa25fc8335d3c6d5771eff7da9504f851e46481831b9a91c",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/marco.eeai",
+      "before_sha256": null,
+      "after_sha256": "3201333f9c6072f1b160ed4edca86976b9f5dc079c70ae2408b4ac5dfe2145cb",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/computer.eeai",
+      "before_sha256": "51f03c7faede595c1fbcc8905eea53a1c0bf10f9e1c4716de84f0ce06cfa89ee",
+      "after_sha256": "9fd8a02aec91ca24cde1ffbbd19b53db76d900218c4c1ea91ef1b645c6cd8074",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/prompt.eeai",
+      "before_sha256": "49f218bedd4a0a05b50e1575f38bfea3430a6d15505bd681b0126ccca8139e07",
+      "after_sha256": "d2839049cd5fd7420b857d14f41ea0642d6d468e7d12894b0493fdc57ca00754",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/system.eeai",
+      "before_sha256": "d941b4643ce0bdccea0743c26f7d14cb37b4e8f98c47bb4d0d937009f42bb9cf",
+      "after_sha256": "059cd7f9e7cf2509c4d9821d37e7d3b1d15ebf70eb6c0e1bd2880dcdae9063a4",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/ritter.eeai",
+      "before_sha256": "6b016f2608646e025a6cc7cef5e8febf708afc591c6467475db2098b2bcd516d",
+      "after_sha256": "e1fd2b78b332e4973f0587899e3d0e69a872f3feb92d5468fa9630174e07c786",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/sigrun.eeai",
+      "before_sha256": null,
+      "after_sha256": "0e6e6ac8b0f92ae5403c2f327123c5a81751d71b58ee0308339bf2ece2c96163",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/temur.eeai",
+      "before_sha256": null,
+      "after_sha256": "b459463525d875ad7c7fde3d41ffa7382ff5408e0dd65fbdf7140050cc52be65",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/tomoe.eeai",
+      "before_sha256": null,
+      "after_sha256": "86938e62fbb4ea4095cd4763a9ea2000483b8d09799f63739c4c19605ab2a561",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/tomyris.eeai",
+      "before_sha256": null,
+      "after_sha256": "8c746bdafd7b2810f5219d1a31204e280d38186ac6d09b61306a773602b3b16e",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/vauban.eeai",
+      "before_sha256": null,
+      "after_sha256": "e898b4cd93f8d1278e0b208ef75a501e8789ae3161db67b4ccbf5252f01a3649",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/zheng.eeai",
+      "before_sha256": null,
+      "after_sha256": "4992714a095af454bc9f183881e80fd1daaf4ee0b1a3fac9c1bfed5e22ae495f",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
+      "before_sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86",
+      "after_sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
+      "before_sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01",
+      "after_sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai.dll",
+      "before_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+      "after_sha256": "a97c6052afab52dfb390ec34772eb646f593d8bd4344d1fc85e21722c7bbf04b",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/ageofai.ini",
+      "before_sha256": "0d3e6f5f5cb41554deb71da9d315b903c5804e0eaed633a3ca79f1395d182cf0",
+      "after_sha256": "60b19285a5890e121a4b3792e9e73581444fbe5934a63960afd2c47f7feaa07c",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/changelog.md",
+      "before_sha256": "8e6c7462ec61286219199f6f9d734ad53e6b443f4c5ca58b84bb4d40165af7b0",
+      "after_sha256": "7f4f5a51b83c2e3ebc67d36aac72b6ef04e95049e3a9d734404f318eb9828e30",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/language.eeai",
+      "before_sha256": "47d10e1133a49494d86e28fcdee7fe8c87813c34aebc6aa8b1872ea1430dbe34",
+      "after_sha256": "64f0a07cc8b9a158f94f140742287ec0a5d2fc7db6589453d8f63d36dfd7a60f",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/README.md",
+      "before_sha256": "12307d3b8aad66070b28dfc646dead1ceb51cc417d3939576a8a0ad6fca99234",
+      "after_sha256": "8928a9f68c8dd293a7daf7dda787bcd1ab00fa3cb7033870c76a13ef79e9940d",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/_template.eeai",
+      "before_sha256": "0fc6264c768e947393789c4d0805abe20422a537c90e8425d2f6beb47f6b7628",
+      "after_sha256": "88d2671c3c747108beee2414305d1d4c498768c183ae5fbc34aa3ee262dc4cd9",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/amalia.eeai",
+      "before_sha256": null,
+      "after_sha256": "94146c458a811ffc5433a0dce59971e46a55a35bb33fa9cda852eeeade42ae86",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/arslan.eeai",
+      "before_sha256": null,
+      "after_sha256": "9eafcf308f41d528501ce1a505443ea361a004ea317a637db6b8df81a145d5fc",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/baumeister.eeai",
+      "before_sha256": "c6ee91bbbd050c12777bbcc96d747cdc63eace81b05803dfa012a18560313b65",
+      "after_sha256": "be6ea8bdf02b81cb6aba14c9de273c9f317e80717fab4c2796bb4872be477f52",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/benedict.eeai",
+      "before_sha256": null,
+      "after_sha256": "49ecb34ac094ca47a0c127ff8ed5b388181c997fd33d21726efad8a833f38e21",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/brann.eeai",
+      "before_sha256": null,
+      "after_sha256": "f62897bf5b30b031053149354874b4930f69e3bf7cd7bc15890d13f64549bc36",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/eroberer.eeai",
+      "before_sha256": "bff5c43cebc84c2660423e23b9e3f5bb4d59a3c59d91cde40b06afc257126507",
+      "after_sha256": "c578f387130c7b4e9ff954e7d31ece5bf97793b0b85790e8de6894e376425293",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/fuchs.eeai",
+      "before_sha256": "bd6a8adba73dc3e15f6a5b5f71a900061c9092782f4ce793a3f12a246616710b",
+      "after_sha256": "378fdd6fd84024c904ee52cf778250ebf8210b716111b4999b3b177fbd687c0f",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/gunther.eeai",
+      "before_sha256": null,
+      "after_sha256": "8e4ce7ff198bbb81e78c4baafdf20de1453273f490482a5653ff8d0e096bdd20",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/haendler.eeai",
+      "before_sha256": "92c4a93441ded11aeeb530e264097b6ddd48dcada6b580b2e8cc9349be8a7030",
+      "after_sha256": "2d9821c5933da8496a9032dd4a0c066da6dad45890f7d0fe81701e352ac70a6d",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/hedda.eeai",
+      "before_sha256": null,
+      "after_sha256": "8943ec70c3d6bf6981d8be1be2b69c6a10730b8dbc675e694dd5c6161171b957",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/hitzkopf.eeai",
+      "before_sha256": "eab4e3b316a8eb07ad18cc376956e62763adfcab1bf47906716a0b50e43309c7",
+      "after_sha256": "3f49ce64814ca8b9f9cb46f9ea8da1490d203a91220d09dfc8e3688a046a1b60",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/livia.eeai",
+      "before_sha256": null,
+      "after_sha256": "43cd69d8cf6795c3efe75ed8dc84291e688a70e3a6c4a5d63887fb2503e081e5",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/lucius.eeai",
+      "before_sha256": null,
+      "after_sha256": "13f29858191d936bfa25fc8335d3c6d5771eff7da9504f851e46481831b9a91c",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/marco.eeai",
+      "before_sha256": null,
+      "after_sha256": "3201333f9c6072f1b160ed4edca86976b9f5dc079c70ae2408b4ac5dfe2145cb",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/mod/computer.eeai",
+      "before_sha256": "51f03c7faede595c1fbcc8905eea53a1c0bf10f9e1c4716de84f0ce06cfa89ee",
+      "after_sha256": "9fd8a02aec91ca24cde1ffbbd19b53db76d900218c4c1ea91ef1b645c6cd8074",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/mod/prompt.eeai",
+      "before_sha256": "49f218bedd4a0a05b50e1575f38bfea3430a6d15505bd681b0126ccca8139e07",
+      "after_sha256": "d2839049cd5fd7420b857d14f41ea0642d6d468e7d12894b0493fdc57ca00754",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/mod/system.eeai",
+      "before_sha256": "d941b4643ce0bdccea0743c26f7d14cb37b4e8f98c47bb4d0d937009f42bb9cf",
+      "after_sha256": "059cd7f9e7cf2509c4d9821d37e7d3b1d15ebf70eb6c0e1bd2880dcdae9063a4",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/ritter.eeai",
+      "before_sha256": "6b016f2608646e025a6cc7cef5e8febf708afc591c6467475db2098b2bcd516d",
+      "after_sha256": "e1fd2b78b332e4973f0587899e3d0e69a872f3feb92d5468fa9630174e07c786",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/sigrun.eeai",
+      "before_sha256": null,
+      "after_sha256": "0e6e6ac8b0f92ae5403c2f327123c5a81751d71b58ee0308339bf2ece2c96163",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/temur.eeai",
+      "before_sha256": null,
+      "after_sha256": "b459463525d875ad7c7fde3d41ffa7382ff5408e0dd65fbdf7140050cc52be65",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/tomoe.eeai",
+      "before_sha256": null,
+      "after_sha256": "86938e62fbb4ea4095cd4763a9ea2000483b8d09799f63739c4c19605ab2a561",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/tomyris.eeai",
+      "before_sha256": null,
+      "after_sha256": "8c746bdafd7b2810f5219d1a31204e280d38186ac6d09b61306a773602b3b16e",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/vauban.eeai",
+      "before_sha256": null,
+      "after_sha256": "e898b4cd93f8d1278e0b208ef75a501e8789ae3161db67b4ccbf5252f01a3649",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/zheng.eeai",
+      "before_sha256": null,
+      "after_sha256": "4992714a095af454bc9f183881e80fd1daaf4ee0b1a3fac9c1bfed5e22ae495f",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/ageofai_check.exe",
+      "before_sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86",
+      "after_sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/ageofai_config.exe",
+      "before_sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01",
+      "after_sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a",
+      "new_file": false
+    },
+    {
+      "path": "ageofai.dll",
+      "before_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+      "after_sha256": "a97c6052afab52dfb390ec34772eb646f593d8bd4344d1fc85e21722c7bbf04b",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/ageofai.ini",
+      "before_sha256": "0d3e6f5f5cb41554deb71da9d315b903c5804e0eaed633a3ca79f1395d182cf0",
+      "after_sha256": "60b19285a5890e121a4b3792e9e73581444fbe5934a63960afd2c47f7feaa07c",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/changelog.md",
+      "before_sha256": "8e6c7462ec61286219199f6f9d734ad53e6b443f4c5ca58b84bb4d40165af7b0",
+      "after_sha256": "7f4f5a51b83c2e3ebc67d36aac72b6ef04e95049e3a9d734404f318eb9828e30",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/language.eeai",
+      "before_sha256": "47d10e1133a49494d86e28fcdee7fe8c87813c34aebc6aa8b1872ea1430dbe34",
+      "after_sha256": "64f0a07cc8b9a158f94f140742287ec0a5d2fc7db6589453d8f63d36dfd7a60f",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/README.md",
+      "before_sha256": "12307d3b8aad66070b28dfc646dead1ceb51cc417d3939576a8a0ad6fca99234",
+      "after_sha256": "8928a9f68c8dd293a7daf7dda787bcd1ab00fa3cb7033870c76a13ef79e9940d",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/_template.eeai",
+      "before_sha256": "0fc6264c768e947393789c4d0805abe20422a537c90e8425d2f6beb47f6b7628",
+      "after_sha256": "88d2671c3c747108beee2414305d1d4c498768c183ae5fbc34aa3ee262dc4cd9",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/amalia.eeai",
+      "before_sha256": null,
+      "after_sha256": "94146c458a811ffc5433a0dce59971e46a55a35bb33fa9cda852eeeade42ae86",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/arslan.eeai",
+      "before_sha256": null,
+      "after_sha256": "9eafcf308f41d528501ce1a505443ea361a004ea317a637db6b8df81a145d5fc",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/baumeister.eeai",
+      "before_sha256": "c6ee91bbbd050c12777bbcc96d747cdc63eace81b05803dfa012a18560313b65",
+      "after_sha256": "be6ea8bdf02b81cb6aba14c9de273c9f317e80717fab4c2796bb4872be477f52",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/benedict.eeai",
+      "before_sha256": null,
+      "after_sha256": "49ecb34ac094ca47a0c127ff8ed5b388181c997fd33d21726efad8a833f38e21",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/brann.eeai",
+      "before_sha256": null,
+      "after_sha256": "f62897bf5b30b031053149354874b4930f69e3bf7cd7bc15890d13f64549bc36",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/eroberer.eeai",
+      "before_sha256": "bff5c43cebc84c2660423e23b9e3f5bb4d59a3c59d91cde40b06afc257126507",
+      "after_sha256": "c578f387130c7b4e9ff954e7d31ece5bf97793b0b85790e8de6894e376425293",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/fuchs.eeai",
+      "before_sha256": "bd6a8adba73dc3e15f6a5b5f71a900061c9092782f4ce793a3f12a246616710b",
+      "after_sha256": "378fdd6fd84024c904ee52cf778250ebf8210b716111b4999b3b177fbd687c0f",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/gunther.eeai",
+      "before_sha256": null,
+      "after_sha256": "8e4ce7ff198bbb81e78c4baafdf20de1453273f490482a5653ff8d0e096bdd20",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/haendler.eeai",
+      "before_sha256": "92c4a93441ded11aeeb530e264097b6ddd48dcada6b580b2e8cc9349be8a7030",
+      "after_sha256": "2d9821c5933da8496a9032dd4a0c066da6dad45890f7d0fe81701e352ac70a6d",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/hedda.eeai",
+      "before_sha256": null,
+      "after_sha256": "8943ec70c3d6bf6981d8be1be2b69c6a10730b8dbc675e694dd5c6161171b957",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/hitzkopf.eeai",
+      "before_sha256": "eab4e3b316a8eb07ad18cc376956e62763adfcab1bf47906716a0b50e43309c7",
+      "after_sha256": "3f49ce64814ca8b9f9cb46f9ea8da1490d203a91220d09dfc8e3688a046a1b60",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/livia.eeai",
+      "before_sha256": null,
+      "after_sha256": "43cd69d8cf6795c3efe75ed8dc84291e688a70e3a6c4a5d63887fb2503e081e5",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/lucius.eeai",
+      "before_sha256": null,
+      "after_sha256": "13f29858191d936bfa25fc8335d3c6d5771eff7da9504f851e46481831b9a91c",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/marco.eeai",
+      "before_sha256": null,
+      "after_sha256": "3201333f9c6072f1b160ed4edca86976b9f5dc079c70ae2408b4ac5dfe2145cb",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/mod/computer.eeai",
+      "before_sha256": "51f03c7faede595c1fbcc8905eea53a1c0bf10f9e1c4716de84f0ce06cfa89ee",
+      "after_sha256": "9fd8a02aec91ca24cde1ffbbd19b53db76d900218c4c1ea91ef1b645c6cd8074",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/mod/prompt.eeai",
+      "before_sha256": "49f218bedd4a0a05b50e1575f38bfea3430a6d15505bd681b0126ccca8139e07",
+      "after_sha256": "d2839049cd5fd7420b857d14f41ea0642d6d468e7d12894b0493fdc57ca00754",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/mod/system.eeai",
+      "before_sha256": "d941b4643ce0bdccea0743c26f7d14cb37b4e8f98c47bb4d0d937009f42bb9cf",
+      "after_sha256": "059cd7f9e7cf2509c4d9821d37e7d3b1d15ebf70eb6c0e1bd2880dcdae9063a4",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/ritter.eeai",
+      "before_sha256": "6b016f2608646e025a6cc7cef5e8febf708afc591c6467475db2098b2bcd516d",
+      "after_sha256": "e1fd2b78b332e4973f0587899e3d0e69a872f3feb92d5468fa9630174e07c786",
+      "new_file": false
+    },
+    {
+      "path": "ageofai/personalities/sigrun.eeai",
+      "before_sha256": null,
+      "after_sha256": "0e6e6ac8b0f92ae5403c2f327123c5a81751d71b58ee0308339bf2ece2c96163",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/temur.eeai",
+      "before_sha256": null,
+      "after_sha256": "b459463525d875ad7c7fde3d41ffa7382ff5408e0dd65fbdf7140050cc52be65",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/tomoe.eeai",
+      "before_sha256": null,
+      "after_sha256": "86938e62fbb4ea4095cd4763a9ea2000483b8d09799f63739c4c19605ab2a561",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/tomyris.eeai",
+      "before_sha256": null,
+      "after_sha256": "8c746bdafd7b2810f5219d1a31204e280d38186ac6d09b61306a773602b3b16e",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/vauban.eeai",
+      "before_sha256": null,
+      "after_sha256": "e898b4cd93f8d1278e0b208ef75a501e8789ae3161db67b4ccbf5252f01a3649",
+      "new_file": true
+    },
+    {
+      "path": "ageofai/personalities/zheng.eeai",
+      "before_sha256": null,
+      "after_sha256": "4992714a095af454bc9f183881e80fd1daaf4ee0b1a3fac9c1bfed5e22ae495f",
+      "new_file": true
+    },
+    {
+      "path": "ageofai_check.exe",
+      "before_sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86",
+      "after_sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512",
+      "new_file": false
+    },
+    {
+      "path": "ageofai_config.exe",
+      "before_sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01",
+      "after_sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a",
+      "new_file": false
+    }
+  ],
+  "preserved_custom_configs": [
+    "ageofai/setup.eeai",
+    "Empire Earth/ageofai/setup.eeai",
+    "Empire Earth - The Art of Conquest/ageofai/setup.eeai"
+  ],
+  "unchanged_preexisting_files_verified": 99,
+  "voices_verified": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "game_executables_and_databases_preserved": true,
+  "published": false
+}

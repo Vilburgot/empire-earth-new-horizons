@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "local_only": true,
+  "protected_meshes_redistributed": false,
+  "source": "User-local GTA San Andreas installation",
+  "backup": "backup-new-horizons-gta-local-20270101-011805",
+  "files": [
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_classic.cem",
+      "before_sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f",
+      "after_sha256": "76cbe06c66bd326bb24637abbdc9e990110f2525f330e4a990dd6a86e79de531",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_future.cem",
+      "before_sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502",
+      "after_sha256": "22c1dc143165c8460a894caf3bd1d2ab97dd98e2de66658153664384679db9b9",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_classic.sst",
+      "before_sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf",
+      "after_sha256": "4b8f46619a81783d6141a3f48cbe7e9fd229ab7df67e2afda7fd691de3443c37",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_future.sst",
+      "before_sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6",
+      "after_sha256": "039b4825b0a94d5b5d263467842a98abf4ffa5b41d7b8c236ab925baf89fc554",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/nh_gta_local_palette.sst",
+      "before_sha256": null,
+      "after_sha256": "a1a66453d18f0c84a110670a40e0fbdd77f88814417e4d9d978879e16ee1a280",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
+      "before_sha256": "8a2bad28b9d0870c0ad4deee1af59236c3f08a136f6eaaca3246e06836e9a178",
+      "after_sha256": "4fd206138f834ba763887ae286b569be03f3876eab0f356d9f79411608b1a0ef",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_classic.cem",
+      "before_sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f",
+      "after_sha256": "76cbe06c66bd326bb24637abbdc9e990110f2525f330e4a990dd6a86e79de531",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_future.cem",
+      "before_sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502",
+      "after_sha256": "22c1dc143165c8460a894caf3bd1d2ab97dd98e2de66658153664384679db9b9",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_classic.sst",
+      "before_sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf",
+      "after_sha256": "4b8f46619a81783d6141a3f48cbe7e9fd229ab7df67e2afda7fd691de3443c37",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_future.sst",
+      "before_sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6",
+      "after_sha256": "039b4825b0a94d5b5d263467842a98abf4ffa5b41d7b8c236ab925baf89fc554",
+      "new_file": false
+    },
+    {
+      "path": "Empire Earth/Data/Textures/nh_gta_local_palette.sst",
+      "before_sha256": null,
+      "after_sha256": "a1a66453d18f0c84a110670a40e0fbdd77f88814417e4d9d978879e16ee1a280",
+      "new_file": true
+    },
+    {
+      "path": "Empire Earth/Data/db/dbgraphics.dat",
+      "before_sha256": "2745f33ded5e920d81fa9cb2015ca3b6fbd9994ed948e37d59d630d5e855ca54",
+      "after_sha256": "dd32cb8e83dddadb6e1e2ae43723cf2fc28f4c68ed57c23dc1deb5e57d407a1e",
+      "new_file": false
+    }
+  ],
+  "native_medical": [
+    {
+      "game": "ee",
+      "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+      "healing_from_10": 40,
+      "moving_hp": [
+        10,
+        10
+      ],
+      "graphics": [
+        "206a8ea8",
+        "206a8ea8",
+        "206a8ea8",
+        "206a93b0"
+      ],
+      "save": "NHMedicalTest1798776661577438900",
+      "checks": [
+        "native hospital production completed",
+        "stationary healing",
+        "no healing during observed movement",
+        "Digital graphic transition"
+      ]
+    },
+    {
+      "game": "aoc",
+      "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+      "healing_from_10": 50,
+      "moving_hp": [
+        10,
+        10
+      ],
+      "graphics": [
+        "08110a58",
+        "08110a58",
+        "08110a58",
+        "081146b8"
+      ],
+      "save": "NHMedicalTest1798776714345954700",
+      "checks": [
+        "native hospital production completed",
+        "stationary healing",
+        "no healing during observed movement",
+        "Digital graphic transition"
+      ]
+    }
+  ],
+  "visual_cases": 4,
+  "visible_san_andreas_lettering_removed": true,
+  "restore_dry_run_passed": true,
+  "isolated_restore_and_idempotency": true
+}

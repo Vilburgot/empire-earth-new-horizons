@@ -32,6 +32,9 @@ O manual está disponível nos dois idiomas. Os capítulos registram as etapas n
 | New Horizons e atualização do Age of AI | [English](en/24-new-horizons-e-atualizacao-ageofai.md) | [Português](24-new-horizons-e-atualizacao-ageofai.md) |
 | Ambulâncias, mísseis e vozes robotizadas | [English](en/25-ambulancias-misseis-e-vozes-robotizadas.md) | [Português](25-ambulancias-misseis-e-vozes-robotizadas.md) |
 | Atualização do Age of AI para 00166b37 | [English](en/26-atualizacao-ageofai-00166b37.md) | [Português](26-atualizacao-ageofai-00166b37.md) |
+| Age of AI afa962e8 | [English](en/27-atualizacao-ageofai-afa962e8.md) | [Português](27-atualizacao-ageofai-afa962e8.md) |
+| Ambulância local do GTA | [English](en/28-ambulancia-modelo-local.md) | [Português](28-ambulancia-modelo-local.md) |
+| Personagens de ficção por época | [English](en/29-herois-por-epoca.md) | [Português](29-herois-por-epoca.md) |
 
 ## Guias e referências
 

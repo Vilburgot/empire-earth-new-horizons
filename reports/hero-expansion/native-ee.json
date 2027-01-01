@@ -1,0 +1,1267 @@
+{
+  "passed": true,
+  "game": "ee",
+  "cases": [
+    {
+      "name": "Conan",
+      "epoch": 0,
+      "id": 724,
+      "unit": 16777222,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=100100,100100 after=100000,100100\n",
+      "info": "unit=16777222 type=724 hp=173 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208528e0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Red Sonja",
+      "epoch": 0,
+      "id": 725,
+      "unit": 16777223,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=100000,100100 after=99900,100100\n",
+      "info": "unit=16777223 type=725 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208514c0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Spear",
+      "epoch": 0,
+      "id": 726,
+      "unit": 16777224,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99900,100100 after=99800,100100\n",
+      "info": "unit=16777224 type=726 hp=173 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20851ed0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ayla",
+      "epoch": 0,
+      "id": 727,
+      "unit": 16777225,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99800,100100 after=99700,100100\n",
+      "info": "unit=16777225 type=727 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20852de8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Takkar",
+      "epoch": 0,
+      "id": 728,
+      "unit": 16777226,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99700,100100 after=99600,100100\n",
+      "info": "unit=16777226 type=728 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208537f8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ka-Zar",
+      "epoch": 0,
+      "id": 729,
+      "unit": 16777227,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99600,100100 after=99500,100100\n",
+      "info": "unit=16777227 type=729 hp=173 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208505a8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Shanna",
+      "epoch": 0,
+      "id": 730,
+      "unit": 16777228,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99500,100100 after=99400,100100\n",
+      "info": "unit=16777228 type=730 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20853d00 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Tarzan",
+      "epoch": 0,
+      "id": 731,
+      "unit": 16777229,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99400,100100 after=99300,100100\n",
+      "info": "unit=16777229 type=731 hp=173 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20854208 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Dar",
+      "epoch": 0,
+      "id": 732,
+      "unit": 16777230,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99300,100100 after=99200,100100\n",
+      "info": "unit=16777230 type=732 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20850ab0 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Korg",
+      "epoch": 0,
+      "id": 733,
+      "unit": 16777231,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99200,100100 after=99100,100100\n",
+      "info": "unit=16777231 type=733 hp=155 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20855628 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ashitaka",
+      "epoch": 1,
+      "id": 734,
+      "unit": 16777235,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=99100,100100 after=98980,100100\n",
+      "info": "unit=16777235 type=734 hp=203 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20857e68 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "San",
+      "epoch": 1,
+      "id": 735,
+      "unit": 16777236,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98980,100100 after=98860,100100\n",
+      "info": "unit=16777236 type=735 hp=203 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20855b30 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Inuyasha",
+      "epoch": 1,
+      "id": 736,
+      "unit": 16777237,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98860,100100 after=98740,100100\n",
+      "info": "unit=16777237 type=736 hp=203 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20854710 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Link",
+      "epoch": 1,
+      "id": 737,
+      "unit": 16777238,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98740,100100 after=98620,100100\n",
+      "info": "unit=16777238 type=737 hp=203 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20855120 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Mowgli",
+      "epoch": 1,
+      "id": 738,
+      "unit": 16777239,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98620,100100 after=98500,100100\n",
+      "info": "unit=16777239 type=738 hp=203 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20856038 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Kikyo",
+      "epoch": 1,
+      "id": 739,
+      "unit": 16777240,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98500,100100 after=98380,100100\n",
+      "info": "unit=16777240 type=739 hp=190 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20856540 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Katniss",
+      "epoch": 1,
+      "id": 740,
+      "unit": 16777241,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98380,100100 after=98260,100100\n",
+      "info": "unit=16777241 type=740 hp=190 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20856a48 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Atreus",
+      "epoch": 1,
+      "id": 741,
+      "unit": 16777242,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98260,100100 after=98140,100100\n",
+      "info": "unit=16777242 type=741 hp=190 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20856f50 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Revali",
+      "epoch": 1,
+      "id": 742,
+      "unit": 16777243,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98140,100100 after=98020,100100\n",
+      "info": "unit=16777243 type=742 hp=190 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20857458 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Neytiri",
+      "epoch": 1,
+      "id": 743,
+      "unit": 16777244,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=98020,100100 after=97900,100100\n",
+      "info": "unit=16777244 type=743 hp=190 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20854c18 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Gilgamesh",
+      "epoch": 2,
+      "id": 744,
+      "unit": 16777245,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97900,100100 after=97760,100020\n",
+      "info": "unit=16777245 type=744 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20858d80 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Enkidu",
+      "epoch": 2,
+      "id": 745,
+      "unit": 16777246,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97760,100020 after=97620,99940\n",
+      "info": "unit=16777246 type=745 hp=251 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20859288 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Scorpion",
+      "epoch": 2,
+      "id": 746,
+      "unit": 16777247,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97620,99940 after=97480,99860\n",
+      "info": "unit=16777247 type=746 hp=251 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20857960 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sub-Zero",
+      "epoch": 2,
+      "id": 747,
+      "unit": 16777248,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97480,99860 after=97340,99780\n",
+      "info": "unit=16777248 type=747 hp=251 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20859790 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Liu Kang",
+      "epoch": 2,
+      "id": 748,
+      "unit": 16777249,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97340,99780 after=97200,99700\n",
+      "info": "unit=16777249 type=748 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20859c98 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Kitana",
+      "epoch": 2,
+      "id": 749,
+      "unit": 16777250,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97200,99700 after=97060,99620\n",
+      "info": "unit=16777250 type=749 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085a1a0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Jade",
+      "epoch": 2,
+      "id": 750,
+      "unit": 16777251,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=97060,99620 after=96920,99540\n",
+      "info": "unit=16777251 type=750 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20858370 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Pit",
+      "epoch": 2,
+      "id": 751,
+      "unit": 16777252,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96920,99540 after=96780,99460\n",
+      "info": "unit=16777252 type=751 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20858878 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Artemis",
+      "epoch": 2,
+      "id": 752,
+      "unit": 16777253,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96780,99460 after=96640,99380\n",
+      "info": "unit=16777253 type=752 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085de00 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Green Arrow",
+      "epoch": 2,
+      "id": 753,
+      "unit": 16777254,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96640,99380 after=96500,99300\n",
+      "info": "unit=16777254 type=753 hp=235 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085a6a8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Achilles",
+      "epoch": 3,
+      "id": 754,
+      "unit": 16777255,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96500,99300 after=96340,99205\n",
+      "info": "unit=16777255 type=754 hp=299 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085c9e0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Hercules",
+      "epoch": 3,
+      "id": 755,
+      "unit": 16777256,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96340,99205 after=96180,99110\n",
+      "info": "unit=16777256 type=755 hp=334 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085e308 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Xena",
+      "epoch": 3,
+      "id": 756,
+      "unit": 16777257,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96180,99110 after=96020,99015\n",
+      "info": "unit=16777257 type=756 hp=334 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085abb0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Perseus",
+      "epoch": 3,
+      "id": 757,
+      "unit": 16777258,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=96020,99015 after=95860,98920\n",
+      "info": "unit=16777258 type=757 hp=334 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085cee8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Kratos",
+      "epoch": 3,
+      "id": 758,
+      "unit": 16777259,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95860,98920 after=95700,98825\n",
+      "info": "unit=16777259 type=758 hp=334 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085b5c0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Kassandra",
+      "epoch": 3,
+      "id": 759,
+      "unit": 16777260,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95700,98825 after=95540,98730\n",
+      "info": "unit=16777260 type=759 hp=334 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085e810 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Wonder Woman",
+      "epoch": 3,
+      "id": 760,
+      "unit": 16777261,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95540,98730 after=95380,98635\n",
+      "info": "unit=16777261 type=760 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085c4d8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Chiron",
+      "epoch": 3,
+      "id": 761,
+      "unit": 16777262,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95380,98635 after=95220,98540\n",
+      "info": "unit=16777262 type=761 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085bac8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Legolas",
+      "epoch": 3,
+      "id": 762,
+      "unit": 16777263,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95220,98540 after=95060,98445\n",
+      "info": "unit=16777263 type=762 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085b0b8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Hawkeye",
+      "epoch": 3,
+      "id": 763,
+      "unit": 16777264,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=95060,98445 after=94900,98350\n",
+      "info": "unit=16777264 type=763 hp=281 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085ed18 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Beowulf",
+      "epoch": 4,
+      "id": 764,
+      "unit": 16777265,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94900,98350 after=94720,98240\n",
+      "info": "unit=16777265 type=764 hp=347 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085d8f8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Thor",
+      "epoch": 4,
+      "id": 765,
+      "unit": 16777266,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94720,98240 after=94540,98130\n",
+      "info": "unit=16777266 type=765 hp=388 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085f220 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Thorfinn",
+      "epoch": 4,
+      "id": 766,
+      "unit": 16777267,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94540,98130 after=94360,98020\n",
+      "info": "unit=16777267 type=766 hp=347 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085f728 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ragnar",
+      "epoch": 4,
+      "id": 767,
+      "unit": 16777268,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94360,98020 after=94180,97910\n",
+      "info": "unit=16777268 type=767 hp=347 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085bfd0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Hiccup",
+      "epoch": 4,
+      "id": 45,
+      "unit": 16777269,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94180,97910 after=94000,97800\n",
+      "info": "unit=16777269 type=45 hp=388 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085fc30 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Merida",
+      "epoch": 4,
+      "id": 46,
+      "unit": 16777270,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=94000,97800 after=93820,97690\n",
+      "info": "unit=16777270 type=46 hp=326 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20860138 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ashe",
+      "epoch": 4,
+      "id": 53,
+      "unit": 16777271,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93820,97690 after=93640,97580\n",
+      "info": "unit=16777271 type=53 hp=326 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20860640 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sylvanas",
+      "epoch": 4,
+      "id": 61,
+      "unit": 16777272,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93640,97580 after=93460,97470\n",
+      "info": "unit=16777272 type=61 hp=326 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=2085d3f0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Aloy",
+      "epoch": 4,
+      "id": 99,
+      "unit": 16777273,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93460,97470 after=93280,97360\n",
+      "info": "unit=16777273 type=99 hp=326 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20862e80 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Princess Zelda",
+      "epoch": 4,
+      "id": 129,
+      "unit": 16777274,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93280,97360 after=93100,97250\n",
+      "info": "unit=16777274 type=129 hp=326 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20863890 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Aragorn",
+      "epoch": 5,
+      "id": 175,
+      "unit": 16777275,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93100,97250 after=92900,97125\n",
+      "info": "unit=16777275 type=175 hp=395 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20862978 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Guts",
+      "epoch": 5,
+      "id": 188,
+      "unit": 16777276,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92900,97125 after=92700,97000\n",
+      "info": "unit=16777276 type=188 hp=442 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20863388 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Geralt",
+      "epoch": 5,
+      "id": 202,
+      "unit": 16777277,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92700,97000 after=92500,96875\n",
+      "info": "unit=16777277 type=202 hp=442 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20863d98 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Artoria",
+      "epoch": 5,
+      "id": 212,
+      "unit": 16777278,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92500,96875 after=92300,96750\n",
+      "info": "unit=16777278 type=212 hp=442 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20861558 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Lancelot",
+      "epoch": 5,
+      "id": 229,
+      "unit": 16777279,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92300,96750 after=92100,96625\n",
+      "info": "unit=16777279 type=229 hp=442 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20861a60 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Robin Hood",
+      "epoch": 5,
+      "id": 271,
+      "unit": 16777280,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92100,96625 after=91900,96500\n",
+      "info": "unit=16777280 type=271 hp=371 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208642a0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Gandalf",
+      "epoch": 5,
+      "id": 272,
+      "unit": 16777281,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91900,96500 after=91700,96375\n",
+      "info": "unit=16777281 type=272 hp=371 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20860b48 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Frieren",
+      "epoch": 5,
+      "id": 371,
+      "unit": 16777282,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91700,96375 after=91500,96250\n",
+      "info": "unit=16777282 type=371 hp=371 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20861050 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Yennefer",
+      "epoch": 5,
+      "id": 406,
+      "unit": 16777283,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91500,96250 after=91300,96125\n",
+      "info": "unit=16777283 type=406 hp=371 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20861f68 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Lina Inverse",
+      "epoch": 5,
+      "id": 424,
+      "unit": 16777284,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91300,96125 after=91100,96000\n",
+      "info": "unit=16777284 type=424 hp=371 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20862470 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Ezio",
+      "epoch": 6,
+      "id": 425,
+      "unit": 16777285,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91100,96000 after=90880,95860\n",
+      "info": "unit=16777285 type=425 hp=443 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208665d8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Zorro",
+      "epoch": 6,
+      "id": 426,
+      "unit": 16777286,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90880,95860 after=90660,95720\n",
+      "info": "unit=16777286 type=426 hp=443 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20867f00 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Musketeer Athos",
+      "epoch": 6,
+      "id": 427,
+      "unit": 16777287,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90660,95720 after=90440,95580\n",
+      "info": "unit=16777287 type=427 hp=443 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208674f0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Puss in Boots",
+      "epoch": 6,
+      "id": 428,
+      "unit": 16777288,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90440,95580 after=90220,95440\n",
+      "info": "unit=16777288 type=428 hp=443 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20865bc8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Siegfried",
+      "epoch": 6,
+      "id": 429,
+      "unit": 16777289,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90220,95440 after=90000,95300\n",
+      "info": "unit=16777289 type=429 hp=496 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20864cb0 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Van Helsing",
+      "epoch": 6,
+      "id": 430,
+      "unit": 16777290,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90000,95300 after=89780,95160\n",
+      "info": "unit=16777290 type=430 hp=416 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208651b8 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Vayne",
+      "epoch": 6,
+      "id": 431,
+      "unit": 16777291,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89780,95160 after=89560,95020\n",
+      "info": "unit=16777291 type=431 hp=416 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20866ae0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Trevor Belmont",
+      "epoch": 6,
+      "id": 432,
+      "unit": 16777292,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89560,95020 after=89340,94880\n",
+      "info": "unit=16777292 type=432 hp=416 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208679f8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Bayonetta",
+      "epoch": 6,
+      "id": 433,
+      "unit": 16777293,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89340,94880 after=89120,94740\n",
+      "info": "unit=16777293 type=433 hp=443 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=20866fe8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Usopp",
+      "epoch": 6,
+      "id": 434,
+      "unit": 16777294,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89120,94740 after=88900,94600\n",
+      "info": "unit=16777294 type=434 hp=416 speed=0.0000 maxspeed=0.4500 area=0.0000 gfx=208647a8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Jack Sparrow",
+      "epoch": 7,
+      "id": 435,
+      "unit": 16777295,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88900,94600 after=88660,94445\n",
+      "info": "unit=16777295 type=435 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20868408 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Edward Kenway",
+      "epoch": 7,
+      "id": 436,
+      "unit": 16777296,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88660,94445 after=88420,94290\n",
+      "info": "unit=16777296 type=436 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20868e18 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Himura Kenshin",
+      "epoch": 7,
+      "id": 437,
+      "unit": 16777297,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88420,94290 after=88180,94135\n",
+      "info": "unit=16777297 type=437 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20868910 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Roronoa Zoro",
+      "epoch": 7,
+      "id": 446,
+      "unit": 16777298,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88180,94135 after=87940,93980\n",
+      "info": "unit=16777298 type=446 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208656c0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Tanjiro",
+      "epoch": 7,
+      "id": 447,
+      "unit": 16777299,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87940,93980 after=87700,93825\n",
+      "info": "unit=16777299 type=447 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20869320 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Alucard",
+      "epoch": 7,
+      "id": 448,
+      "unit": 16777300,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87700,93825 after=87460,93670\n",
+      "info": "unit=16777300 type=448 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20869828 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Lady Maria",
+      "epoch": 7,
+      "id": 449,
+      "unit": 16777301,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87460,93670 after=87220,93515\n",
+      "info": "unit=16777301 type=449 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208660d0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Jill Valentine",
+      "epoch": 7,
+      "id": 450,
+      "unit": 16777302,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87220,93515 after=86980,93360\n",
+      "info": "unit=16777302 type=450 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086b658 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Spike Spiegel",
+      "epoch": 7,
+      "id": 474,
+      "unit": 16777303,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86980,93360 after=86740,93205\n",
+      "info": "unit=16777303 type=474 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086bb60 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Jinx",
+      "epoch": 7,
+      "id": 481,
+      "unit": 16777304,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86740,93205 after=86500,93050\n",
+      "info": "unit=16777304 type=481 hp=491 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086ac48 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Jonathan Joestar",
+      "epoch": 8,
+      "id": 482,
+      "unit": 16777305,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86500,93050 after=86240,92880\n",
+      "info": "unit=16777305 type=482 hp=603 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086a238 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sherlock Holmes",
+      "epoch": 8,
+      "id": 483,
+      "unit": 16777306,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86240,92880 after=85980,92710\n",
+      "info": "unit=16777306 type=483 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086b150 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Vash",
+      "epoch": 8,
+      "id": 484,
+      "unit": 16777307,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85980,92710 after=85720,92540\n",
+      "info": "unit=16777307 type=484 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086c068 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "John Marston",
+      "epoch": 8,
+      "id": 485,
+      "unit": 16777308,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85720,92540 after=85460,92370\n",
+      "info": "unit=16777308 type=485 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20869d30 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Arthur Morgan",
+      "epoch": 8,
+      "id": 486,
+      "unit": 16777309,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85460,92370 after=85200,92200\n",
+      "info": "unit=16777309 type=486 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086d488 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Annie Oakley",
+      "epoch": 8,
+      "id": 487,
+      "unit": 16777310,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85200,92200 after=84940,92030\n",
+      "info": "unit=16777310 type=487 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086c570 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Winry",
+      "epoch": 8,
+      "id": 491,
+      "unit": 16777311,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84940,92030 after=84680,91860\n",
+      "info": "unit=16777311 type=491 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086ca78 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Edward Elric",
+      "epoch": 8,
+      "id": 492,
+      "unit": 16777312,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84680,91860 after=84420,91690\n",
+      "info": "unit=16777312 type=492 hp=506 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086a740 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Roy Mustang",
+      "epoch": 8,
+      "id": 499,
+      "unit": 16777313,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84420,91690 after=84160,91520\n",
+      "info": "unit=16777313 type=499 hp=539 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086de98 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Mikasa",
+      "epoch": 8,
+      "id": 506,
+      "unit": 16777314,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84160,91520 after=83900,91350\n",
+      "info": "unit=16777314 type=506 hp=506 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086cf80 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Diana Prince",
+      "epoch": 9,
+      "id": 507,
+      "unit": 16777315,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90960,94795 after=90680,94610\n",
+      "info": "unit=16777315 type=507 hp=657 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086d990 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Steve Trevor",
+      "epoch": 9,
+      "id": 508,
+      "unit": 16777316,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90680,94610 after=90400,94425\n",
+      "info": "unit=16777316 type=508 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086e3a0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Captain Nemo",
+      "epoch": 9,
+      "id": 514,
+      "unit": 16777317,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90400,94425 after=90120,94240\n",
+      "info": "unit=16777317 type=514 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086e8a8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Indiana Jones",
+      "epoch": 9,
+      "id": 515,
+      "unit": 16777318,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90120,94240 after=89840,94055\n",
+      "info": "unit=16777318 type=515 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20871af8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Lara Croft",
+      "epoch": 9,
+      "id": 525,
+      "unit": 16777319,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89840,94055 after=89560,93870\n",
+      "info": "unit=16777319 type=525 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086edb0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Lawrence",
+      "epoch": 9,
+      "id": 526,
+      "unit": 16777320,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89560,93870 after=89280,93685\n",
+      "info": "unit=16777320 type=526 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086fcc8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Tanya Degurechaff",
+      "epoch": 9,
+      "id": 527,
+      "unit": 16777321,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89280,93685 after=89000,93500\n",
+      "info": "unit=16777321 type=527 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208706d8 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Porco Rosso",
+      "epoch": 9,
+      "id": 533,
+      "unit": 16777322,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89000,93500 after=88720,93315\n",
+      "info": "unit=16777322 type=533 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20872508 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Corto Maltese",
+      "epoch": 9,
+      "id": 557,
+      "unit": 16777323,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88720,93315 after=88440,93130\n",
+      "info": "unit=16777323 type=557 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086f7c0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sakura Shinguji",
+      "epoch": 9,
+      "id": 558,
+      "unit": 16777324,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88440,93130 after=88160,92945\n",
+      "info": "unit=16777324 type=558 hp=587 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20872a10 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Captain America",
+      "epoch": 10,
+      "id": 559,
+      "unit": 16777326,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88160,92945 after=87860,92745\n",
+      "info": "unit=16777326 type=559 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20872000 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Wolverine",
+      "epoch": 10,
+      "id": 565,
+      "unit": 16777327,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87860,92745 after=87560,92545\n",
+      "info": "unit=16777327 type=565 hp=711 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20870be0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Hellboy",
+      "epoch": 10,
+      "id": 566,
+      "unit": 16777328,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87560,92545 after=87260,92345\n",
+      "info": "unit=16777328 type=566 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2086f2b8 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "The Rocketeer",
+      "epoch": 10,
+      "id": 567,
+      "unit": 16777329,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87260,92345 after=86960,92145\n",
+      "info": "unit=16777329 type=567 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20872f18 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Peggy Carter",
+      "epoch": 10,
+      "id": 568,
+      "unit": 16777330,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86960,92145 after=86660,91945\n",
+      "info": "unit=16777330 type=568 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20873420 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "B J Blazkowicz",
+      "epoch": 10,
+      "id": 569,
+      "unit": 16777331,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86660,91945 after=86360,91745\n",
+      "info": "unit=16777331 type=569 hp=711 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20873928 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Solid Snake",
+      "epoch": 10,
+      "id": 576,
+      "unit": 16777332,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86360,91745 after=86060,91545\n",
+      "info": "unit=16777332 type=576 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208701d0 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Agent 47",
+      "epoch": 10,
+      "id": 577,
+      "unit": 16777333,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86060,91545 after=85760,91345\n",
+      "info": "unit=16777333 type=577 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20873e30 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Revy",
+      "epoch": 10,
+      "id": 578,
+      "unit": 16777334,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85760,91345 after=85460,91145\n",
+      "info": "unit=16777334 type=578 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20874840 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Integra Hellsing",
+      "epoch": 10,
+      "id": 579,
+      "unit": 16777335,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85460,91145 after=85160,90945\n",
+      "info": "unit=16777335 type=579 hp=635 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20874338 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Rambo",
+      "epoch": 11,
+      "id": 587,
+      "unit": 16777337,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93560,95910 after=93240,95695\n",
+      "info": "unit=16777337 type=587 hp=764 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208710e8 model=1 anim=7 frame=1 state=5000\n"
+    },
+    {
+      "name": "Batman",
+      "epoch": 11,
+      "id": 588,
+      "unit": 16777338,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=93240,95695 after=92920,95480\n",
+      "info": "unit=16777338 type=588 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20874d48 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Black Panther",
+      "epoch": 11,
+      "id": 589,
+      "unit": 16777339,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92920,95480 after=92600,95265\n",
+      "info": "unit=16777339 type=589 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208715f0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Black Widow",
+      "epoch": 11,
+      "id": 590,
+      "unit": 16777340,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92600,95265 after=92280,95050\n",
+      "info": "unit=16777340 type=590 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20875c60 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "John Wick",
+      "epoch": 11,
+      "id": 591,
+      "unit": 16777341,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=92280,95050 after=91960,94835\n",
+      "info": "unit=16777341 type=591 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208784a0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sarah Connor",
+      "epoch": 11,
+      "id": 592,
+      "unit": 16777342,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91960,94835 after=91640,94620\n",
+      "info": "unit=16777342 type=592 hp=764 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20876168 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Ellen Ripley",
+      "epoch": 11,
+      "id": 593,
+      "unit": 16777343,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91640,94620 after=91320,94405\n",
+      "info": "unit=16777343 type=593 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20877a90 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Punisher",
+      "epoch": 11,
+      "id": 594,
+      "unit": 16777344,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91320,94405 after=91000,94190\n",
+      "info": "unit=16777344 type=594 hp=764 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20875250 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Leon Kennedy",
+      "epoch": 11,
+      "id": 595,
+      "unit": 16777345,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=91000,94190 after=90680,93975\n",
+      "info": "unit=16777345 type=595 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20877f98 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Riza Hawkeye",
+      "epoch": 11,
+      "id": 596,
+      "unit": 16777346,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90680,93975 after=90360,93760\n",
+      "info": "unit=16777346 type=596 hp=683 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20875758 model=1 anim=8 frame=1 state=5000\n"
+    },
+    {
+      "name": "Raiden",
+      "epoch": 12,
+      "id": 597,
+      "unit": 16777347,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90360,93760 after=90020,93530\n",
+      "info": "unit=16777347 type=597 hp=818 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20877080 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Cloud Strife",
+      "epoch": 12,
+      "id": 598,
+      "unit": 16777348,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=90020,93530 after=89680,93300\n",
+      "info": "unit=16777348 type=598 hp=818 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20877588 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Sephiroth",
+      "epoch": 12,
+      "id": 599,
+      "unit": 16777349,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89680,93300 after=89340,93070\n",
+      "info": "unit=16777349 type=599 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20876670 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Motoko Kusanagi",
+      "epoch": 12,
+      "id": 604,
+      "unit": 16777350,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89340,93070 after=89000,92840\n",
+      "info": "unit=16777350 type=604 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20876b78 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Major",
+      "epoch": 12,
+      "id": 631,
+      "unit": 16777351,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=89000,92840 after=88660,92610\n",
+      "info": "unit=16777351 type=631 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087b6f0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Neo",
+      "epoch": 12,
+      "id": 632,
+      "unit": 16777352,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88660,92610 after=88320,92380\n",
+      "info": "unit=16777352 type=632 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087bbf8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Trinity",
+      "epoch": 12,
+      "id": 633,
+      "unit": 16777353,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=88320,92380 after=87980,92150\n",
+      "info": "unit=16777353 type=633 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087a2d0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Adam Jensen",
+      "epoch": 12,
+      "id": 634,
+      "unit": 16777354,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87980,92150 after=87640,91920\n",
+      "info": "unit=16777354 type=634 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208793b8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Judy Alvarez",
+      "epoch": 12,
+      "id": 635,
+      "unit": 16777355,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87640,91920 after=87300,91690\n",
+      "info": "unit=16777355 type=635 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208798c0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Tracer",
+      "epoch": 12,
+      "id": 636,
+      "unit": 16777356,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=87300,91690 after=86960,91460\n",
+      "info": "unit=16777356 type=636 hp=731 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20879dc8 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Master Chief",
+      "epoch": 13,
+      "id": 637,
+      "unit": 16777357,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86960,91460 after=86600,91215\n",
+      "info": "unit=16777357 type=637 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087c100 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "Samus Aran",
+      "epoch": 13,
+      "id": 638,
+      "unit": 16777358,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86600,91215 after=86240,90970\n",
+      "info": "unit=16777358 type=638 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087a7d8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Doom Slayer",
+      "epoch": 13,
+      "id": 639,
+      "unit": 16777359,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=86240,90970 after=85880,90725\n",
+      "info": "unit=16777359 type=639 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=208789a8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Genji",
+      "epoch": 13,
+      "id": 640,
+      "unit": 16777360,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85880,90725 after=85520,90480\n",
+      "info": "unit=16777360 type=640 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087b1e8 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "2B",
+      "epoch": 13,
+      "id": 641,
+      "unit": 16777361,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85520,90480 after=85160,90235\n",
+      "info": "unit=16777361 type=641 hp=779 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087ace0 model=1 anim=8 frame=0 state=5000\n"
+    },
+    {
+      "name": "9S",
+      "epoch": 13,
+      "id": 642,
+      "unit": 16777362,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=85160,90235 after=84800,89990\n",
+      "info": "unit=16777362 type=642 hp=779 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=20878eb0 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Iron Man",
+      "epoch": 13,
+      "id": 643,
+      "unit": 16777363,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84800,89990 after=84440,89745\n",
+      "info": "unit=16777363 type=643 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087da28 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "RoboCop",
+      "epoch": 13,
+      "id": 644,
+      "unit": 16777364,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84440,89745 after=84080,89500\n",
+      "info": "unit=16777364 type=644 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087df30 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Alita",
+      "epoch": 13,
+      "id": 645,
+      "unit": 16777365,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=84080,89500 after=83720,89255\n",
+      "info": "unit=16777365 type=645 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087ee48 model=1 anim=7 frame=0 state=5000\n"
+    },
+    {
+      "name": "Mega Man",
+      "epoch": 13,
+      "id": 646,
+      "unit": 16777366,
+      "model": true,
+      "queue": "available=1 queueable=1 stock=83720,89255 after=83360,89010\n",
+      "info": "unit=16777366 type=646 hp=872 speed=0.0000 maxspeed=0.5000 area=0.0000 gfx=2087e438 model=1 anim=8 frame=0 state=5000\n"
+    }
+  ],
+  "full": true
+}

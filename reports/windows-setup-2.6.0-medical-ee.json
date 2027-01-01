@@ -1,0 +1,11 @@
+{
+  "game": "ee",
+  "passed": true,
+  "installed_by_frozen_exe": true,
+  "mod_files_copied_after_install": false,
+  "native_hospital_production": true,
+  "exact_cost": true,
+  "healing": true,
+  "digital_model_change": true,
+  "dll_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e"
+}

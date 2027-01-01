@@ -24,7 +24,7 @@ def main():
     assert not (root / '.ee-gold-customizations/installation.json').exists()
     sys.path[:0] = [str(r / 'setup'), str(r / 'installer')]
     import engine as e
-    e.BUNDLE = w / 'work/setup-build/payload'
+    e.BUNDLE = w / 'work' / ('setup-build-' + report['version']) / 'payload'
     manifest = json.loads((e.BUNDLE / 'manifest.json').read_text())
     ns = argparse.Namespace(root=root, ee_dir=None, aoc_dir=None, game='both', performance_profile=False, dry_run=False)
     _, games = e.folders(ns, manifest)

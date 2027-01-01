@@ -32,6 +32,9 @@ The project manual is available in both languages. Chapters record each stage on
 | New Horizons and the Age of AI update | [English](en/24-new-horizons-e-atualizacao-ageofai.md) | [Português](24-new-horizons-e-atualizacao-ageofai.md) |
 | Ambulances, missiles and robotized voices | [English](en/25-ambulancias-misseis-e-vozes-robotizadas.md) | [Português](25-ambulancias-misseis-e-vozes-robotizadas.md) |
 | Age of AI update to 00166b37 | [English](en/26-atualizacao-ageofai-00166b37.md) | [Português](26-atualizacao-ageofai-00166b37.md) |
+| Age of AI afa962e8 | [English](en/27-atualizacao-ageofai-afa962e8.md) | [Português](27-atualizacao-ageofai-afa962e8.md) |
+| Local GTA ambulance | [English](en/28-ambulancia-modelo-local.md) | [Português](28-ambulancia-modelo-local.md) |
+| Fictional characters by epoch | [English](en/29-herois-por-epoca.md) | [Português](29-herois-por-epoca.md) |
 
 ## Guides and reference
 

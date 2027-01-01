@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "version": "2.6.0",
-  "exe_sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+  "version": "2.7.0",
+  "exe_sha256": "cb7016878985a4fc10efd667840015da9d9e1c30c1bf5b4d72078a3a3c5c1c3a",
   "original_files_restored": true,
   "pending_operation_blocks_install": true,
   "explicit_recovery_tested": true,

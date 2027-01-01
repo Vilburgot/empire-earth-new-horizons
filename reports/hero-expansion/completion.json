@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "date": "2027-01-01",
+  "installed_files": 883,
+  "backup": "backup-new-horizons-heroes-20270101-014930",
+  "dll_sha256": "e84fe810b509b20a35185a3089493acdcc88c549e3afe6028d35f2dad998ac16",
+  "isolated_restore_passed": true,
+  "idempotent_restore_passed": true,
+  "real_restore_dry_run": true,
+  "public_release": false,
+  "evidence": [
+    "native-ee.json",
+    "reload-ee.json",
+    "behaviors-ee.json",
+    "old-save-ee.json",
+    "native-aoc.json",
+    "reload-aoc.json",
+    "behaviors-aoc.json",
+    "old-save-aoc.json"
+  ],
+  "portrait_icons": true,
+  "portrait_files_installed": 290,
+  "final_portrait_restore_test": true,
+  "root_dll_synchronized": true
+}

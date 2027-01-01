@@ -114,6 +114,8 @@ O jogo permanece de **32 bits**. Large Address Aware permite até **4 GiB de esp
 
 ## Instalar e consultar os detalhes
 
+A instalação de desenvolvimento avançou para o [Age of AI afa962e8](27-atualizacao-ageofai-afa962e8.md), com preservação das preferências e dos recursos anteriores. A [ambulância convertida da instalação local de GTA](28-ambulancia-modelo-local.md) muda a aparência e conserva o funcionamento médico; seus arquivos derivados ficam fora dos pacotes públicos. O [elenco de ficção por época](29-herois-por-epoca.md) também está instalado localmente, com dez personagens por período e recrutamento nos prédios normais. O instalador 2.7.0 reúne a atualização do Age of AI, o elenco e os modelos de ambulância do próprio projeto.
+
 O [instalador completo](../INSTALL.pt-BR.md) serve para o jogo vanilla compatível ou para atualizar diretamente versões gerenciadas suportadas. Os updates são manuais, baixados do GitHub. O pacote inclui backups e opções de retorno, recuperação e desinstalação; não inclui o jogo original. A compatibilidade atual exige Windows de 64 bits e os arquivos ingleses GOG reconhecidos pelo manifesto.
 
 Para regras e resultados técnicos, consulte [Initiative e Search Range](21-initiative-search-range.md), [mineração e recuperação](17-mineracao-animada-e-recuperacao.md), [transportes](04-transportes.md), [Elite Units Department](05-elite-units-department.md) e [interface circular e testes](22-controles-circulares-locais.md). O [changelog](../CHANGELOG.pt-BR.md) registra quando cada mudança entrou no projeto.

@@ -1,0 +1,3296 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "index": 0,
+      "id": 900,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Conan",
+      "source": "Conan",
+      "weapon": "sword",
+      "palette": [
+        "brown",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "muscle"
+      ],
+      "producer": 34,
+      "model": "nh_hero_000",
+      "name_string": 61000,
+      "description_string": 62000
+    },
+    {
+      "index": 1,
+      "id": 901,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Red Sonja",
+      "source": "Red Sonja",
+      "weapon": "sword",
+      "palette": [
+        "red",
+        "red",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "hair",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_001",
+      "name_string": 61001,
+      "description_string": 62001
+    },
+    {
+      "index": 2,
+      "id": 902,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Spear",
+      "source": "Primal",
+      "weapon": "spear",
+      "palette": [
+        "brown",
+        "black",
+        "bone"
+      ],
+      "features": [
+        "muscle",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_002",
+      "name_string": 61002,
+      "description_string": 62002
+    },
+    {
+      "index": 3,
+      "id": 903,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Ayla",
+      "source": "Chrono Trigger",
+      "weapon": "club",
+      "palette": [
+        "tan",
+        "blond",
+        "brown"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_003",
+      "name_string": 61003,
+      "description_string": 62003
+    },
+    {
+      "index": 4,
+      "id": 904,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Takkar",
+      "source": "Far Cry Primal",
+      "weapon": "spear",
+      "palette": [
+        "brown",
+        "brown",
+        "bone"
+      ],
+      "features": [
+        "fur"
+      ],
+      "producer": 34,
+      "model": "nh_hero_004",
+      "name_string": 61004,
+      "description_string": 62004
+    },
+    {
+      "index": 5,
+      "id": 905,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Ka-Zar",
+      "source": "Marvel",
+      "weapon": "knife",
+      "palette": [
+        "tan",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "muscle",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_005",
+      "name_string": 61005,
+      "description_string": 62005
+    },
+    {
+      "index": 6,
+      "id": 906,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Shanna",
+      "source": "Marvel",
+      "weapon": "spear",
+      "palette": [
+        "gold",
+        "blond",
+        "brown"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_006",
+      "name_string": 61006,
+      "description_string": 62006
+    },
+    {
+      "index": 7,
+      "id": 907,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Tarzan",
+      "source": "Tarzan",
+      "weapon": "knife",
+      "palette": [
+        "brown",
+        "black",
+        "bone"
+      ],
+      "features": [
+        "muscle",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_007",
+      "name_string": 61007,
+      "description_string": 62007
+    },
+    {
+      "index": 8,
+      "id": 908,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Dar",
+      "source": "The Beastmaster",
+      "weapon": "sword",
+      "palette": [
+        "brown",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_008",
+      "name_string": 61008,
+      "description_string": 62008
+    },
+    {
+      "index": 9,
+      "id": 909,
+      "epoch": 0,
+      "epoch_name": "Prehistoric",
+      "name": "Korg",
+      "source": "Marvel",
+      "weapon": "hammer",
+      "palette": [
+        "gray",
+        "gray",
+        "blue"
+      ],
+      "features": [
+        "giant",
+        "rock"
+      ],
+      "producer": 34,
+      "model": "nh_hero_009",
+      "name_string": 61009,
+      "description_string": 62009
+    },
+    {
+      "index": 10,
+      "id": 910,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Ashitaka",
+      "source": "Princess Mononoke",
+      "weapon": "sword",
+      "palette": [
+        "blue",
+        "black",
+        "red"
+      ],
+      "features": [
+        "headband"
+      ],
+      "producer": 34,
+      "model": "nh_hero_010",
+      "name_string": 61010,
+      "description_string": 62010
+    },
+    {
+      "index": 11,
+      "id": 911,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "San",
+      "source": "Princess Mononoke",
+      "weapon": "spear",
+      "palette": [
+        "white",
+        "black",
+        "red"
+      ],
+      "features": [
+        "female",
+        "fur",
+        "mask"
+      ],
+      "producer": 34,
+      "model": "nh_hero_011",
+      "name_string": 61011,
+      "description_string": 62011
+    },
+    {
+      "index": 12,
+      "id": 912,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Inuyasha",
+      "source": "Inuyasha",
+      "weapon": "sword",
+      "palette": [
+        "red",
+        "white",
+        "steel"
+      ],
+      "features": [
+        "hair",
+        "ears"
+      ],
+      "producer": 34,
+      "model": "nh_hero_012",
+      "name_string": 61012,
+      "description_string": 62012
+    },
+    {
+      "index": 13,
+      "id": 913,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Link",
+      "source": "The Legend of Zelda",
+      "weapon": "sword",
+      "palette": [
+        "green",
+        "blond",
+        "gold"
+      ],
+      "features": [
+        "cap",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_013",
+      "name_string": 61013,
+      "description_string": 62013
+    },
+    {
+      "index": 14,
+      "id": 914,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Mowgli",
+      "source": "The Jungle Book",
+      "weapon": "knife",
+      "palette": [
+        "red",
+        "black",
+        "bone"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_014",
+      "name_string": 61014,
+      "description_string": 62014
+    },
+    {
+      "index": 15,
+      "id": 915,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Kikyo",
+      "source": "Inuyasha",
+      "weapon": "bow",
+      "palette": [
+        "white",
+        "black",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hair",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_015",
+      "name_string": 61015,
+      "description_string": 62015
+    },
+    {
+      "index": 16,
+      "id": 916,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Katniss",
+      "source": "The Hunger Games",
+      "weapon": "bow",
+      "palette": [
+        "brown",
+        "brown",
+        "black"
+      ],
+      "features": [
+        "female",
+        "braid"
+      ],
+      "producer": 54,
+      "model": "nh_hero_016",
+      "name_string": 61016,
+      "description_string": 62016
+    },
+    {
+      "index": 17,
+      "id": 917,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Atreus",
+      "source": "God of War",
+      "weapon": "bow",
+      "palette": [
+        "gold",
+        "brown",
+        "blue"
+      ],
+      "features": [
+        "fur"
+      ],
+      "producer": 54,
+      "model": "nh_hero_017",
+      "name_string": 61017,
+      "description_string": 62017
+    },
+    {
+      "index": 18,
+      "id": 918,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Revali",
+      "source": "The Legend of Zelda",
+      "weapon": "bow",
+      "palette": [
+        "blue",
+        "black",
+        "white"
+      ],
+      "features": [
+        "feather",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_018",
+      "name_string": 61018,
+      "description_string": 62018
+    },
+    {
+      "index": 19,
+      "id": 919,
+      "epoch": 1,
+      "epoch_name": "Stone Age",
+      "name": "Neytiri",
+      "source": "Avatar",
+      "weapon": "bow",
+      "palette": [
+        "blue",
+        "black",
+        "tan"
+      ],
+      "features": [
+        "female",
+        "ears",
+        "braid"
+      ],
+      "producer": 54,
+      "model": "nh_hero_019",
+      "name_string": 61019,
+      "description_string": 62019
+    },
+    {
+      "index": 20,
+      "id": 920,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Gilgamesh",
+      "source": "Fate",
+      "weapon": "sword",
+      "palette": [
+        "gold",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "armor",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_020",
+      "name_string": 61020,
+      "description_string": 62020
+    },
+    {
+      "index": 21,
+      "id": 921,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Enkidu",
+      "source": "Fate",
+      "weapon": "spear",
+      "palette": [
+        "white",
+        "green",
+        "gold"
+      ],
+      "features": [
+        "hair",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_021",
+      "name_string": 61021,
+      "description_string": 62021
+    },
+    {
+      "index": 22,
+      "id": 922,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Scorpion",
+      "source": "Mortal Kombat",
+      "weapon": "knife",
+      "palette": [
+        "gold",
+        "black",
+        "black"
+      ],
+      "features": [
+        "mask",
+        "hood"
+      ],
+      "producer": 34,
+      "model": "nh_hero_022",
+      "name_string": 61022,
+      "description_string": 62022
+    },
+    {
+      "index": 23,
+      "id": 923,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Sub-Zero",
+      "source": "Mortal Kombat",
+      "weapon": "sword",
+      "palette": [
+        "blue",
+        "black",
+        "white"
+      ],
+      "features": [
+        "mask"
+      ],
+      "producer": 34,
+      "model": "nh_hero_023",
+      "name_string": 61023,
+      "description_string": 62023
+    },
+    {
+      "index": 24,
+      "id": 924,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Liu Kang",
+      "source": "Mortal Kombat",
+      "weapon": "staff",
+      "palette": [
+        "red",
+        "black",
+        "black"
+      ],
+      "features": [
+        "headband",
+        "muscle"
+      ],
+      "producer": 54,
+      "model": "nh_hero_024",
+      "name_string": 61024,
+      "description_string": 62024
+    },
+    {
+      "index": 25,
+      "id": 925,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Kitana",
+      "source": "Mortal Kombat",
+      "weapon": "fan",
+      "palette": [
+        "blue",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "mask"
+      ],
+      "producer": 54,
+      "model": "nh_hero_025",
+      "name_string": 61025,
+      "description_string": 62025
+    },
+    {
+      "index": 26,
+      "id": 926,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Jade",
+      "source": "Mortal Kombat",
+      "weapon": "staff",
+      "palette": [
+        "green",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "mask"
+      ],
+      "producer": 54,
+      "model": "nh_hero_026",
+      "name_string": 61026,
+      "description_string": 62026
+    },
+    {
+      "index": 27,
+      "id": 927,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Pit",
+      "source": "Kid Icarus",
+      "weapon": "bow",
+      "palette": [
+        "white",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "wings",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_027",
+      "name_string": 61027,
+      "description_string": 62027
+    },
+    {
+      "index": 28,
+      "id": 928,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Artemis",
+      "source": "DC",
+      "weapon": "bow",
+      "palette": [
+        "green",
+        "red",
+        "black"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_028",
+      "name_string": 61028,
+      "description_string": 62028
+    },
+    {
+      "index": 29,
+      "id": 929,
+      "epoch": 2,
+      "epoch_name": "Copper Age",
+      "name": "Green Arrow",
+      "source": "DC",
+      "weapon": "bow",
+      "palette": [
+        "green",
+        "blond",
+        "gold"
+      ],
+      "features": [
+        "hood",
+        "beard"
+      ],
+      "producer": 54,
+      "model": "nh_hero_029",
+      "name_string": 61029,
+      "description_string": 62029
+    },
+    {
+      "index": 30,
+      "id": 930,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Achilles",
+      "source": "Troy",
+      "weapon": "spear",
+      "palette": [
+        "bronze",
+        "blond",
+        "black"
+      ],
+      "features": [
+        "helmet",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_030",
+      "name_string": 61030,
+      "description_string": 62030
+    },
+    {
+      "index": 31,
+      "id": 931,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Hercules",
+      "source": "Hercules",
+      "weapon": "club",
+      "palette": [
+        "brown",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "muscle"
+      ],
+      "producer": 34,
+      "model": "nh_hero_031",
+      "name_string": 61031,
+      "description_string": 62031
+    },
+    {
+      "index": 32,
+      "id": 932,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Xena",
+      "source": "Xena Warrior Princess",
+      "weapon": "sword",
+      "palette": [
+        "brown",
+        "black",
+        "bronze"
+      ],
+      "features": [
+        "female",
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_032",
+      "name_string": 61032,
+      "description_string": 62032
+    },
+    {
+      "index": 33,
+      "id": 933,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Perseus",
+      "source": "Clash of the Titans",
+      "weapon": "sword",
+      "palette": [
+        "bronze",
+        "brown",
+        "steel"
+      ],
+      "features": [
+        "armor",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_033",
+      "name_string": 61033,
+      "description_string": 62033
+    },
+    {
+      "index": 34,
+      "id": 934,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Kratos",
+      "source": "God of War",
+      "weapon": "axe",
+      "palette": [
+        "white",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "muscle",
+        "beard"
+      ],
+      "producer": 34,
+      "model": "nh_hero_034",
+      "name_string": 61034,
+      "description_string": 62034
+    },
+    {
+      "index": 35,
+      "id": 935,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Kassandra",
+      "source": "Assassins Creed Odyssey",
+      "weapon": "bow",
+      "palette": [
+        "bronze",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "female",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_035",
+      "name_string": 61035,
+      "description_string": 62035
+    },
+    {
+      "index": 36,
+      "id": 936,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Wonder Woman",
+      "source": "DC",
+      "weapon": "bow",
+      "palette": [
+        "red",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "tiara",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_036",
+      "name_string": 61036,
+      "description_string": 62036
+    },
+    {
+      "index": 37,
+      "id": 937,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Chiron",
+      "source": "Fate",
+      "weapon": "bow",
+      "palette": [
+        "brown",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_037",
+      "name_string": 61037,
+      "description_string": 62037
+    },
+    {
+      "index": 38,
+      "id": 938,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Legolas",
+      "source": "The Lord of the Rings",
+      "weapon": "bow",
+      "palette": [
+        "green",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "ears",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_038",
+      "name_string": 61038,
+      "description_string": 62038
+    },
+    {
+      "index": 39,
+      "id": 939,
+      "epoch": 3,
+      "epoch_name": "Bronze Age",
+      "name": "Hawkeye",
+      "source": "Marvel",
+      "weapon": "bow",
+      "palette": [
+        "purple",
+        "brown",
+        "black"
+      ],
+      "features": [
+        "mask"
+      ],
+      "producer": 54,
+      "model": "nh_hero_039",
+      "name_string": 61039,
+      "description_string": 62039
+    },
+    {
+      "index": 40,
+      "id": 940,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Beowulf",
+      "source": "Beowulf",
+      "weapon": "sword",
+      "palette": [
+        "brown",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "fur",
+        "beard"
+      ],
+      "producer": 34,
+      "model": "nh_hero_040",
+      "name_string": 61040,
+      "description_string": 62040
+    },
+    {
+      "index": 41,
+      "id": 941,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Thor",
+      "source": "Marvel",
+      "weapon": "hammer",
+      "palette": [
+        "gray",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "armor",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_041",
+      "name_string": 61041,
+      "description_string": 62041
+    },
+    {
+      "index": 42,
+      "id": 942,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Thorfinn",
+      "source": "Vinland Saga",
+      "weapon": "knife",
+      "palette": [
+        "brown",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "fur"
+      ],
+      "producer": 34,
+      "model": "nh_hero_042",
+      "name_string": 61042,
+      "description_string": 62042
+    },
+    {
+      "index": 43,
+      "id": 943,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Ragnar",
+      "source": "Vikings",
+      "weapon": "axe",
+      "palette": [
+        "gray",
+        "brown",
+        "blue"
+      ],
+      "features": [
+        "beard"
+      ],
+      "producer": 34,
+      "model": "nh_hero_043",
+      "name_string": 61043,
+      "description_string": 62043
+    },
+    {
+      "index": 44,
+      "id": 944,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Hiccup",
+      "source": "How to Train Your Dragon",
+      "weapon": "sword",
+      "palette": [
+        "black",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_044",
+      "name_string": 61044,
+      "description_string": 62044
+    },
+    {
+      "index": 45,
+      "id": 945,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Merida",
+      "source": "Brave",
+      "weapon": "bow",
+      "palette": [
+        "green",
+        "red",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "hair",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_045",
+      "name_string": 61045,
+      "description_string": 62045
+    },
+    {
+      "index": 46,
+      "id": 946,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Ashe",
+      "source": "League of Legends",
+      "weapon": "bow",
+      "palette": [
+        "blue",
+        "white",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "hood",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_046",
+      "name_string": 61046,
+      "description_string": 62046
+    },
+    {
+      "index": 47,
+      "id": 947,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Sylvanas",
+      "source": "Warcraft",
+      "weapon": "bow",
+      "palette": [
+        "purple",
+        "blond",
+        "gray"
+      ],
+      "features": [
+        "female",
+        "hood",
+        "ears"
+      ],
+      "producer": 54,
+      "model": "nh_hero_047",
+      "name_string": 61047,
+      "description_string": 62047
+    },
+    {
+      "index": 48,
+      "id": 948,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Aloy",
+      "source": "Horizon",
+      "weapon": "bow",
+      "palette": [
+        "blue",
+        "red",
+        "brown"
+      ],
+      "features": [
+        "female",
+        "braid",
+        "fur"
+      ],
+      "producer": 54,
+      "model": "nh_hero_048",
+      "name_string": 61048,
+      "description_string": 62048
+    },
+    {
+      "index": 49,
+      "id": 949,
+      "epoch": 4,
+      "epoch_name": "Dark Age",
+      "name": "Princess Zelda",
+      "source": "The Legend of Zelda",
+      "weapon": "bow",
+      "palette": [
+        "purple",
+        "blond",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "tiara",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_049",
+      "name_string": 61049,
+      "description_string": 62049
+    },
+    {
+      "index": 50,
+      "id": 950,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Aragorn",
+      "source": "The Lord of the Rings",
+      "weapon": "sword",
+      "palette": [
+        "gray",
+        "brown",
+        "steel"
+      ],
+      "features": [
+        "hair",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_050",
+      "name_string": 61050,
+      "description_string": 62050
+    },
+    {
+      "index": 51,
+      "id": 951,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Guts",
+      "source": "Berserk",
+      "weapon": "greatsword",
+      "palette": [
+        "black",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "armor",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_051",
+      "name_string": 61051,
+      "description_string": 62051
+    },
+    {
+      "index": 52,
+      "id": 952,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Geralt",
+      "source": "The Witcher",
+      "weapon": "sword",
+      "palette": [
+        "gray",
+        "white",
+        "steel"
+      ],
+      "features": [
+        "hair",
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_052",
+      "name_string": 61052,
+      "description_string": 62052
+    },
+    {
+      "index": 53,
+      "id": 953,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Artoria",
+      "source": "Fate",
+      "weapon": "sword",
+      "palette": [
+        "blue",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "armor",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_053",
+      "name_string": 61053,
+      "description_string": 62053
+    },
+    {
+      "index": 54,
+      "id": 954,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Lancelot",
+      "source": "Arthurian fiction",
+      "weapon": "spear",
+      "palette": [
+        "steel",
+        "brown",
+        "blue"
+      ],
+      "features": [
+        "helmet",
+        "armor",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_054",
+      "name_string": 61054,
+      "description_string": 62054
+    },
+    {
+      "index": 55,
+      "id": 955,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Robin Hood",
+      "source": "Robin Hood",
+      "weapon": "bow",
+      "palette": [
+        "green",
+        "brown",
+        "brown"
+      ],
+      "features": [
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_055",
+      "name_string": 61055,
+      "description_string": 62055
+    },
+    {
+      "index": 56,
+      "id": 956,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Gandalf",
+      "source": "The Lord of the Rings",
+      "weapon": "staff",
+      "palette": [
+        "gray",
+        "white",
+        "white"
+      ],
+      "features": [
+        "hat",
+        "beard",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_056",
+      "name_string": 61056,
+      "description_string": 62056
+    },
+    {
+      "index": 57,
+      "id": 957,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Frieren",
+      "source": "Frieren",
+      "weapon": "staff",
+      "palette": [
+        "white",
+        "white",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "ears",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_057",
+      "name_string": 61057,
+      "description_string": 62057
+    },
+    {
+      "index": 58,
+      "id": 958,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Yennefer",
+      "source": "The Witcher",
+      "weapon": "staff",
+      "palette": [
+        "black",
+        "black",
+        "purple"
+      ],
+      "features": [
+        "female",
+        "hair",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_058",
+      "name_string": 61058,
+      "description_string": 62058
+    },
+    {
+      "index": 59,
+      "id": 959,
+      "epoch": 5,
+      "epoch_name": "Middle Ages",
+      "name": "Lina Inverse",
+      "source": "Slayers",
+      "weapon": "staff",
+      "palette": [
+        "red",
+        "red",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_059",
+      "name_string": 61059,
+      "description_string": 62059
+    },
+    {
+      "index": 60,
+      "id": 960,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Ezio",
+      "source": "Assassins Creed",
+      "weapon": "sword",
+      "palette": [
+        "white",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "hood",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_060",
+      "name_string": 61060,
+      "description_string": 62060
+    },
+    {
+      "index": 61,
+      "id": 961,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Zorro",
+      "source": "The Mask of Zorro",
+      "weapon": "sword",
+      "palette": [
+        "black",
+        "black",
+        "black"
+      ],
+      "features": [
+        "hat",
+        "mask",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_061",
+      "name_string": 61061,
+      "description_string": 62061
+    },
+    {
+      "index": 62,
+      "id": 962,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Musketeer Athos",
+      "source": "The Three Musketeers",
+      "weapon": "sword",
+      "palette": [
+        "blue",
+        "brown",
+        "steel"
+      ],
+      "features": [
+        "hat",
+        "beard",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_062",
+      "name_string": 61062,
+      "description_string": 62062
+    },
+    {
+      "index": 63,
+      "id": 963,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Puss in Boots",
+      "source": "Shrek",
+      "weapon": "sword",
+      "palette": [
+        "orange",
+        "orange",
+        "black"
+      ],
+      "features": [
+        "ears",
+        "hat"
+      ],
+      "producer": 34,
+      "model": "nh_hero_063",
+      "name_string": 61063,
+      "description_string": 62063
+    },
+    {
+      "index": 64,
+      "id": 964,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Siegfried",
+      "source": "Soulcalibur",
+      "weapon": "greatsword",
+      "palette": [
+        "steel",
+        "blond",
+        "blue"
+      ],
+      "features": [
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_064",
+      "name_string": 61064,
+      "description_string": 62064
+    },
+    {
+      "index": 65,
+      "id": 965,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Van Helsing",
+      "source": "Van Helsing",
+      "weapon": "crossbow",
+      "palette": [
+        "black",
+        "brown",
+        "steel"
+      ],
+      "features": [
+        "hat",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_065",
+      "name_string": 61065,
+      "description_string": 62065
+    },
+    {
+      "index": 66,
+      "id": 966,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Vayne",
+      "source": "League of Legends",
+      "weapon": "crossbow",
+      "palette": [
+        "red",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_066",
+      "name_string": 61066,
+      "description_string": 62066
+    },
+    {
+      "index": 67,
+      "id": 967,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Trevor Belmont",
+      "source": "Castlevania",
+      "weapon": "crossbow",
+      "palette": [
+        "brown",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_067",
+      "name_string": 61067,
+      "description_string": 62067
+    },
+    {
+      "index": 68,
+      "id": 968,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Bayonetta",
+      "source": "Bayonetta",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "black",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_068",
+      "name_string": 61068,
+      "description_string": 62068
+    },
+    {
+      "index": 69,
+      "id": 969,
+      "epoch": 6,
+      "epoch_name": "Renaissance",
+      "name": "Usopp",
+      "source": "One Piece",
+      "weapon": "slingshot",
+      "palette": [
+        "brown",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_069",
+      "name_string": 61069,
+      "description_string": 62069
+    },
+    {
+      "index": 70,
+      "id": 970,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Jack Sparrow",
+      "source": "Pirates of the Caribbean",
+      "weapon": "sword",
+      "palette": [
+        "brown",
+        "black",
+        "red"
+      ],
+      "features": [
+        "hat",
+        "braid",
+        "beard"
+      ],
+      "producer": 34,
+      "model": "nh_hero_070",
+      "name_string": 61070,
+      "description_string": 62070
+    },
+    {
+      "index": 71,
+      "id": 971,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Edward Kenway",
+      "source": "Assassins Creed",
+      "weapon": "sword",
+      "palette": [
+        "white",
+        "blond",
+        "blue"
+      ],
+      "features": [
+        "hood"
+      ],
+      "producer": 34,
+      "model": "nh_hero_071",
+      "name_string": 61071,
+      "description_string": 62071
+    },
+    {
+      "index": 72,
+      "id": 972,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Himura Kenshin",
+      "source": "Rurouni Kenshin",
+      "weapon": "sword",
+      "palette": [
+        "red",
+        "red",
+        "white"
+      ],
+      "features": [
+        "hair",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_072",
+      "name_string": 61072,
+      "description_string": 62072
+    },
+    {
+      "index": 73,
+      "id": 973,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Roronoa Zoro",
+      "source": "One Piece",
+      "weapon": "sword",
+      "palette": [
+        "green",
+        "green",
+        "black"
+      ],
+      "features": [
+        "headband"
+      ],
+      "producer": 34,
+      "model": "nh_hero_073",
+      "name_string": 61073,
+      "description_string": 62073
+    },
+    {
+      "index": 74,
+      "id": 974,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Tanjiro",
+      "source": "Demon Slayer",
+      "weapon": "sword",
+      "palette": [
+        "green",
+        "black",
+        "black"
+      ],
+      "features": [
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_074",
+      "name_string": 61074,
+      "description_string": 62074
+    },
+    {
+      "index": 75,
+      "id": 975,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Alucard",
+      "source": "Hellsing",
+      "weapon": "pistol",
+      "palette": [
+        "red",
+        "black",
+        "white"
+      ],
+      "features": [
+        "hat",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_075",
+      "name_string": 61075,
+      "description_string": 62075
+    },
+    {
+      "index": 76,
+      "id": 976,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Lady Maria",
+      "source": "Bloodborne",
+      "weapon": "pistol",
+      "palette": [
+        "gray",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hat",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_076",
+      "name_string": 61076,
+      "description_string": 62076
+    },
+    {
+      "index": 77,
+      "id": 977,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Jill Valentine",
+      "source": "Resident Evil",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "brown",
+        "black"
+      ],
+      "features": [
+        "female",
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_077",
+      "name_string": 61077,
+      "description_string": 62077
+    },
+    {
+      "index": 78,
+      "id": 978,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Spike Spiegel",
+      "source": "Cowboy Bebop",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "green",
+        "gold"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_078",
+      "name_string": 61078,
+      "description_string": 62078
+    },
+    {
+      "index": 79,
+      "id": 979,
+      "epoch": 7,
+      "epoch_name": "Imperial Age",
+      "name": "Jinx",
+      "source": "League of Legends",
+      "weapon": "pistol",
+      "palette": [
+        "purple",
+        "blue",
+        "black"
+      ],
+      "features": [
+        "female",
+        "braid"
+      ],
+      "producer": 54,
+      "model": "nh_hero_079",
+      "name_string": 61079,
+      "description_string": 62079
+    },
+    {
+      "index": 80,
+      "id": 980,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Jonathan Joestar",
+      "source": "JoJos Bizarre Adventure",
+      "weapon": "sword",
+      "palette": [
+        "blue",
+        "blue",
+        "gold"
+      ],
+      "features": [
+        "muscle"
+      ],
+      "producer": 34,
+      "model": "nh_hero_080",
+      "name_string": 61080,
+      "description_string": 62080
+    },
+    {
+      "index": 81,
+      "id": 981,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Sherlock Holmes",
+      "source": "Sherlock Holmes",
+      "weapon": "knife",
+      "palette": [
+        "brown",
+        "brown",
+        "gray"
+      ],
+      "features": [
+        "cap",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_081",
+      "name_string": 61081,
+      "description_string": 62081
+    },
+    {
+      "index": 82,
+      "id": 982,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Vash",
+      "source": "Trigun",
+      "weapon": "pistol",
+      "palette": [
+        "red",
+        "blond",
+        "black"
+      ],
+      "features": [
+        "hair",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_082",
+      "name_string": 61082,
+      "description_string": 62082
+    },
+    {
+      "index": 83,
+      "id": 983,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "John Marston",
+      "source": "Red Dead Redemption",
+      "weapon": "rifle",
+      "palette": [
+        "brown",
+        "black",
+        "black"
+      ],
+      "features": [
+        "hat",
+        "beard"
+      ],
+      "producer": 54,
+      "model": "nh_hero_083",
+      "name_string": 61083,
+      "description_string": 62083
+    },
+    {
+      "index": 84,
+      "id": 984,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Arthur Morgan",
+      "source": "Red Dead Redemption",
+      "weapon": "rifle",
+      "palette": [
+        "blue",
+        "brown",
+        "brown"
+      ],
+      "features": [
+        "hat",
+        "beard"
+      ],
+      "producer": 54,
+      "model": "nh_hero_084",
+      "name_string": 61084,
+      "description_string": 62084
+    },
+    {
+      "index": 85,
+      "id": 985,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Annie Oakley",
+      "source": "Annie Get Your Gun",
+      "weapon": "rifle",
+      "palette": [
+        "tan",
+        "blond",
+        "brown"
+      ],
+      "features": [
+        "female",
+        "hat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_085",
+      "name_string": 61085,
+      "description_string": 62085
+    },
+    {
+      "index": 86,
+      "id": 986,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Winry",
+      "source": "Fullmetal Alchemist",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "blond",
+        "white"
+      ],
+      "features": [
+        "female",
+        "headband"
+      ],
+      "producer": 54,
+      "model": "nh_hero_086",
+      "name_string": 61086,
+      "description_string": 62086
+    },
+    {
+      "index": 87,
+      "id": 987,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Edward Elric",
+      "source": "Fullmetal Alchemist",
+      "weapon": "staff",
+      "palette": [
+        "red",
+        "blond",
+        "black"
+      ],
+      "features": [
+        "braid",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_087",
+      "name_string": 61087,
+      "description_string": 62087
+    },
+    {
+      "index": 88,
+      "id": 988,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Roy Mustang",
+      "source": "Fullmetal Alchemist",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "black",
+        "white"
+      ],
+      "features": [
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_088",
+      "name_string": 61088,
+      "description_string": 62088
+    },
+    {
+      "index": 89,
+      "id": 989,
+      "epoch": 8,
+      "epoch_name": "Industrial Age",
+      "name": "Mikasa",
+      "source": "Attack on Titan",
+      "weapon": "crossbow",
+      "palette": [
+        "brown",
+        "black",
+        "red"
+      ],
+      "features": [
+        "female",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_089",
+      "name_string": 61089,
+      "description_string": 62089
+    },
+    {
+      "index": 90,
+      "id": 990,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Diana Prince",
+      "source": "Wonder Woman film",
+      "weapon": "sword",
+      "palette": [
+        "red",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "armor",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_090",
+      "name_string": 61090,
+      "description_string": 62090
+    },
+    {
+      "index": 91,
+      "id": 991,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Steve Trevor",
+      "source": "DC",
+      "weapon": "pistol",
+      "palette": [
+        "brown",
+        "blond",
+        "tan"
+      ],
+      "features": [
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_091",
+      "name_string": 61091,
+      "description_string": 62091
+    },
+    {
+      "index": 92,
+      "id": 992,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Captain Nemo",
+      "source": "The League of Extraordinary Gentlemen",
+      "weapon": "sword",
+      "palette": [
+        "white",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "beard",
+        "hat"
+      ],
+      "producer": 34,
+      "model": "nh_hero_092",
+      "name_string": 61092,
+      "description_string": 62092
+    },
+    {
+      "index": 93,
+      "id": 993,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Indiana Jones",
+      "source": "Indiana Jones",
+      "weapon": "pistol",
+      "palette": [
+        "brown",
+        "brown",
+        "tan"
+      ],
+      "features": [
+        "hat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_093",
+      "name_string": 61093,
+      "description_string": 62093
+    },
+    {
+      "index": 94,
+      "id": 994,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Lara Croft",
+      "source": "Tomb Raider",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "brown",
+        "brown"
+      ],
+      "features": [
+        "female",
+        "braid"
+      ],
+      "producer": 54,
+      "model": "nh_hero_094",
+      "name_string": 61094,
+      "description_string": 62094
+    },
+    {
+      "index": 95,
+      "id": 995,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Lawrence",
+      "source": "Lawrence of Arabia film",
+      "weapon": "rifle",
+      "palette": [
+        "white",
+        "blond",
+        "gold"
+      ],
+      "features": [
+        "hood",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_095",
+      "name_string": 61095,
+      "description_string": 62095
+    },
+    {
+      "index": 96,
+      "id": 996,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Tanya Degurechaff",
+      "source": "Saga of Tanya the Evil",
+      "weapon": "rifle",
+      "palette": [
+        "green",
+        "blond",
+        "gray"
+      ],
+      "features": [
+        "female",
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_096",
+      "name_string": 61096,
+      "description_string": 62096
+    },
+    {
+      "index": 97,
+      "id": 997,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Porco Rosso",
+      "source": "Porco Rosso",
+      "weapon": "pistol",
+      "palette": [
+        "tan",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "hat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_097",
+      "name_string": 61097,
+      "description_string": 62097
+    },
+    {
+      "index": 98,
+      "id": 998,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Corto Maltese",
+      "source": "Corto Maltese",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "cap"
+      ],
+      "producer": 54,
+      "model": "nh_hero_098",
+      "name_string": 61098,
+      "description_string": 62098
+    },
+    {
+      "index": 99,
+      "id": 999,
+      "epoch": 9,
+      "epoch_name": "World War I",
+      "name": "Sakura Shinguji",
+      "source": "Sakura Wars",
+      "weapon": "sword",
+      "palette": [
+        "pink",
+        "black",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hair",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_099",
+      "name_string": 61099,
+      "description_string": 62099
+    },
+    {
+      "index": 100,
+      "id": 1000,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Captain America",
+      "source": "Marvel",
+      "weapon": "shield",
+      "palette": [
+        "blue",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "mask",
+        "shield"
+      ],
+      "producer": 34,
+      "model": "nh_hero_100",
+      "name_string": 61100,
+      "description_string": 62100
+    },
+    {
+      "index": 101,
+      "id": 1001,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Wolverine",
+      "source": "Marvel",
+      "weapon": "claws",
+      "palette": [
+        "gold",
+        "black",
+        "blue"
+      ],
+      "features": [
+        "mask",
+        "ears",
+        "muscle"
+      ],
+      "producer": 34,
+      "model": "nh_hero_101",
+      "name_string": 61101,
+      "description_string": 62101
+    },
+    {
+      "index": 102,
+      "id": 1002,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Hellboy",
+      "source": "Hellboy",
+      "weapon": "pistol",
+      "palette": [
+        "red",
+        "black",
+        "brown"
+      ],
+      "features": [
+        "horns",
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_102",
+      "name_string": 61102,
+      "description_string": 62102
+    },
+    {
+      "index": 103,
+      "id": 1003,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "The Rocketeer",
+      "source": "The Rocketeer",
+      "weapon": "pistol",
+      "palette": [
+        "brown",
+        "brown",
+        "bronze"
+      ],
+      "features": [
+        "helmet",
+        "pack"
+      ],
+      "producer": 54,
+      "model": "nh_hero_103",
+      "name_string": 61103,
+      "description_string": 62103
+    },
+    {
+      "index": 104,
+      "id": 1004,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Peggy Carter",
+      "source": "Marvel",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_104",
+      "name_string": 61104,
+      "description_string": 62104
+    },
+    {
+      "index": 105,
+      "id": 1005,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "B J Blazkowicz",
+      "source": "Wolfenstein",
+      "weapon": "rifle",
+      "palette": [
+        "tan",
+        "blond",
+        "brown"
+      ],
+      "features": [
+        "muscle"
+      ],
+      "producer": 54,
+      "model": "nh_hero_105",
+      "name_string": 61105,
+      "description_string": 62105
+    },
+    {
+      "index": 106,
+      "id": 1006,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Solid Snake",
+      "source": "Metal Gear",
+      "weapon": "rifle",
+      "palette": [
+        "gray",
+        "brown",
+        "blue"
+      ],
+      "features": [
+        "headband"
+      ],
+      "producer": 54,
+      "model": "nh_hero_106",
+      "name_string": 61106,
+      "description_string": 62106
+    },
+    {
+      "index": 107,
+      "id": 1007,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Agent 47",
+      "source": "Hitman",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "tan",
+        "red"
+      ],
+      "features": [
+        "tie"
+      ],
+      "producer": 54,
+      "model": "nh_hero_107",
+      "name_string": 61107,
+      "description_string": 62107
+    },
+    {
+      "index": 108,
+      "id": 1008,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Revy",
+      "source": "Black Lagoon",
+      "weapon": "pistol",
+      "palette": [
+        "brown",
+        "brown",
+        "black"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_108",
+      "name_string": 61108,
+      "description_string": 62108
+    },
+    {
+      "index": 109,
+      "id": 1009,
+      "epoch": 10,
+      "epoch_name": "World War II",
+      "name": "Integra Hellsing",
+      "source": "Hellsing",
+      "weapon": "pistol",
+      "palette": [
+        "green",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_109",
+      "name_string": 61109,
+      "description_string": 62109
+    },
+    {
+      "index": 110,
+      "id": 1010,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Rambo",
+      "source": "Rambo",
+      "weapon": "knife",
+      "palette": [
+        "green",
+        "black",
+        "red"
+      ],
+      "features": [
+        "muscle",
+        "headband"
+      ],
+      "producer": 34,
+      "model": "nh_hero_110",
+      "name_string": 61110,
+      "description_string": 62110
+    },
+    {
+      "index": 111,
+      "id": 1011,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Batman",
+      "source": "DC",
+      "weapon": "claws",
+      "palette": [
+        "gray",
+        "black",
+        "black"
+      ],
+      "features": [
+        "mask",
+        "ears",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_111",
+      "name_string": 61111,
+      "description_string": 62111
+    },
+    {
+      "index": 112,
+      "id": 1012,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Black Panther",
+      "source": "Marvel",
+      "weapon": "claws",
+      "palette": [
+        "black",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "mask",
+        "ears"
+      ],
+      "producer": 34,
+      "model": "nh_hero_112",
+      "name_string": 61112,
+      "description_string": 62112
+    },
+    {
+      "index": 113,
+      "id": 1013,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Black Widow",
+      "source": "Marvel",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "red",
+        "gray"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_113",
+      "name_string": 61113,
+      "description_string": 62113
+    },
+    {
+      "index": 114,
+      "id": 1014,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "John Wick",
+      "source": "John Wick",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "black",
+        "white"
+      ],
+      "features": [
+        "hair",
+        "beard",
+        "tie"
+      ],
+      "producer": 54,
+      "model": "nh_hero_114",
+      "name_string": 61114,
+      "description_string": 62114
+    },
+    {
+      "index": 115,
+      "id": 1015,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Sarah Connor",
+      "source": "Terminator",
+      "weapon": "rifle",
+      "palette": [
+        "black",
+        "blond",
+        "gray"
+      ],
+      "features": [
+        "female",
+        "muscle"
+      ],
+      "producer": 54,
+      "model": "nh_hero_115",
+      "name_string": 61115,
+      "description_string": 62115
+    },
+    {
+      "index": 116,
+      "id": 1016,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Ellen Ripley",
+      "source": "Alien",
+      "weapon": "rifle",
+      "palette": [
+        "tan",
+        "brown",
+        "green"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_116",
+      "name_string": 61116,
+      "description_string": 62116
+    },
+    {
+      "index": 117,
+      "id": 1017,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Punisher",
+      "source": "Marvel",
+      "weapon": "rifle",
+      "palette": [
+        "black",
+        "black",
+        "white"
+      ],
+      "features": [
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_117",
+      "name_string": 61117,
+      "description_string": 62117
+    },
+    {
+      "index": 118,
+      "id": 1018,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Leon Kennedy",
+      "source": "Resident Evil",
+      "weapon": "pistol",
+      "palette": [
+        "blue",
+        "blond",
+        "brown"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_118",
+      "name_string": 61118,
+      "description_string": 62118
+    },
+    {
+      "index": 119,
+      "id": 1019,
+      "epoch": 11,
+      "epoch_name": "Modern Age",
+      "name": "Riza Hawkeye",
+      "source": "Fullmetal Alchemist",
+      "weapon": "rifle",
+      "palette": [
+        "blue",
+        "blond",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_119",
+      "name_string": 61119,
+      "description_string": 62119
+    },
+    {
+      "index": 120,
+      "id": 1020,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Raiden",
+      "source": "Metal Gear Rising",
+      "weapon": "sword",
+      "palette": [
+        "steel",
+        "white",
+        "blue"
+      ],
+      "features": [
+        "armor",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_120",
+      "name_string": 61120,
+      "description_string": 62120
+    },
+    {
+      "index": 121,
+      "id": 1021,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Cloud Strife",
+      "source": "Final Fantasy VII",
+      "weapon": "greatsword",
+      "palette": [
+        "black",
+        "blond",
+        "steel"
+      ],
+      "features": [
+        "hair",
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_121",
+      "name_string": 61121,
+      "description_string": 62121
+    },
+    {
+      "index": 122,
+      "id": 1022,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Sephiroth",
+      "source": "Final Fantasy VII",
+      "weapon": "greatsword",
+      "palette": [
+        "black",
+        "white",
+        "steel"
+      ],
+      "features": [
+        "hair",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_122",
+      "name_string": 61122,
+      "description_string": 62122
+    },
+    {
+      "index": 123,
+      "id": 1023,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Motoko Kusanagi",
+      "source": "Ghost in the Shell",
+      "weapon": "rifle",
+      "palette": [
+        "purple",
+        "purple",
+        "gray"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_123",
+      "name_string": 61123,
+      "description_string": 62123
+    },
+    {
+      "index": 124,
+      "id": 1024,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Major",
+      "source": "Hellsing",
+      "weapon": "pistol",
+      "palette": [
+        "white",
+        "blond",
+        "black"
+      ],
+      "features": [
+        "coat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_124",
+      "name_string": 61124,
+      "description_string": 62124
+    },
+    {
+      "index": 125,
+      "id": 1025,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Neo",
+      "source": "The Matrix",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "black",
+        "black"
+      ],
+      "features": [
+        "cape"
+      ],
+      "producer": 54,
+      "model": "nh_hero_125",
+      "name_string": 61125,
+      "description_string": 62125
+    },
+    {
+      "index": 126,
+      "id": 1026,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Trinity",
+      "source": "The Matrix",
+      "weapon": "pistol",
+      "palette": [
+        "black",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_126",
+      "name_string": 61126,
+      "description_string": 62126
+    },
+    {
+      "index": 127,
+      "id": 1027,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Adam Jensen",
+      "source": "Deus Ex",
+      "weapon": "rifle",
+      "palette": [
+        "black",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "beard",
+        "coat"
+      ],
+      "producer": 54,
+      "model": "nh_hero_127",
+      "name_string": 61127,
+      "description_string": 62127
+    },
+    {
+      "index": 128,
+      "id": 1028,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Judy Alvarez",
+      "source": "Cyberpunk 2077",
+      "weapon": "pistol",
+      "palette": [
+        "purple",
+        "green",
+        "black"
+      ],
+      "features": [
+        "female",
+        "hair"
+      ],
+      "producer": 54,
+      "model": "nh_hero_128",
+      "name_string": 61128,
+      "description_string": 62128
+    },
+    {
+      "index": 129,
+      "id": 1029,
+      "epoch": 12,
+      "epoch_name": "Digital Age",
+      "name": "Tracer",
+      "source": "Overwatch",
+      "weapon": "pistol",
+      "palette": [
+        "orange",
+        "brown",
+        "white"
+      ],
+      "features": [
+        "female",
+        "pack"
+      ],
+      "producer": 54,
+      "model": "nh_hero_129",
+      "name_string": 61129,
+      "description_string": 62129
+    },
+    {
+      "index": 130,
+      "id": 1030,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Master Chief",
+      "source": "Halo",
+      "weapon": "rifle",
+      "palette": [
+        "green",
+        "black",
+        "gold"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_130",
+      "name_string": 61130,
+      "description_string": 62130
+    },
+    {
+      "index": 131,
+      "id": 1031,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Samus Aran",
+      "source": "Metroid",
+      "weapon": "rifle",
+      "palette": [
+        "orange",
+        "blond",
+        "red"
+      ],
+      "features": [
+        "female",
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_131",
+      "name_string": 61131,
+      "description_string": 62131
+    },
+    {
+      "index": 132,
+      "id": 1032,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Doom Slayer",
+      "source": "Doom",
+      "weapon": "rifle",
+      "palette": [
+        "green",
+        "brown",
+        "gray"
+      ],
+      "features": [
+        "helmet",
+        "armor",
+        "muscle"
+      ],
+      "producer": 54,
+      "model": "nh_hero_132",
+      "name_string": 61132,
+      "description_string": 62132
+    },
+    {
+      "index": 133,
+      "id": 1033,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Genji",
+      "source": "Overwatch",
+      "weapon": "sword",
+      "palette": [
+        "steel",
+        "black",
+        "green"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 34,
+      "model": "nh_hero_133",
+      "name_string": 61133,
+      "description_string": 62133
+    },
+    {
+      "index": 134,
+      "id": 1034,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "2B",
+      "source": "NieR Automata",
+      "weapon": "sword",
+      "palette": [
+        "black",
+        "white",
+        "white"
+      ],
+      "features": [
+        "female",
+        "mask",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_134",
+      "name_string": 61134,
+      "description_string": 62134
+    },
+    {
+      "index": 135,
+      "id": 1035,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "9S",
+      "source": "NieR Automata",
+      "weapon": "sword",
+      "palette": [
+        "black",
+        "white",
+        "gold"
+      ],
+      "features": [
+        "mask"
+      ],
+      "producer": 34,
+      "model": "nh_hero_135",
+      "name_string": 61135,
+      "description_string": 62135
+    },
+    {
+      "index": 136,
+      "id": 1036,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Iron Man",
+      "source": "Marvel",
+      "weapon": "rifle",
+      "palette": [
+        "red",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_136",
+      "name_string": 61136,
+      "description_string": 62136
+    },
+    {
+      "index": 137,
+      "id": 1037,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "RoboCop",
+      "source": "RoboCop",
+      "weapon": "pistol",
+      "palette": [
+        "steel",
+        "black",
+        "black"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_137",
+      "name_string": 61137,
+      "description_string": 62137
+    },
+    {
+      "index": 138,
+      "id": 1038,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Alita",
+      "source": "Battle Angel Alita",
+      "weapon": "sword",
+      "palette": [
+        "purple",
+        "black",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "armor",
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_138",
+      "name_string": 61138,
+      "description_string": 62138
+    },
+    {
+      "index": 139,
+      "id": 1039,
+      "epoch": 13,
+      "epoch_name": "Nano Age",
+      "name": "Mega Man",
+      "source": "Mega Man",
+      "weapon": "rifle",
+      "palette": [
+        "blue",
+        "black",
+        "blue"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_139",
+      "name_string": 61139,
+      "description_string": 62139
+    },
+    {
+      "index": 140,
+      "id": 1040,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Luke Skywalker",
+      "source": "Star Wars",
+      "weapon": "saber",
+      "palette": [
+        "black",
+        "blond",
+        "green"
+      ],
+      "features": [
+        "hair"
+      ],
+      "producer": 34,
+      "model": "nh_hero_140",
+      "name_string": 61140,
+      "description_string": 62140
+    },
+    {
+      "index": 141,
+      "id": 1041,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Leia Organa",
+      "source": "Star Wars",
+      "weapon": "pistol",
+      "palette": [
+        "white",
+        "brown",
+        "steel"
+      ],
+      "features": [
+        "female",
+        "skirt"
+      ],
+      "producer": 54,
+      "model": "nh_hero_141",
+      "name_string": 61141,
+      "description_string": 62141
+    },
+    {
+      "index": 142,
+      "id": 1042,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Ahsoka Tano",
+      "source": "Star Wars",
+      "weapon": "saber",
+      "palette": [
+        "blue",
+        "orange",
+        "white"
+      ],
+      "features": [
+        "female",
+        "horns"
+      ],
+      "producer": 34,
+      "model": "nh_hero_142",
+      "name_string": 61142,
+      "description_string": 62142
+    },
+    {
+      "index": 143,
+      "id": 1043,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Obi-Wan Kenobi",
+      "source": "Star Wars",
+      "weapon": "saber",
+      "palette": [
+        "tan",
+        "brown",
+        "blue"
+      ],
+      "features": [
+        "beard",
+        "cape"
+      ],
+      "producer": 34,
+      "model": "nh_hero_143",
+      "name_string": 61143,
+      "description_string": 62143
+    },
+    {
+      "index": 144,
+      "id": 1044,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Rey",
+      "source": "Star Wars",
+      "weapon": "saber",
+      "palette": [
+        "white",
+        "brown",
+        "gold"
+      ],
+      "features": [
+        "female",
+        "skirt"
+      ],
+      "producer": 34,
+      "model": "nh_hero_144",
+      "name_string": 61144,
+      "description_string": 62144
+    },
+    {
+      "index": 145,
+      "id": 1045,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Commander Shepard",
+      "source": "Mass Effect",
+      "weapon": "rifle",
+      "palette": [
+        "black",
+        "brown",
+        "red"
+      ],
+      "features": [
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_145",
+      "name_string": 61145,
+      "description_string": 62145
+    },
+    {
+      "index": 146,
+      "id": 1046,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Garrus Vakarian",
+      "source": "Mass Effect",
+      "weapon": "rifle",
+      "palette": [
+        "blue",
+        "gray",
+        "steel"
+      ],
+      "features": [
+        "armor",
+        "mask"
+      ],
+      "producer": 54,
+      "model": "nh_hero_146",
+      "name_string": 61146,
+      "description_string": 62146
+    },
+    {
+      "index": 147,
+      "id": 1047,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Sarah Kerrigan",
+      "source": "StarCraft",
+      "weapon": "rifle",
+      "palette": [
+        "purple",
+        "red",
+        "black"
+      ],
+      "features": [
+        "female",
+        "horns"
+      ],
+      "producer": 54,
+      "model": "nh_hero_147",
+      "name_string": 61147,
+      "description_string": 62147
+    },
+    {
+      "index": 148,
+      "id": 1048,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Jim Raynor",
+      "source": "StarCraft",
+      "weapon": "rifle",
+      "palette": [
+        "blue",
+        "brown",
+        "gray"
+      ],
+      "features": [
+        "armor",
+        "beard"
+      ],
+      "producer": 54,
+      "model": "nh_hero_148",
+      "name_string": 61148,
+      "description_string": 62148
+    },
+    {
+      "index": 149,
+      "id": 1049,
+      "epoch": 14,
+      "epoch_name": "Space Age",
+      "name": "Spike Spartan",
+      "source": "Halo inspired original",
+      "weapon": "rifle",
+      "palette": [
+        "white",
+        "black",
+        "blue"
+      ],
+      "features": [
+        "helmet",
+        "armor"
+      ],
+      "producer": 54,
+      "model": "nh_hero_149",
+      "name_string": 61149,
+      "description_string": 62149
+    }
+  ]
+}

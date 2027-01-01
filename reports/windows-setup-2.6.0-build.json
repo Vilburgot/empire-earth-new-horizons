@@ -1,0 +1,21 @@
+{
+  "version": "2.6.0",
+  "file": "EmpireEarthNewHorizons-Setup-2.6.0.exe",
+  "bytes": 45841208,
+  "sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+  "patches": 29,
+  "voices": 226,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "circular_icon_files": 27,
+  "runtime_files": 67,
+  "offline": true,
+  "python_required_on_target": false,
+  "corresponding_source_embedded": true,
+  "unsigned": true,
+  "supports_manual_updates": true,
+  "state_format": 2,
+  "network_update_checks": false
+}

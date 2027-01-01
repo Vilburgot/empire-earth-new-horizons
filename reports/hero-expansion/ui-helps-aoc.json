@@ -1,0 +1,67 @@
+[
+  {
+    "index": 78,
+    "control": " 78 EEUIFMGStatusButton@@     145    511    176    542 mode 1 id 321 group 1  select -  click -",
+    "help": "help=1 text=Place Rally Point (I)\n"
+  },
+  {
+    "index": 111,
+    "control": "111 EEUIFMGStatusButton@@     177    511    208    542 mode 1 id 701 group 1  select -  click -",
+    "help": "help=1 text=Rock Thrower: Food: 30 Gold: 30  (W)\n"
+  },
+  {
+    "index": 112,
+    "control": "112 EEUIFMGStatusButton@@     209    511    240    542 mode 1 id 702 group 1  select -  click -",
+    "help": "help=1 text=Clubman: Food: 30 Iron: 30  (S)\n"
+  },
+  {
+    "index": 113,
+    "control": "113 EEUIFMGStatusButton@@     241    511    272    542 mode 1 id 703 group 1  select -  click -",
+    "help": "help=1 text=Conan: Food: 110 Gold: 100  Pop Cost: 2 Conan. Inspired by Conan. Recruit in Prehistoric at Barracks. 173 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 114,
+    "control": "114 EEUIFMGStatusButton@@     273    511    304    542 mode 1 id 704 group 1  select -  click -",
+    "help": "help=1 text=Red Sonja: Food: 110 Gold: 100  Pop Cost: 2 Red Sonja. Inspired by Red Sonja. Recruit in Prehistoric at Barracks. 155 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 115,
+    "control": "115 EEUIFMGStatusButton@@     305    511    336    542 mode 1 id 705 group 1  select -  click -",
+    "help": "help=1 text=Spear: Food: 110 Gold: 100  Pop Cost: 2 Spear. Inspired by Primal. Recruit in Prehistoric at Barracks. 173 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 116,
+    "control": "116 EEUIFMGStatusButton@@     337    511    368    542 mode 1 id 706 group 1  select -  click -",
+    "help": "help=1 text=Ayla: Food: 110 Gold: 100  Pop Cost: 2 Ayla. Inspired by Chrono Trigger. Recruit in Prehistoric at Barracks. 155 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 117,
+    "control": "117 EEUIFMGStatusButton@@     369    511    400    542 mode 1 id 707 group 1  select -  click -",
+    "help": "help=1 text=Takkar: Food: 110 Gold: 100  Pop Cost: 2 Takkar. Inspired by Far Cry Primal. Recruit in Prehistoric at Barracks. 155 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 118,
+    "control": "118 EEUIFMGStatusButton@@     401    511    431    542 mode 1 id 708 group 1  select -  click -",
+    "help": "help=1 text=Ka-Zar: Food: 110 Gold: 100  Pop Cost: 2 Ka-Zar. Inspired by Marvel. Recruit in Prehistoric at Barracks. 173 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 119,
+    "control": "119 EEUIFMGStatusButton@@     432    511    464    542 mode 1 id 709 group 1  select -  click -",
+    "help": "help=1 text=Shanna: Food: 110 Gold: 100  Pop Cost: 2 Shanna. Inspired by Marvel. Recruit in Prehistoric at Barracks. 155 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 120,
+    "control": "120 EEUIFMGStatusButton@@     465    511    496    542 mode 1 id 710 group 1  select -  click -",
+    "help": "help=1 text=Tarzan: Food: 110 Gold: 100  Pop Cost: 2 Tarzan. Inspired by Tarzan. Recruit in Prehistoric at Barracks. 173 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 121,
+    "control": "121 EEUIFMGStatusButton@@     497    511    528    542 mode 1 id 711 group 1  select -  click -",
+    "help": "help=1 text=Dar: Food: 110 Gold: 100  Pop Cost: 2 Dar. Inspired by The Beastmaster. Recruit in Prehistoric at Barracks. 155 HP; 11 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  },
+  {
+    "index": 122,
+    "control": "122 EEUIFMGStatusButton@@     529    511    560    542 mode 1 id 712 group 1  select -  click -",
+    "help": "help=1 text=Korg: Food: 110 Gold: 100  Pop Cost: 2 Korg. Inspired by Marvel. Recruit in Prehistoric at Barracks. 155 HP; 13 attack; 2 population. Costs 110 food, 100 gold, 0 iron.\n"
+  }
+]
