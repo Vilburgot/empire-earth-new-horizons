@@ -4,6 +4,13 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## Ainda não publicado
+
+- **Os personagens por época não somem mais.** Da 2.7.0 à 2.7.3, eles desapareciam do menu de recrutamento depois de um avanço de época normal ou ao abrir uma partida salva. Agora ficam disponíveis durante toda a sua época.
+- **Todos os personagens estão no Barracks.** Os que usam armas de distância também podem ser recrutados no Archery Range. Cada época oferece de 5 a 15 personagens.
+- **Épocas revistas.** Conan e Red Sonja passam para a Idade do Bronze, Legolas para a Idade Média e Katniss para a Era Digital, por exemplo. Seis personagens pré-históricos continuam disponíveis na Idade da Pedra. [Lista completa](catalogs/herois-por-epoca.md).
+- **Vozes femininas.** As personagens femininas agora dizem suas falas com voz feminina.
+
 ## 2.7.3
 
 - **Reúna os cidadãos ociosos.** Clique na bandeira à esquerda do minimapa e depois clique com o botão direito em terreno livre para marcar o ponto de encontro. Quem já tem trabalho ou ordem na fila continua na tarefa.

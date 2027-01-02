@@ -23,7 +23,7 @@ ORDERS = [
     'Give me a moment to {tactic}. Then follow.',
     'As long as {stake} can count on me, I will see this through.',
 ]
-FEMALE = set('Red Sonja|Ayla|Shanna|San|Kikyo|Katniss|Neytiri|Kitana|Jade|Artemis|Xena|Kassandra|Wonder Woman|Merida|Ashe|Sylvanas|Aloy|Princess Zelda|Artoria|Frieren|Yennefer|Lina Inverse|Vayne|Bayonetta|Lady Maria|Jill Valentine|Jinx|Annie Oakley|Winry|Mikasa|Diana Prince|Lara Croft|Tanya Degurechaff|Sakura Shinguji|Peggy Carter|Revy|Integra Hellsing|Black Widow|Sarah Connor|Ellen Ripley|Riza Hawkeye|Motoko Kusanagi|Trinity|Judy Alvarez|Tracer|Samus Aran|2B|Alita|Leia Organa|Ahsoka Tano|Rey|Sarah Kerrigan'.split('|'))
+FEMALE_VOICE = 'Microsoft Zira Desktop'
 
 
 def build_plan():
@@ -34,13 +34,26 @@ def build_plan():
     for hero, (name, place, stake, tactic) in zip(heroes, briefs):
         idx = hero['index']
         accent = ['en-us', 'en-gb', 'en-us', 'en-gb-scotland'][idx % 4]
-        voice = accent + ('+f' if name in FEMALE else '+m') + str(1 + idx % 4)
+        female = 'female' in hero['features']
+        voice = FEMALE_VOICE if female else accent + '+m' + str(1 + idx % 4)
         for n, template in enumerate(SELECTION + ORDERS):
             yield dict(hero=name, index=idx, event='selection' if n < 5 else 'order',
                        file=f'hero-{idx:03d}-{n + 1:02d}.wav', language='en',
                        text=template.format(place=place, stake=stake, tactic=tactic),
-                       voice=voice, pitch=42 + idx * 7 % 22, speed=150 + idx * 3 % 31,
-                       games=['ee', 'aoc'] if hero['epoch'] < 14 else ['aoc'])
+                       voice=voice, voice_gender='female' if female else 'male',
+                       pitch=42 + idx * 7 % 22, speed=150 + idx * 3 % 31,
+                       games=['ee', 'aoc'] if idx < 140 else ['aoc'])
+
+
+def write_pcm(row, raw, output):
+    with wave.open(str(raw)) as src:
+        assert (src.getnchannels(), src.getsampwidth(), src.getframerate()) == (1, 2, 22050)
+        pcm = src.readframes(src.getnframes())
+    clip = output / row['file']
+    with wave.open(str(clip), 'wb') as dest:
+        dest.setparams((1, 1, 22050, 0, 'NONE', 'not compressed'))
+        dest.writeframes(bytes(n ^ 128 for n in pcm[1::2]))
+    return dict(row, sha256=hashlib.sha256(clip.read_bytes()).hexdigest(), duration_ms=len(pcm) * 1000 // 44100)
 
 
 def render(row, executable, output):
@@ -49,14 +62,18 @@ def render(row, executable, output):
         subprocess.run([str(executable), '--path=' + str(executable.parent), '-v', row['voice'], '-p', str(row['pitch']), '-s', str(row['speed']),
                         '-w', str(raw), row['text']], check=True, cwd=executable.parent,
                        capture_output=True)
-        with wave.open(str(raw)) as src:
-            assert (src.getnchannels(), src.getsampwidth(), src.getframerate()) == (1, 2, 22050)
-            pcm = src.readframes(src.getnframes())
-        clip = output / row['file']
-        with wave.open(str(clip), 'wb') as dest:
-            dest.setparams((1, 1, 22050, 0, 'NONE', 'not compressed'))
-            dest.writeframes(bytes(n ^ 128 for n in pcm[1::2]))
-    return dict(row, sha256=hashlib.sha256(clip.read_bytes()).hexdigest(), duration_ms=len(pcm) * 1000 // 44100)
+        return write_pcm(row, raw, output)
+
+
+def render_female(rows, output):
+    script = Path(__file__).with_name('render_hero_sapi.ps1')
+    with tempfile.TemporaryDirectory(prefix='nh-hero-sapi-') as folder:
+        raw = Path(folder)
+        plan = raw / 'voices.json'
+        plan.write_text(json.dumps(rows), encoding='ascii')
+        subprocess.run(['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(script), str(plan),
+                        str(raw), FEMALE_VOICE], check=True)
+        return [write_pcm(row, raw / row['file'], output) for row in rows]
 
 
 def main():
@@ -68,8 +85,13 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     plan = list(build_plan())
     assert len(plan) == len({row['text'] for row in plan}) == 1500
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        rows = list(pool.map(lambda row: render(row, args.espeak.resolve(), output), plan))
+    female = [row for row in plan if row['voice_gender'] == 'female']
+    male = [row for row in plan if row['voice_gender'] == 'male']
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        female_job = pool.submit(render_female, female, output)
+        rows = list(pool.map(lambda row: render(row, args.espeak.resolve(), output), male))
+        rows.extend(female_job.result())
+    rows.sort(key=lambda row: row['file'])
     (output / 'manifest.json').write_text(json.dumps(rows, indent=2) + '\n', encoding='utf-8')
     print('Generated', len(rows), 'clips')
 

@@ -4,6 +4,13 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## Not yet released
+
+- **The epoch characters no longer disappear.** In 2.7.0 through 2.7.3, they vanished from the recruitment menu after a normal epoch advance, or after loading a saved game. They now stay available throughout their epoch.
+- **Every character is at the Barracks.** Those with ranged weapons can also be recruited at the Archery Range. Each epoch offers between 5 and 15 characters.
+- **Epochs revised.** For example, Conan and Red Sonja move to the Bronze Age, Legolas to the Middle Ages and Katniss to the Digital Age. Six prehistoric characters also remain available in the Stone Age. [Full list](catalogs/herois-por-epoca.en.md).
+- **Female voices.** Female characters now speak their lines with a female voice.
+
 ## 2.7.3
 
 - **Gather your idle citizens.** Click the flag to the left of the minimap, then right-click open ground to tell them where to meet. Citizens with a job or queued order stay on task.

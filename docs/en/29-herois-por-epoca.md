@@ -6,9 +6,9 @@ This local expansion adds ten fighters per epoch: 140 in Empire Earth and 150 in
 
 ## Recruitment
 
-In the Prehistoric Age, all ten characters use the **Barracks**. From the Stone Age, the **Archery Range** recruits characters with bows, firearms and other ranged weapons; the others use the Barracks. Elite Units Department is not required. Its headquarters and existing catalog retain their own rules.
+Look for the characters at the **Barracks** in every epoch. Those with bows, firearms and other ranged weapons also appear at the **Archery Range** from the Stone Age on. Each epoch offers between 5 and 15 characters. Through 2.7.3, ranged characters were only at the Archery Range, and everyone vanished from the menu after a normal epoch advance or after loading a saved game; the fix is not in the public installer yet. Elite Units Department is not required. Its headquarters and existing catalog retain their own rules.
 
-The Archery Range remains constructible in later epochs to serve this roster. Its original units retain their production epochs. Each new character can be recruited only during the epoch listed in the catalog. Characters already produced remain after advancement, while the menu offers the next epoch's group. This keeps the recruitment menu manageable.
+The Archery Range remains constructible in later epochs to serve this roster. Its original units retain their production epochs. Each new character can be recruited only during the epoch listed in the catalog (Spear, Ayla, Ka-Zar, Shanna, Tarzan and Dar cover both the Prehistoric and Stone Ages). Characters already produced remain after advancement, while the menu offers the next epoch's group. This keeps the recruitment menu manageable.
 
 All players receive the same resource and epoch requirements. Data availability adds no specific strategy for computer players to recruit these characters.
 
@@ -35,6 +35,8 @@ The roster first went into the local build on 1 January 2027 and has shipped in 
 The [completion report](../../reports/hero-expansion/completion.json), [asset verification](../../reports/hero-expansion/assets.json), and [Empire Earth](../../reports/hero-expansion/plan-ee.json) and [AoC](../../reports/hero-expansion/plan-aoc.json) plans record the results. Application changed 883 files, including the convenience copy of the DLL at the collection root, with backup `backup-new-horizons-heroes-20270101-014930`; the subsequent manifest check found zero mismatches. Restoration was rehearsed on an isolated copy, including a second run with no pending changes.
 
 Up to 2.7.1, the characters pointed to improvement table -1, which does not exist in `dbupgrade.dat`. The game uses that number without checking it, so a match could crash when the AI looked for improvements for them. Since 2.7.2, each one uses the table of the original unit it is based on. The [AI test](../../tests/probe_installed_hero_ai.py) checks every character's table inside the running game and lets the AI buy improvements; the [result](../../reports/hero-expansion/ai-improvements.json) covers both games.
+
+The missing menu entries came from the `Unlocked by tech` field, which held -1; original units use 0. The full Barracks list exceeds 200 entries, the database limit, so the executable carries the whole list in its `.eevox` section. The [test results](../../reports/hero-expansion/barracks-fix/native.json) cover every epoch in both games, recruiting with a mouse click, a paid epoch advance, saved games, and lines loaded on selection and orders.
 
 The full AoC epoch traversal used the diagnostic build; complete-roster reload tests and AoC behavior tests used the optimized DLL. Multiplayer, long campaigns, competitive balance and every possible character matchup remain unvalidated. The [integration source manifest](../../archive/source/new-horizons-heroes-afa962e8/manifest.json) preserves 18 modified files and a patch that applies to upstream. Test scripts remain in the [development archive](../../archive/development/hero-expansion/README.en.md).
 

@@ -1,0 +1,330 @@
+{
+ "passed": true,
+ "games": {
+  "ee": {
+   "heroes": 140,
+   "epochs_checked": 14,
+   "missing": 0,
+   "unexpected": 0,
+   "real_epoch_advance": "9 of 9 heroes offered after a paid advance to the Stone Age; 0 of 9 before the fix",
+   "runs": [
+    {
+     "game": "ee",
+     "start_epoch": 6,
+     "barracks_heroes": 14,
+     "other_buttons": [
+      "help=1 text=Arquebus: Food: 40 Iron: 40  (A)",
+      "help=1 text=Ashikagu Arquebus: Food: 40 Iron: 40  ",
+      "help=1 text=Huskarl: Food: 30 Iron: 30  (L)",
+      "help=1 text=Long Sword: Food: 30 Iron: 30  (S)",
+      "help=1 text=Pikeman: Food: 30 Iron: 30  (E)",
+      "help=1 text=Place Rally Point (I)",
+      "help=1 text=Samurai: Food: 30 Iron: 30  (X)",
+      "help=1 text=Spanish Infantry: Food: 30 Iron: 30  ("
+     ],
+     "sound_records": 2585,
+     "recruited": [
+      {
+       "name": "San",
+       "female": true,
+       "hp": 443,
+       "button": "ok: clicked 320,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "name": "Ashitaka",
+       "female": false,
+       "hp": 443,
+       "button": "ok: clicked 288,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         4
+        ],
+        [
+         0,
+         2,
+         4
+        ]
+       ]
+      }
+     ],
+     "epoch_change": "old roster left the menu, recruited units kept",
+     "reload": "passed",
+     "passed": true
+    },
+    {
+     "game": "ee",
+     "start_epoch": 12,
+     "barracks_heroes": 15,
+     "other_buttons": [
+      "help=1 text=Black Robe: Food: 40 Iron: 40  (E)",
+      "help=1 text=Heavy Mortar: Food: 45 Gold: 35  (F)",
+      "help=1 text=Medic - Digital: Food: 75 Gold: 50  (C",
+      "help=1 text=Place Rally Point (I)",
+      "help=1 text=Sentinel: Food: 40 Iron: 40  (A)",
+      "help=1 text=Stinger Soldier: Food: 60 Gold: 50  (S"
+     ],
+     "sound_records": 2585,
+     "recruited": [
+      {
+       "name": "Katniss",
+       "female": true,
+       "hp": 687,
+       "button": "ok: clicked 224,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "name": "Solid Snake",
+       "female": false,
+       "hp": 731,
+       "button": "ok: clicked 448,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         4
+        ],
+        [
+         0,
+         2,
+         4
+        ]
+       ]
+      }
+     ],
+     "epoch_change": "old roster left the menu, recruited units kept",
+     "reload": "passed",
+     "passed": true
+    }
+   ],
+   "ai": {
+    "game": "ee",
+    "heroes": 140,
+    "invalid_improvement_tables": 0,
+    "alive_types": 140,
+    "hero_types_improved_by_ai": 5,
+    "game_ms": 75000,
+    "passed": true
+   }
+  },
+  "aoc": {
+   "heroes": 150,
+   "epochs_checked": 15,
+   "missing": 0,
+   "unexpected": 0,
+   "real_epoch_advance": "9 of 9 heroes offered after a paid advance to the Stone Age; 0 of 9 before the fix",
+   "runs": [
+    {
+     "game": "aoc",
+     "start_epoch": 6,
+     "barracks_heroes": 14,
+     "other_buttons": [
+      "help=1 text=Arquebus: Food: 40 Iron: 40  (A)",
+      "help=1 text=Ashikagu Arquebus: Food: 40 Iron: 40  ",
+      "help=1 text=Gallic Warrior: Food: 35 Iron: 35  (G)",
+      "help=1 text=Huskarl: Food: 30 Iron: 30  (L)",
+      "help=1 text=Long Sword: Food: 30 Iron: 30  (S)",
+      "help=1 text=Place Rally Point (I)",
+      "help=1 text=Samurai: Food: 30 Iron: 30  (X)",
+      "help=1 text=Spanish Infantry: Food: 30 Iron: 30  ("
+     ],
+     "sound_records": 2813,
+     "recruited": [
+      {
+       "name": "San",
+       "female": true,
+       "hp": 443,
+       "button": "ok: clicked 320,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "name": "Ashitaka",
+       "female": false,
+       "hp": 443,
+       "button": "ok: clicked 288,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         4
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      }
+     ],
+     "epoch_change": "old roster left the menu, recruited units kept",
+     "reload": "passed",
+     "passed": true
+    },
+    {
+     "game": "aoc",
+     "start_epoch": 12,
+     "barracks_heroes": 15,
+     "other_buttons": [
+      "help=1 text=Black Robe: Food: 40 Iron: 40  (E)",
+      "help=1 text=Heavy Mortar: Food: 45 Gold: 35  (F)",
+      "help=1 text=Medic - WWII: Food: 75 Gold: 50  (C)",
+      "help=1 text=Place Rally Point (I)",
+      "help=1 text=Radio Man: Food: 40 Gold: 40  (M)",
+      "help=1 text=Riot Police: Food: 50 Iron: 50  (P)",
+      "help=1 text=Sentinel: Food: 40 Iron: 40  (A)",
+      "help=1 text=Stinger Soldier: Food: 60 Gold: 50  (S"
+     ],
+     "sound_records": 2813,
+     "recruited": [
+      {
+       "name": "Katniss",
+       "female": true,
+       "hp": 687,
+       "button": "ok: clicked 224,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "name": "Solid Snake",
+       "female": false,
+       "hp": 731,
+       "button": "ok: clicked 448,526",
+       "voice_before": [
+        [
+         0
+        ],
+        [
+         0
+        ]
+       ],
+       "voice_after_select": [
+        [
+         0,
+         1,
+         4
+        ],
+        [
+         0,
+         2,
+         4
+        ]
+       ]
+      }
+     ],
+     "epoch_change": "old roster left the menu, recruited units kept",
+     "reload": "passed",
+     "passed": true
+    }
+   ],
+   "ai": {
+    "game": "aoc",
+    "heroes": 150,
+    "invalid_improvement_tables": 0,
+    "alive_types": 150,
+    "hero_types_improved_by_ai": 5,
+    "game_ms": 75000,
+    "passed": true
+   }
+  }
+ }
+}
