@@ -1,0 +1,26 @@
+{
+  "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.7",
+  "tag": "setup-v2.7.7",
+  "commit": "6af10fc2c79cb5bb775d0d6a08d0e50e30e9397a",
+  "published_at": "2027-01-02T20:51:59Z",
+  "assets": [
+    {
+      "name": "EmpireEarthNewHorizons-Setup-2.7.7.exe",
+      "size": 147982115,
+      "digest": "sha256:9f85ae6f4caa5aba0a692cf7b659ee7af06d99224f46230e83ee00f957693c3e",
+      "browser_download_url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.7/EmpireEarthNewHorizons-Setup-2.7.7.exe"
+    },
+    {
+      "name": "NewHorizons-2.7.7-Corresponding-Source.zip",
+      "size": 75140330,
+      "digest": "sha256:23cc8f39eabfdd25305815513732cf86e3eb3cde4b809229d9bf0931674e70d9",
+      "browser_download_url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.7/NewHorizons-2.7.7-Corresponding-Source.zip"
+    },
+    {
+      "name": "SHA256SUMS-2.7.7.txt",
+      "size": 216,
+      "digest": "sha256:69cfc0f55ce4c5530450a54f0583e9f0f5374aae61c74c8951b9ff662dfd27b8",
+      "browser_download_url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.7.7/SHA256SUMS-2.7.7.txt"
+    }
+  ]
+}
