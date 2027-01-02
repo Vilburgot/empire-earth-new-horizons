@@ -2,7 +2,7 @@
 
 [English](herois-por-epoca.en.md) | **Português (Brasil)**
 
-Esta lista já traz as épocas da correção posterior à 2.7.3. Todos são recrutados no Barracks; os de armas de distância também aparecem no Archery Range. A Era Espacial exige Art of Conquest. No jogo base, Korg e Spike Spiegel ficam na Era Nano. A época e o equipamento são adaptações para a partida. Consulte o [guia do recurso](../docs/29-herois-por-epoca.md) para requisitos, custos, arte e limites de validação.
+Estas são as épocas usadas desde a 2.7.4. Todos são recrutados no Barracks; os de armas de distância também aparecem no Archery Range. A Era Espacial exige Art of Conquest. No jogo base, Korg e Spike Spiegel ficam na Era Nano. A época e o equipamento são adaptações para a partida. Consulte o [guia do recurso](../docs/29-herois-por-epoca.md) para requisitos, custos, arte e limites de validação.
 
 | Época | Personagem | Origem | Arma | Produtor |
 |---|---|---|---|---|

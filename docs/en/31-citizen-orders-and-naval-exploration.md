@@ -26,7 +26,7 @@ Automatic ship recovery, citizen defense and reassignment of unfinished building
 
 ## Voices
 
-Each hero has five original English selection responses and five order acknowledgements. The lines refer to the hero's setting, goals and tactics, and use synthetic voices. The installer carries the WAV files and their game mappings. Empire Earth uses 1,400 lines across 140 heroes and The Art of Conquest uses 1,500 across 150 heroes. In the 2.7.3 installer, female characters do not yet have a convincing female voice; the replacement is ready for the next version.
+Each hero has five original English selection responses and five order acknowledgements. The lines refer to the hero's setting, goals and tactics, and use synthetic voices. The installer carries the WAV files and their game mappings. Empire Earth uses 1,400 lines across 140 heroes and The Art of Conquest uses 1,500 across 150 heroes. Since 2.7.4, the 520 lines for female characters are generated with the Microsoft Zira voice in Windows; the 980 male lines use eSpeak NG.
 
 The setup can start from the supported base game or update a managed installation directly. The voice files and database patches are included in the same EXE.
 

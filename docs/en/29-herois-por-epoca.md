@@ -6,7 +6,7 @@ This local expansion adds ten fighters per epoch: 140 in Empire Earth and 150 in
 
 ## Recruitment
 
-Look for the characters at the **Barracks** in every epoch. Those with bows, firearms and other ranged weapons also appear at the **Archery Range** from the Stone Age on. Each epoch offers between 5 and 15 characters. Through 2.7.3, ranged characters were only at the Archery Range, and everyone vanished from the menu after a normal epoch advance or after loading a saved game; the fix is not in the public installer yet. Elite Units Department is not required. Its headquarters and existing catalog retain their own rules.
+Look for the characters at the **Barracks** in every epoch. Those with bows, firearms and other ranged weapons also appear at the **Archery Range** from the Stone Age on. Each epoch offers between 5 and 15 characters. Through 2.7.3, ranged characters were only at the Archery Range, and everyone vanished from the menu after a normal epoch advance or after loading a saved game. Version 2.7.4 fixes both. Elite Units Department is not required. Its headquarters and existing catalog retain their own rules.
 
 The Archery Range remains constructible in later epochs to serve this roster. Its original units retain their production epochs. Each new character can be recruited only during the epoch listed in the catalog (Spear, Ayla, Ka-Zar, Shanna, Tarzan and Dar cover both the Prehistoric and Stone Ages). Characters already produced remain after advancement, while the menu offers the next epoch's group. This keeps the recruitment menu manageable.
 

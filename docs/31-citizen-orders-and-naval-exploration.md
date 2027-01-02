@@ -26,7 +26,7 @@ A recuperação automática dos barcos, a defesa dos cidadãos e a retomada de o
 
 ## Vozes
 
-Cada herói tem cinco falas originais em inglês para seleção e cinco para confirmar ordens. As falas fazem referência ao cenário, aos objetivos e às táticas do personagem e usam vozes sintéticas. O instalador inclui os WAVs e as ligações de cada fala com o jogo. São 1.400 falas para 140 heróis no Empire Earth e 1.500 falas para 150 heróis no The Art of Conquest. No instalador 2.7.3, as personagens femininas ainda não têm uma voz feminina convincente; a troca já está pronta para a próxima versão.
+Cada herói tem cinco falas originais em inglês para seleção e cinco para confirmar ordens. As falas fazem referência ao cenário, aos objetivos e às táticas do personagem e usam vozes sintéticas. O instalador inclui os WAVs e as ligações de cada fala com o jogo. São 1.400 falas para 140 heróis no Empire Earth e 1.500 falas para 150 heróis no The Art of Conquest. Desde a 2.7.4, as 520 falas das personagens femininas são geradas com a voz Microsoft Zira do Windows; as 980 masculinas usam eSpeak NG.
 
 O instalador aceita tanto o jogo base compatível quanto uma instalação gerenciada anterior. Os arquivos de voz e as alterações nas tabelas do jogo vêm no mesmo EXE.
 

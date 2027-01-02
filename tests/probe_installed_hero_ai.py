@@ -25,7 +25,7 @@ def probe(workspace, fixture, key):
                  subprocess=subprocess, time=time, json=json)
     exec(script[script.index('def rows('):script.index('reports=[]')], scope)
     base = key == 'ee'
-    plan = json.loads((repo / f'reports/hero-expansion/plan-{key}.json').read_text())['units']
+    plan = json.loads((repo / f'reports/hero-expansion/barracks-fix/plan-{key}.json').read_text())['units']
     session = scope['Session'](base)
     kernel = ctypes.WinDLL('kernel32')
     kernel.OpenProcess.restype = ctypes.c_void_p

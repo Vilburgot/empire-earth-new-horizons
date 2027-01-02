@@ -6,7 +6,7 @@ Esta expansão local acrescenta dez combatentes por época: 140 no Empire Earth 
 
 ## Onde recrutar
 
-Procure os personagens no **Barracks**, em todas as épocas. Os que usam arcos, armas de fogo e outras armas de distância também aparecem no **Archery Range** a partir da Idade da Pedra. Cada época oferece de 5 a 15 personagens. Até a 2.7.3, os de armas de distância ficavam só no Archery Range, e todos sumiam do menu depois de um avanço de época normal ou ao abrir uma partida salva; a correção ainda não está no instalador público. Não é necessário escolher Elite Units Department. A sede e seu catálogo anterior continuam com suas próprias regras.
+Procure os personagens no **Barracks**, em todas as épocas. Os que usam arcos, armas de fogo e outras armas de distância também aparecem no **Archery Range** a partir da Idade da Pedra. Cada época oferece de 5 a 15 personagens. Até a 2.7.3, os de armas de distância ficavam só no Archery Range, e todos sumiam do menu depois de um avanço de época normal ou ao abrir uma partida salva. A 2.7.4 corrige os dois casos. Não é necessário escolher Elite Units Department. A sede e seu catálogo anterior continuam com suas próprias regras.
 
 O Archery Range permanece construível nas épocas posteriores para atender esse elenco. As unidades originais desse prédio conservam suas épocas de produção. Cada novo personagem só pode ser recrutado na época indicada no catálogo (Spear, Ayla, Ka-Zar, Shanna, Tarzan e Dar valem para a Pré-História e a Idade da Pedra); ao avançar, os personagens já produzidos continuam na partida, mas o menu oferece o grupo da nova época. Isso mantém o menu administrável.
 

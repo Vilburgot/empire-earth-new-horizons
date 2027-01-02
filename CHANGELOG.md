@@ -4,7 +4,7 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
-## Not yet released
+## 2.7.4
 
 - **The epoch characters no longer disappear.** In 2.7.0 through 2.7.3, they vanished from the recruitment menu after a normal epoch advance, or after loading a saved game. They now stay available throughout their epoch.
 - **Every character is at the Barracks.** Those with ranged weapons can also be recruited at the Archery Range. Each epoch offers between 5 and 15 characters.

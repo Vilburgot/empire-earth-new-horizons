@@ -1,16 +1,16 @@
 {
-  "version": "2.7.2",
-  "file": "EmpireEarthNewHorizons-Setup-2.7.2.exe",
-  "bytes": 75174166,
-  "sha256": "b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df",
+  "version": "2.7.4",
+  "file": "EmpireEarthNewHorizons-Setup-2.7.4.exe",
+  "bytes": 127519782,
+  "sha256": "b91926e1b5f1a31da3224a8a8f512bf8c5ee3702f8ce59cca6986acd8f2e3830",
   "patches": 29,
-  "voices": 226,
+  "voices": 1726,
   "voices_per_game": {
-    "ee": 220,
-    "aoc": 226
+    "ee": 1620,
+    "aoc": 1726
   },
-  "circular_icon_files": 27,
-  "runtime_files": 532,
+  "circular_icon_files": 30,
+  "runtime_files": 535,
   "offline": true,
   "python_required_on_target": false,
   "corresponding_source_embedded": true,

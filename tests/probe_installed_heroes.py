@@ -19,7 +19,7 @@ def run(workspace, fixture):
                  subprocess=subprocess, time=time, json=json)
     exec(script[script.index('def rows('):script.index('reports=[]')], scope)
     for base, key in [(True, 'ee'), (False, 'aoc')]:
-        plan = json.loads((repo / f'reports/hero-expansion/plan-{key}.json').read_text())['units']
+        plan = json.loads((repo / f'reports/hero-expansion/barracks-fix/plan-{key}.json').read_text())['units']
         hero = next(row for row in plan if row['id'] >= 871) if not base else plan[0]
         session = scope['Session'](base)
         try:

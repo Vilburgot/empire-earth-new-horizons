@@ -4,7 +4,7 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
-## Ainda não publicado
+## 2.7.4
 
 - **Os personagens por época não somem mais.** Da 2.7.0 à 2.7.3, eles desapareciam do menu de recrutamento depois de um avanço de época normal ou ao abrir uma partida salva. Agora ficam disponíveis durante toda a sua época.
 - **Todos os personagens estão no Barracks.** Os que usam armas de distância também podem ser recrutados no Archery Range. Cada época oferece de 5 a 15 personagens.

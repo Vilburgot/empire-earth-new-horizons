@@ -18,17 +18,19 @@ A versão **2.7.2** corrige uma queda em partidas nas quais um jogador da IA rec
 
 A versão **2.7.3** acrescenta um botão para reunir cidadãos ociosos, dois trabalhadores por campo, retomada de obras, melhorias na exploração naval e dez falas por herói. [Jogabilidade e controles](docs/31-citizen-orders-and-naval-exploration.md).
 
+A versão **2.7.4** corrige o sumiço dos personagens por época depois de avançar de época ou abrir uma partida salva. Todos agora são recrutados no Barracks, com épocas revistas, e as personagens femininas têm voz feminina. Quem usa da 2.7.0 à 2.7.3 deve atualizar. [Guia dos personagens](docs/29-herois-por-epoca.md).
+
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 
 **Começando agora? Leia o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md).** Ele explica o que cada recurso faz, onde encontrá-lo, por que foi acrescentado e como muda a partida, incluindo Initiative, alcance de busca, mineração, transportes e unidades especiais.
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.7.3](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.3)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
+**[Baixar o instalador Windows 2.7.4](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.4)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
 
 O instalador offline inclui o elenco completo, os dois modelos de ambulância do próprio New Horizons, o Age of AI e todas as falas adicionais. É necessária uma instalação compatível do jogo.
 
-Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.2**.
+Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.3**.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 

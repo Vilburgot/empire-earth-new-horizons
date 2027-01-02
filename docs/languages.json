@@ -236,6 +236,10 @@
     {
       "en": "reports/release-2.7.3-notes.md",
       "pt": "reports/release-2.7.3-notes.pt-BR.md"
+    },
+    {
+      "en": "reports/release-2.7.4-notes.md",
+      "pt": "reports/release-2.7.4-notes.pt-BR.md"
     }
   ],
   "unchanged": [

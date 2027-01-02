@@ -2,7 +2,7 @@
 
 **English** | [Português (Brasil)](herois-por-epoca.md)
 
-This list already uses the epochs from the fix made after 2.7.3. Everyone is recruited at the Barracks; characters with ranged weapons also appear at the Archery Range. Space Age requires Art of Conquest. In the base game, Korg and Spike Spiegel belong to the Nano Age. Character placement and equipment are gameplay adaptations. See the [feature guide](../docs/en/29-herois-por-epoca.md) for requirements, costs, art and validation limits.
+These are the epochs used since 2.7.4. Everyone is recruited at the Barracks; characters with ranged weapons also appear at the Archery Range. Space Age requires Art of Conquest. In the base game, Korg and Spike Spiegel belong to the Nano Age. Character placement and equipment are gameplay adaptations. See the [feature guide](../docs/en/29-herois-por-epoca.md) for requirements, costs, art and validation limits.
 
 | Epoch | Character | Source | Weapon | Producer |
 |---|---|---|---|---|
