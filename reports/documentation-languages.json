@@ -33,8 +33,8 @@
     {
       "en": "CHANGELOG.md",
       "pt": "CHANGELOG.pt-BR.md",
-      "english_sha256": "f8001f4ebddf8a554246679b322e8a604062f2728691b650717b7c7ac5e2344c",
-      "portuguese_sha256": "b99b10a97f6ba1cb58642360ca8097743dae3482f844df8802276d0371c7b226"
+      "english_sha256": "71acd50ec03979341830509a64562bd8b0b3df337701e4aada17d75a3e8f9e18",
+      "portuguese_sha256": "4748b1a05a9ddf585ae2e7162390f5e08af4fbe6431e554adf7fc789ab2ca982"
     },
     {
       "en": "docs/en/01-historico.md",
@@ -297,8 +297,8 @@
     {
       "en": "docs/en/29-herois-por-epoca.md",
       "pt": "docs/29-herois-por-epoca.md",
-      "english_sha256": "aad97030877fa1940aab8ebf8fbcfc3cae94e33cc77667d89aa18a5e230432ba",
-      "portuguese_sha256": "a17cb7dc7c6b18d25cd23c5cdcef7322d694c0b94f607fb0fec4935b4acef705"
+      "english_sha256": "ec49c709ac69dd4daed5d5f75f327fafa5fd44bc1c08db0b118d7705662ffb44",
+      "portuguese_sha256": "a9194adfd6c66beb75c034fd255d9b0a20d6663703475de7024aa864162aacb1"
     },
     {
       "en": "docs/en/30-unidades-modernizadas.md",
@@ -315,8 +315,8 @@
     {
       "en": "catalogs/herois-por-epoca.en.md",
       "pt": "catalogs/herois-por-epoca.md",
-      "english_sha256": "8509fdd21d35b674c4585844b3594613993f7561feb48c0769b365367d47c303",
-      "portuguese_sha256": "c46c3721fdac071f87690b53d9bfac4ada8dd881ca11b8a8a21232897dd8b44c"
+      "english_sha256": "ef98c3a6619bd70ab3253a375e9872627aa4a3720283946c51e20491f41feb46",
+      "portuguese_sha256": "7ade6ce68f8d6604521f1f23e5f6fe4020cc6530713941ab61dfaeb5e1747fed"
     },
     {
       "en": "archive/development/hero-expansion/README.en.md",
@@ -345,8 +345,8 @@
     {
       "en": "docs/en/31-citizen-orders-and-naval-exploration.md",
       "pt": "docs/31-citizen-orders-and-naval-exploration.md",
-      "english_sha256": "12664e72b3d8eb8ecb6ec3cbea5c33582de0b3568b8d4fe45338b0e764e36ebe",
-      "portuguese_sha256": "24597d6fd0a7976612a8f831cf40158305e7d2d2e67b5e7b49e4da753938d0d1"
+      "english_sha256": "6940a0f6ca3e2d5facccfb547b636fb986dd9d0f665122a0bd04497d6a2551b9",
+      "portuguese_sha256": "4df38190f9d882c845935855b28783a90acb35ebea22bdea3c5ac10e7b30742b"
     },
     {
       "en": "reports/release-2.7.3-notes.md",
