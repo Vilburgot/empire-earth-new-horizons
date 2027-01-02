@@ -4,6 +4,11 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.5
+
+- Fixed a crash when loading a saved match while the game was handling mouse input. Triple-click selection now uses the game's normal selection events.
+- Moved the **Rally Idle Citizens** flag directly to the left of the native idle citizen button. Click the flag, then right-click open ground to choose where the group meets.
+
 ## 2.7.4
 
 - **The epoch characters no longer disappear.** In 2.7.0 through 2.7.3, they vanished from the recruitment menu after a normal epoch advance, or after loading a saved game. They now stay available throughout their epoch.

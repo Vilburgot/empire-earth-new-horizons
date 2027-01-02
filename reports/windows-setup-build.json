@@ -1,8 +1,8 @@
 {
-  "version": "2.7.4",
-  "file": "EmpireEarthNewHorizons-Setup-2.7.4.exe",
-  "bytes": 127519782,
-  "sha256": "b91926e1b5f1a31da3224a8a8f512bf8c5ee3702f8ce59cca6986acd8f2e3830",
+  "version": "2.7.5",
+  "file": "EmpireEarthNewHorizons-Setup-2.7.5.exe",
+  "bytes": 128821691,
+  "sha256": "a33978ead365abd9f2d815fc2277d5797aea4083bb52bec9f960f99d95d83240",
   "patches": 29,
   "voices": 1726,
   "voices_per_game": {
@@ -17,5 +17,6 @@
   "unsigned": true,
   "supports_manual_updates": true,
   "state_format": 2,
-  "network_update_checks": false
+  "network_update_checks": false,
+  "ageofai_sha256": "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245"
 }

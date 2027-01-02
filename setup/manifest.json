@@ -1,5 +1,5 @@
 {
-  "version": "2.7.4",
+  "version": "2.7.5",
   "state_format": 2,
   "update_policy": "manual-github-download",
   "format": "BSDIFF40",
@@ -154,7 +154,8 @@
     "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb": "Gold Customizations 2.5.0",
     "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e": "Gold Customizations 2.6.0",
     "0dbd594379f3840521052fa1d549b10b19634b012f823428c7924e83af76e95e": "New Horizons 2.7.3",
-    "bf778a596b43dcc4e50d375f35e90b8a6413bd6ffbb1be18c2e4bb30271de291": "New Horizons 2.7.3"
+    "bf778a596b43dcc4e50d375f35e90b8a6413bd6ffbb1be18c2e4bb30271de291": "New Horizons 2.7.3",
+    "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245": "New Horizons 2.7.5"
   },
   "games": {
     "ee": {
@@ -5244,7 +5245,7 @@
     {
       "target": "ageofai.dll",
       "file": "runtime/ageofai.dll",
-      "sha256": "bf778a596b43dcc4e50d375f35e90b8a6413bd6ffbb1be18c2e4bb30271de291",
+      "sha256": "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245",
       "bytes": 14650368,
       "accepted_existing_sha256": [
         "0dbd594379f3840521052fa1d549b10b19634b012f823428c7924e83af76e95e",
@@ -5252,6 +5253,7 @@
         "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb",
         "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
         "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a",
+        "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245",
         "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
         "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
         "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d",
@@ -5715,8 +5717,8 @@
     {
       "target": "ageofai/source/ageofai-corresponding-source.zip",
       "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
-      "sha256": "666516caf51a80f6c5b2a7510c1632a4eba43c910cd644117cd725554985627c",
-      "bytes": 7298010,
+      "sha256": "85d470ad89c396d3dab077c18a6c3b540d848248139e69b7b0ce2f6e29e9e7da",
+      "bytes": 7345508,
       "accepted_existing_sha256": [
         "0dfd944dbed7d26d4dfcc75420302d76d3ffcf89deb0a4f4b184501a30320930",
         "11c954bdbefc26699c16e5e86125caa527bf0aac27356a693f6a8d79bc7aaee4",
@@ -5724,6 +5726,7 @@
         "34c41595fa5561fb532ebd9e08dd3ffae38a09ddb46bc87c82283d3205f5697d",
         "53f15b4204198e1917a9c198d40328951d74a48dfe5ff89ab77fd4aec8f20d1a",
         "666516caf51a80f6c5b2a7510c1632a4eba43c910cd644117cd725554985627c",
+        "85d470ad89c396d3dab077c18a6c3b540d848248139e69b7b0ce2f6e29e9e7da",
         "a0bf0cfab4d1fbc6f109fa3bd96237d4983f0689f8937584568c24bbb364e8d7",
         "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
         "e0a69d1b7f698e0adb104d5061126e292ac567e8d5fd6bbdd144f778f3d2ac1f",
@@ -5735,8 +5738,8 @@
     {
       "target": "ageofai/source/customizations-installer-source.zip",
       "file": "runtime/ageofai/source/customizations-installer-source.zip",
-      "sha256": "f412223371b4b7d6da059f6d5a536a4a6c576d65c332c451a3af79b8d11ab84c",
-      "bytes": 15178870,
+      "sha256": "9e7af985fc9eeaf3ffa82e529b9e973bb312ff0e5744bde149d74cfc8e92f134",
+      "bytes": 15191994,
       "accepted_existing_sha256": [
         "21cbe7d7a6b6fcdf14b491415a2ec0755f053990cb652d4497c8d61ff11b70ae",
         "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
@@ -5747,6 +5750,7 @@
         "58162ddf0bdad0029f2c07e41162f67c755615bcf79014ca3cf52ebef04fc20b",
         "6e66c3a7d7fa92ebfc6813ec9c4d2838b34a24d595710e4b87acfc8f8a85b61a",
         "7934c7b48672d7940ba3a16e8bf9faa7cf8d4a1680d5d6a9541bd0e694e4a108",
+        "9e7af985fc9eeaf3ffa82e529b9e973bb312ff0e5744bde149d74cfc8e92f134",
         "c7600360fb8ef87b9b678c52d2a18b35707684d5b1f4ba6320c19836a65fc259",
         "f049b09cd5e759d23151b6a4fc63fe5e242740e269bf3a87282b4e2bc8f27b57",
         "f412223371b4b7d6da059f6d5a536a4a6c576d65c332c451a3af79b8d11ab84c",

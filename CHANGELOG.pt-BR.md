@@ -4,6 +4,11 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.5
+
+- Corrigida uma queda que podia acontecer ao carregar uma partida salva enquanto o jogo processava o mouse. A seleção com três cliques agora usa os eventos normais de seleção do jogo.
+- A bandeira **Rally Idle Citizens** agora fica logo à esquerda do botão de localizar cidadãos ociosos. Clique na bandeira e depois clique com o botão direito em terreno livre para escolher o ponto de encontro.
+
 ## 2.7.4
 
 - **Os personagens por época não somem mais.** Da 2.7.0 à 2.7.3, eles desapareciam do menu de recrutamento depois de um avanço de época normal ou ao abrir uma partida salva. Agora ficam disponíveis durante toda a sua época.

@@ -1,0 +1,198 @@
+--- a/dll/engine/display.c
++++ b/dll/engine/display.c
+@@ -1532,42 +1532,51 @@
+     InterlockedIncrement(&g_mouse_updates);
+ }
+ 
+-internal volatile LONG g_nh_mouse_triple;
+-internal volatile LONG g_nh_mouse_triple_at;
+-internal void nh_check_mouse_triple(ee_mouse *m) {
+-    static unsigned down, count, last_id;
+-    static uint32_t at, down_at;
+-    static float x, y;
++internal volatile LONG g_nh_triple_click_at, g_nh_triple_click_game;
++internal void nh_note_mouse_clicks(ee_mouse *m) {
++    static unsigned pressed_before, count;
++    static LONG game_before;
++    static uint32_t down_at, previous_at;
++    static float down_x, down_y, previous_x, previous_y;
+     ee_input_mouse *mouse = g_headless ? is_mouse() : input_mouse();
+     if (!mouse) return;
+     unsigned pressed = input_mouse_buttons_at(mouse)[0] & 1;
+-    if (pressed == down) return;
+-    down = pressed;
++    LONG game = g_game_starts;
++    if (game != game_before) {
++        game_before = game;
++        count = 0;
++        down_at = 0;
++        pressed_before = pressed;
++        return;
++    }
++    if (pressed == pressed_before) return;
++    pressed_before = pressed;
+     uint32_t now = GetTickCount();
++    float x = mouse_get_x(m), y = mouse_get_y(m);
+     if (pressed) {
+-        x = mouse_get_x(m);
+-        y = mouse_get_y(m);
+         down_at = now;
++        down_x = x;
++        down_y = y;
+         return;
+     }
+-    void *uim = ui_manager();
+-    ee_ui_form *form = uim ? ui_current_form(uim) : NULL;
+-    if (g_mp || g_set.vanilla_compatible || !ui_form_is_game(form) || now - down_at > 500u ||
+-        fabsf(x - mouse_get_x(m)) > 6.0f || fabsf(y - mouse_get_y(m)) > 6.0f) {
++    const float *view = select_rect();
++    if (g_mp || g_set.vanilla_compatible || !down_at || now - down_at > 500u ||
++        fabsf(x - down_x) > 6.0f || fabsf(y - down_y) > 6.0f ||
++        x < view[1] || x >= view[2] || y < view[3] || y >= view[0]) {
+         count = 0;
+         return;
+     }
+-    const float *view = select_rect();
+-    if (x < view[1] || x >= view[2] || y < view[3] || y >= view[0]) { count = 0; return; }
+-    unsigned id = editor_unit_under_mouse();
+-    if (id == UNIT_NONE) { count = 0; return; }
+-    count = last_id == id && now - at <= 650u ? count + 1 : 1;
+-    last_id = id;
+-    at = now;
+-    if (count != 3) return;
+-    count = 0;
+-    os_atomic_xchg(&g_nh_mouse_triple_at, (LONG)now);
+-    os_atomic_xchg(&g_nh_mouse_triple, (LONG)id);
++    count = now - previous_at <= 650u && fabsf(x - previous_x) <= 6.0f &&
++            fabsf(y - previous_y) <= 6.0f ? count + 1 : 1;
++    previous_at = now;
++    previous_x = x;
++    previous_y = y;
++    if (count == 3) {
++        count = 0;
++        // Send a gesture, never a pointer or an ID taken from the render scene.
++        os_atomic_xchg(&g_nh_triple_click_game, game);
++        os_atomic_xchg(&g_nh_triple_click_at, (LONG)now);
++    }
+ }
+ internal void __thiscall hook_mouse_update(ee_mouse *m) {
+     uint8_t frozen = mouse_get_frozen(m);
+@@ -1575,7 +1584,7 @@
+     mouse_update(m);
+     mouse_set_frozen(m, frozen);
+     window_mouse(m, frozen);
+-    if (!frozen) nh_check_mouse_triple(m);
++    if (!frozen) nh_note_mouse_clicks(m);
+ }
+ #else
+ // Linux and macOS have no window of the mod's to follow (OpenEE64 owns it): the game's own update
+--- a/dll/engine/godmode.c
++++ b/dll/engine/godmode.c
+@@ -222,17 +222,24 @@
+ internal volatile LONG g_nh_female_double_at;
+ internal uint32_t g_nh_female_click_id, g_nh_female_click_at;
+ internal unsigned g_nh_female_clicks;
++internal LONG g_nh_female_click_game;
+ internal int nh_select_visible_females(ee_player *pl, uint32_t clicked);
+ internal int nh_select_female_group(ee_player *pl, uint32_t id, uint8_t clear) {
+     if (!clear || g_mp || g_set.vanilla_compatible || !pl || pl != local_player()) return 0;
+     uint32_t now = GetTickCount(), interval = GetDoubleClickTime();
+     uint32_t double_at = (uint32_t)os_atomic_xchg(&g_nh_female_double_at, 0);
++    LONG game = g_game_starts;
++    if (game != g_nh_female_click_game) {
++        g_nh_female_click_game = game;
++        g_nh_female_clicks = 0;
++        double_at = 0;
++    }
+     ee_unit *clicked = object_by_id(id);
+     if (!clicked || unit_type_id(clicked) != 480 || unit_get_owner(clicked) != pl) {
+         g_nh_female_clicks = 0;
+         return 0;
+     }
+-    int same = g_nh_female_click_id == id;
++    int same = g_nh_female_clicks && g_nh_female_click_id == id;
+     g_nh_female_clicks = same && now - g_nh_female_click_at <= interval ? g_nh_female_clicks + 1 : 1;
+     g_nh_female_click_id = id;
+     g_nh_female_click_at = now;
+--- a/dll/engine/gold_initiative_ui.c
++++ b/dll/engine/gold_initiative_ui.c
+@@ -188,22 +188,26 @@
+         build_resume_notice(player, "No idle citizens to rally.");
+ }
+ internal void idle_rally_refresh(ee_ui_form *form) {
+-    ee_ui_control *anchor = NULL, *minimap = NULL, *button = NULL;
++    ee_ui_control *anchor = NULL, *button = NULL;
++    enum { first_group_button = 881, group_button_count = 10 };
++    ee_ui_control *groups[group_button_count] = {0};
+     unsigned n = ui_form_control_count(form);
+     for (unsigned i = 0; i < n; i++) {
+         ee_ui_control *c = ui_form_control_at(form, i);
+         if (!c) continue;
+-        if (ui_control_get_id(c) == 826) anchor = c;
+-        if (ui_control_get_id(c) == 265) minimap = c;
++        int id = ui_control_get_id(c);
++        if (id == 826) anchor = c;
++        if (id >= first_group_button && id < first_group_button + group_button_count)
++            groups[id - first_group_button] = c;
+         if (g_idle_rally.form == form && c == g_idle_rally.button) button = c;
+     }
+-    if (!anchor || !minimap) return;
++    if (!anchor) return;
+     int group = ui_form_group_of(form, anchor);
+     if (group < 0) return;
+     float top = ui_control_get_top(anchor), bottom = ui_control_get_bottom(anchor);
+     float width = ui_control_get_right(anchor) - ui_control_get_left(anchor);
+-    float right = ui_control_get_left(minimap) - 17, lower = top - 26;
+-    float rect[4] = { lower, right - width, right, lower - (bottom - top) };
++    float right = ui_control_get_left(anchor);
++    float rect[4] = { bottom, right - width, right, top };
+     if (!button) {
+         if (g_mp || g_set.vanilla_compatible) return;
+         button = button_new(47002, NULL, NULL, NULL, rect, form, n, 0);
+@@ -225,7 +229,22 @@
+     if (ui_control_get_bottom(button) != rect[0] || ui_control_get_left(button) != rect[1] ||
+         ui_control_get_right(button) != rect[2] || ui_control_get_top(button) != rect[3])
+         ui_control_set_rectangle(button, rect);
+-    ui_control_set_display_mode(button, !g_mp && !g_set.vanilla_compatible ? 1 : 0);
++    int visible = !g_mp && !g_set.vanilla_compatible;
++    if (groups[0] && groups[group_button_count - 1]) {
++        // Leave room for the flag without covering the last numbered group.
++        float left = ui_control_get_left(groups[0]);
++        float edge = visible ? rect[1] : right;
++        float step = (edge - left) / group_button_count;
++        if (step > 2.0f) for (unsigned i = 0; i < group_button_count; i++) {
++            ee_ui_control *c = groups[i];
++            if (!c) continue;
++            float slot[4] = { ui_control_get_bottom(c), left + step * i,
++                              left + step * (i + 1) - 1.0f, ui_control_get_top(c) };
++            if (ui_control_get_left(c) != slot[1] || ui_control_get_right(c) != slot[2])
++                ui_control_set_rectangle(c, slot);
++        }
++    }
++    ui_control_set_display_mode(button, visible ? 1 : 0);
+     ui_control_set_dirty(button, 1);
+ }
+ internal void gold_ui_refresh(ee_icon_bar *bar) {
+--- a/dll/engine/select.c
++++ b/dll/engine/select.c
+@@ -135,12 +135,15 @@
+ 
+ internal void nh_mouse_triple_tick(void) {
+ #ifdef _WIN32
+-    if (!g_nh_mouse_triple || (uint32_t)(GetTickCount() - g_nh_mouse_triple_at) < 120u) return;
+-    uint32_t clicked = (uint32_t)os_atomic_xchg(&g_nh_mouse_triple, 0);
++    uint32_t at = (uint32_t)g_nh_triple_click_at;
++    uint32_t elapsed = GetTickCount() - at;
++    if (!at || elapsed < 120u) return;
++    if ((uint32_t)InterlockedCompareExchange(&g_nh_triple_click_at, 0, (LONG)at) != at ||
++        elapsed > 750u || g_nh_triple_click_game != g_game_starts || g_mp || g_set.vanilla_compatible) return;
+     ee_player *pl = local_player();
+-    ee_unit *u = object_by_id(clicked);
+-    if (pl && u && !g_mp && !g_set.vanilla_compatible && unit_type_id(u) == 480 && unit_get_owner(u) == pl)
+-        nh_select_visible_females(pl, clicked);
++    ee_unit *u = pl ? player_get_selected_unit(pl) : NULL;
++    if (u && unit_type_id(u) == 480 && unit_alive(u) && unit_get_owner(u) == pl)
++        nh_select_visible_females(pl, (uint32_t)unit_get_serial(u));
+ #endif
+ }
+ internal uint32_t __cdecl hook_selection_sound(ee_player *pl, void *sound) {

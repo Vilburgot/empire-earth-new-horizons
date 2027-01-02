@@ -24,13 +24,15 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 **Começando agora? Leia o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md).** Ele explica o que cada recurso faz, onde encontrá-lo, por que foi acrescentado e como muda a partida, incluindo Initiative, alcance de busca, mineração, transportes e unidades especiais.
 
+A **2.7.5** corrige uma queda ao carregar partidas salvas e coloca a bandeira ao lado do botão de localizar cidadãos ociosos.
+
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.7.4](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.4)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
+**[Baixar o instalador Windows 2.7.5](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.5)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
 
 O instalador offline inclui o elenco completo, os dois modelos de ambulância do próprio New Horizons, o Age of AI e todas as falas adicionais. É necessária uma instalação compatível do jogo.
 
-Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.3**.
+Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.4**.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 

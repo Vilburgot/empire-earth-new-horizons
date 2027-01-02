@@ -12,7 +12,9 @@ Se uma construção ficar sem trabalhadores, o mod procura um cidadão livre que
 
 Cidadãos podem se defender de até dois inimigos fracos nas redondezas, incluindo sacerdotes. Precisam de pelo menos cinco cidadãos ao alcance e três para cada inimigo. A ordem de coleta ou construção fica na fila do jogo para que eles voltem ao trabalho. Uma nova ordem ou o botão **Parar** pode substituir a fila.
 
-**Rally Idle Citizens** fica à esquerda do minimapa. Clique na bandeira para selecionar os cidadãos parados e, em seguida, clique com o botão direito em terreno livre para marcar o ponto de encontro. Quem já tem trabalho ou ordem na fila fica onde está. O grupo chega ao ponto pelo sistema de movimentação do próprio jogo.
+**Rally Idle Citizens** é a bandeira logo à esquerda do botão de localizar cidadãos ociosos. Clique na bandeira para selecionar quem está sem trabalho. Depois, clique com o botão direito em terreno livre para marcar onde o grupo vai se reunir. Cidadãos com trabalho ou ordem na fila continuam na tarefa.
+
+Na 2.7.5, o clique triplo usa a unidade que o jogo selecionou. Antes, o mod podia procurar uma unidade sob o mouse enquanto uma partida salva estava carregando, o que podia derrubar o Art of Conquest.
 
 Cada campo pronto aceita dois trabalhadores. Clique com o botão direito no campo para preencher as duas vagas ou no celeiro para distribuir os cidadãos pelos campos ao redor. Os excedentes ficam selecionados para você mandar a outro lugar. Campos em construção continuam com um construtor, e campos robóticos seguem funcionando sozinhos.
 
