@@ -9875,6 +9875,21 @@
       "sha256": "4e153952c4c8bfc0340b5ae7391d94845ae6755a0a78810d4e1142233407530b"
     },
     {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/idle-rally-hover.sst",
+      "bytes": 65569,
+      "sha256": "7729fbac1e69fa38a9714a393e09fcbc47b76b1fed8ceeabf3542e4627c7d468"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/idle-rally-normal.sst",
+      "bytes": 65569,
+      "sha256": "efc62b99eba26ddb250e1dca726feeb9641c8f9ec6b5bb00d692824b784f1a90"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/idle-rally-pressed.sst",
+      "bytes": 65569,
+      "sha256": "a804ac6aae300967b3d9d6efbf2338e485b264ae2fe0caaf0883659407268a36"
+    },
+    {
       "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-hover.sst",
       "bytes": 65569,
       "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
@@ -11891,8 +11906,8 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 14630400,
-      "sha256": "e84fe810b509b20a35185a3089493acdcc88c549e3afe6028d35f2dad998ac16"
+      "bytes": 14650368,
+      "sha256": "bf778a596b43dcc4e50d375f35e90b8a6413bd6ffbb1be18c2e4bb30271de291"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
@@ -12040,14 +12055,19 @@
       "sha256": "4992714a095af454bc9f183881e80fd1daaf4ee0b1a3fac9c1bfed5e22ae495f"
     },
     {
+      "path": "Empire Earth - The Art of Conquest/ageofai/setup.eeai",
+      "bytes": 1365,
+      "sha256": "82c454626e13dc93c3e313824678aff6fd138d478bd469b095a9984418a7ecf9"
+    },
+    {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 14726656,
-      "sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512"
+      "bytes": 14752256,
+      "sha256": "33fcb84c588d082509b4d4c16408176ff5aa3685fbb9399903d597b96fe0749e"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
-      "bytes": 503808,
-      "sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a"
+      "bytes": 502272,
+      "sha256": "de23cbbbfbde717dac7125ae30347dfbc6ac63802d60722a853145db6fa8d29b"
     },
     {
       "path": "Empire Earth/Data/Models/men_2manmachinegun_10.cem",
@@ -21135,6 +21155,21 @@
       "sha256": "dfceabc516305c0586dfe398662fbd8e2de07e10e218ee06ec719b2159864e32"
     },
     {
+      "path": "Empire Earth/Data/Textures/eegc/idle-rally-hover.sst",
+      "bytes": 65569,
+      "sha256": "7729fbac1e69fa38a9714a393e09fcbc47b76b1fed8ceeabf3542e4627c7d468"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/idle-rally-normal.sst",
+      "bytes": 65569,
+      "sha256": "efc62b99eba26ddb250e1dca726feeb9641c8f9ec6b5bb00d692824b784f1a90"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/idle-rally-pressed.sst",
+      "bytes": 65569,
+      "sha256": "a804ac6aae300967b3d9d6efbf2338e485b264ae2fe0caaf0883659407268a36"
+    },
+    {
       "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-hover.sst",
       "bytes": 65569,
       "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
@@ -23026,8 +23061,8 @@
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 14630400,
-      "sha256": "e84fe810b509b20a35185a3089493acdcc88c549e3afe6028d35f2dad998ac16"
+      "bytes": 14650368,
+      "sha256": "bf778a596b43dcc4e50d375f35e90b8a6413bd6ffbb1be18c2e4bb30271de291"
     },
     {
       "path": "Empire Earth/ageofai/ageofai.ini",
@@ -23175,14 +23210,19 @@
       "sha256": "4992714a095af454bc9f183881e80fd1daaf4ee0b1a3fac9c1bfed5e22ae495f"
     },
     {
+      "path": "Empire Earth/ageofai/setup.eeai",
+      "bytes": 1365,
+      "sha256": "82c454626e13dc93c3e313824678aff6fd138d478bd469b095a9984418a7ecf9"
+    },
+    {
       "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 14726656,
-      "sha256": "06ecfcda4b953c815c1279412ac65cd8efe15cfda751a42aba1da2877063c512"
+      "bytes": 14752256,
+      "sha256": "33fcb84c588d082509b4d4c16408176ff5aa3685fbb9399903d597b96fe0749e"
     },
     {
       "path": "Empire Earth/ageofai_config.exe",
-      "bytes": 503808,
-      "sha256": "85630789421ba7ee9ce1f1d5737d2a88c713e899b2c04fb8b3ac9f53d84cad0a"
+      "bytes": 502272,
+      "sha256": "de23cbbbfbde717dac7125ae30347dfbc6ac63802d60722a853145db6fa8d29b"
     },
     {
       "path": "ageofai.dll",
