@@ -1,0 +1,217 @@
+{
+  "version": "2.7.7",
+  "build": {
+    "version": "2.7.7",
+    "preview": false,
+    "installer": "EmpireEarthNewHorizons-Setup-2.7.7.exe",
+    "bytes": 124370741,
+    "sha256": "e81585cb1a8f4cee89f3afcf478e55a70935948b4b8dd8a420ba189c11c67ec8",
+    "upstream_commit": "0dbb8919dae9dc8f6cbb5180f1f636cb599566da",
+    "ageofai_sha256": "308a5181db6c081b43e895e5294c8d11e24d2f9036eead1da76cb50b28720515"
+  },
+  "express": {
+    "passed": true,
+    "vanilla_installed_verified_and_restored": true,
+    "same_offline_exe": true,
+    "exact_preview_sha256": "e81585cb1a8f4cee89f3afcf478e55a70935948b4b8dd8a420ba189c11c67ec8",
+    "compatibility_276_matches_published_manifest": true,
+    "installed_on_real_game": false,
+    "previous_installers_run": false
+  },
+  "native": {
+    "ee": {
+      "edition": "ee",
+      "passed": true,
+      "native_menu_counts": {
+        "2": {
+          "stable": 6
+        },
+        "3": {
+          "stable": 6
+        },
+        "4": {
+          "stable": 6
+        },
+        "5": {
+          "stable": 6
+        },
+        "6": {
+          "stable": 6
+        },
+        "7": {
+          "stable": 6
+        },
+        "8": {
+          "stable": 6
+        },
+        "9": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "10": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "11": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "12": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "13": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        }
+      },
+      "building_models": {
+        "7": [
+          "unit=16777221 type=64 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e5bb60 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e5c068 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=3500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=0f197560 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e4a6a8 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=2250 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19ea9978 model=1 anim=0 frame=0 state=5000\n"
+        ],
+        "9": [
+          "unit=16777221 type=64 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e5b150 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19eaad98 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=3500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19eab2a0 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e4a1a0 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=3000 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19ea9e80 model=1 anim=0 frame=0 state=5000\n"
+        ],
+        "12": [
+          "unit=16777221 type=64 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e5b658 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19ea9470 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=5250 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19ea8f68 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19e49288 model=1 anim=0 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=3750 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19eab7a8 model=1 anim=0 frame=0 state=5000\n"
+        ]
+      },
+      "existing_save_opened_and_unchanged": true
+    },
+    "aoc": {
+      "edition": "aoc",
+      "passed": true,
+      "native_menu_counts": {
+        "2": {
+          "stable": 6
+        },
+        "3": {
+          "stable": 6
+        },
+        "4": {
+          "stable": 6
+        },
+        "5": {
+          "stable": 6
+        },
+        "6": {
+          "stable": 6
+        },
+        "7": {
+          "stable": 6
+        },
+        "8": {
+          "stable": 6
+        },
+        "9": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "10": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "11": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "12": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "13": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        },
+        "14": {
+          "stable": 6,
+          "siege": 6,
+          "tank": 5
+        }
+      },
+      "building_models": {
+        "7": [
+          "unit=16777221 type=64 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca84c90 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca84280 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=3500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1c8b6e88 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=1875 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca76a28 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=2250 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca883e8 model=1 anim=7 frame=0 state=5000\n"
+        ],
+        "9": [
+          "unit=16777221 type=64 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca874d0 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca879d8 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=3500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca87ee0 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=2500 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca74bf8 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=3000 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca8b638 model=1 anim=7 frame=0 state=5000\n"
+        ],
+        "12": [
+          "unit=16777221 type=64 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca83d78 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777222 type=63 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca85198 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777225 type=68 hp=5250 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca84788 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777227 type=54 hp=3125 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca77438 model=1 anim=7 frame=0 state=5000\n",
+          "unit=16777229 type=34 hp=3750 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca8bb40 model=1 anim=7 frame=0 state=5000\n"
+        ]
+      },
+      "existing_save_opened_and_unchanged": true
+    }
+  },
+  "placement": {
+    "ee": {
+      "placement_fields_verified": [
+        "dbbuttons.dat:0",
+        "dbtechtree.dat:0",
+        "Graphic size"
+      ],
+      "unchanged_building_menu_positions": [
+        34,
+        54,
+        63,
+        64,
+        68
+      ],
+      "random_map_scripts_unchanged": true,
+      "osorio_texture": "nh_stock_osorio",
+      "all_building_object_fields_match_except_recruitment_slots": true
+    },
+    "aoc": {
+      "placement_fields_verified": [
+        "dbbuttons.dat:0",
+        "dbtechtree.dat:0",
+        "Graphic size"
+      ],
+      "unchanged_building_menu_positions": [
+        34,
+        54,
+        63,
+        64,
+        68
+      ],
+      "random_map_scripts_unchanged": true,
+      "osorio_texture": "nh_stock_osorio",
+      "all_building_object_fields_match_except_recruitment_slots": true
+    }
+  },
+  "downloaded_external_sources": false
+}

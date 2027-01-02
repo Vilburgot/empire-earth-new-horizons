@@ -1,28 +1,28 @@
 {
   "passed": true,
   "default": "en",
-  "pairs": 62,
+  "pairs": 63,
   "chapters": 32,
-  "documents": 124,
+  "documents": 126,
   "links_checked": true,
   "evidence": [
     {
       "en": "README.md",
       "pt": "README.pt-BR.md",
-      "english_sha256": "9f452ecf9d28c43cc8d03aa4bb5e55c98a8069ecb24d47f4bae454354a0b358e",
-      "portuguese_sha256": "1bb826424556e318e2e8e9495710ed44ce9730acc121ef099110cc4be22d82d0"
+      "english_sha256": "f82c1235231de4a11036d33f11b8619aa7448a5c7d771943f3f96d8e45674ad1",
+      "portuguese_sha256": "e961bcbdb13ba97039339b8c953fa181e33adeedb2f3f0c6182a78716dc2ae6a"
     },
     {
       "en": "INSTALL.md",
       "pt": "INSTALL.pt-BR.md",
-      "english_sha256": "0a01054790f6779a4e05139df6ed0c51f6d470172ecdd09aca27e4602626c1d2",
-      "portuguese_sha256": "872f30ec2e89e444515d0a84d2905bc4dc0e094c1db8a9963f9c11921e9b6fd3"
+      "english_sha256": "3b5cc2f896c2ff0a637a9a149539c4bd90c7ba8e7966b87cecabe36f7d46b8ac",
+      "portuguese_sha256": "b4975a467277a56b919ce1e091aec532eb1a52653e8b3631edd54dacfa752501"
     },
     {
       "en": "CONTRIBUTING.md",
       "pt": "CONTRIBUTING.pt-BR.md",
-      "english_sha256": "ec6679bfb0ed64fc78654d693a10338adeffee7f260dd5fecdc2a03002dbc013",
-      "portuguese_sha256": "e55117da6ad6c58324f6e4e45d000a4590588d33810ae322068027559ab75a87"
+      "english_sha256": "01418014872dea40ec5445ec5f158038fbb615d3f990968c11aee6bbc88bb65a",
+      "portuguese_sha256": "dd343577fafb23b715b2e845ac75fcb312538f944445aaaa393c583805c7d424"
     },
     {
       "en": "NOTICE.md",
@@ -33,8 +33,8 @@
     {
       "en": "CHANGELOG.md",
       "pt": "CHANGELOG.pt-BR.md",
-      "english_sha256": "17feb55d046f5483b2c06a7bd12e903fc2fb713f6db828a29de8f1db7a971f51",
-      "portuguese_sha256": "ae801cd81a6b6ce04ff61166c038e77c17d141ed44f9e8ce335d07e9f7c0eb3d"
+      "english_sha256": "0f2cc14eb213b77ccf6de11f51647187a417e679dd41abf7051a1c7504f8c8b0",
+      "portuguese_sha256": "2686af585910b99de8cb3ac9ab707b5fd5eee6b8593fe45201f9d7a90a60355f"
     },
     {
       "en": "docs/en/01-historico.md",
@@ -153,8 +153,8 @@
     {
       "en": "docs/en/20-atualizacoes-manuais.md",
       "pt": "docs/20-atualizacoes-manuais.md",
-      "english_sha256": "7bb35dba30b793db068fc2372209ec0037f3da18f664c4db2a2a53d2d5258430",
-      "portuguese_sha256": "26cd04060fa6216ad343bfde10a1129431de33dd310ce641bc9e87bff30f7c4a"
+      "english_sha256": "8ce5c45c081ce851902654d798d2c5f30d7c9aaac6a8a8f824a44df525c2d0d5",
+      "portuguese_sha256": "f60b40edcf6a9f14cb511ce80406da597fc381f34db03d28d055f01c6019a783"
     },
     {
       "en": "docs/en/21-initiative-search-range.md",
@@ -171,8 +171,8 @@
     {
       "en": "docs/en/23-guia-de-funcoes-e-jogabilidade.md",
       "pt": "docs/23-guia-de-funcoes-e-jogabilidade.md",
-      "english_sha256": "b294251dab11568cc2cd1ecd003bc914d29d12b72b6738769e74455426b77310",
-      "portuguese_sha256": "cabcb6d5b6f4e4aff41e33ce44aa397d2900b0ea153507741bf1d373c7a0c6f8"
+      "english_sha256": "a1960251b5ded4ac000ea0b23dc88a8da7accd3d6c1da9726701cb6a608bce38",
+      "portuguese_sha256": "e6b8d3967b1b62d2b4f95ec5c8ea16407c30be101001e503d71e1e380ca024bf"
     },
     {
       "en": "docs/en/24-new-horizons-e-atualizacao-ageofai.md",
@@ -261,14 +261,14 @@
     {
       "en": "setup/licenses/README.en.md",
       "pt": "setup/licenses/README.md",
-      "english_sha256": "7c206bd9da9b4184cba59cd396613094c32ae05b78b039fe0212a8335a8984fe",
-      "portuguese_sha256": "381e562b562893c503930d9a11cecbd0b13a2ef88d26aa115094f6ecfeade26b"
+      "english_sha256": "5e63777fbc14589c18f099ccffc3c5a4907314bd62afe7d6b8bdb426338b4444",
+      "portuguese_sha256": "4bc0606304abee58bd102ce86f10b652398565901f11d242f3ddbe40dcfd4d5a"
     },
     {
       "en": "docs/README.md",
       "pt": "docs/README.pt-BR.md",
-      "english_sha256": "4be5b2d9908150e7e7dbe24bd2d30ec89891485718e7d9404b76ab4f1571abf8",
-      "portuguese_sha256": "baa3742633183c2f6040fd81de9cb3ba8d82f86894ba44609a20c3deb48f998b"
+      "english_sha256": "b46c448b4114b6b1de40c5eae334f57e94616ba864ffc035fd0414b919d3b04a",
+      "portuguese_sha256": "d53b59c9f736c0647f0fe48f6fb4bbd909a96c85d33e95b63c69939a52c0a59a"
     },
     {
       "en": "reports/release-2.5-notes.en.md",
@@ -297,8 +297,8 @@
     {
       "en": "docs/en/29-herois-por-epoca.md",
       "pt": "docs/29-herois-por-epoca.md",
-      "english_sha256": "a163bb1d8bda9907c98fff6877bd131b8c4afb2acfe72e94daadd9a023dca931",
-      "portuguese_sha256": "9590bb34302e9cfcdcda30b8e654ddcf3484ed4b1131eb735767673eee8bbcb0"
+      "english_sha256": "09ffc8511092de3bffa7d8f3c4b8f4f0c877313e6f220200cdf398be42f7974a",
+      "portuguese_sha256": "043d2fd79ac9884c1fde7942d59b816ee4059ab33e2c4f5172f269a6869dd28f"
     },
     {
       "en": "docs/en/30-unidades-modernizadas.md",
@@ -345,8 +345,8 @@
     {
       "en": "docs/en/31-citizen-orders-and-naval-exploration.md",
       "pt": "docs/31-citizen-orders-and-naval-exploration.md",
-      "english_sha256": "58592b844b36248bfb611a00c74f97e44aa178ab75fe24895341f1af0d22a1f4",
-      "portuguese_sha256": "18584e8b9d93a0c70fc950ae8c98e349e196a6a9314d0ce397ee5a3aaba3663a"
+      "english_sha256": "7261566dddcb7b69687d062afc731be8e40def4caf92c0f8c2bdb7e279a85b55",
+      "portuguese_sha256": "109340aa6147443b63d82982cc4a77b3eeab7a345ab0a0a5195f911d5aeb2208"
     },
     {
       "en": "docs/en/32-pesquisas-da-universidade.md",
@@ -357,8 +357,8 @@
     {
       "en": "reports/release-2.7.3-notes.md",
       "pt": "reports/release-2.7.3-notes.pt-BR.md",
-      "english_sha256": "16c899774bac234757d2744ad33a1b3a5858c573f93505833c5459cbf5e6957f",
-      "portuguese_sha256": "688503aa39685411ba493e7375c48d47c3f2800fb2715c3227f28bb5c559e80b"
+      "english_sha256": "ddd0cceb512b8033950508d25d40763e6086f4b34c0320d3615b6151d17a94b7",
+      "portuguese_sha256": "72aa4385f975cc5f3935c68e861b53fdab9c83f68cc6b7c32ca1cab35f3f45be"
     },
     {
       "en": "reports/release-2.7.4-notes.md",
@@ -375,8 +375,14 @@
     {
       "en": "reports/release-2.7.6-notes.md",
       "pt": "reports/release-2.7.6-notes.pt-BR.md",
-      "english_sha256": "a3e7251e7c7a4dc2cae33dca18db2d808533366eeb96299a678f0db0f3650e04",
-      "portuguese_sha256": "bc002484d23fe804841be1b992384224499bfaf8fd6c4f6922ac2922ace78c25"
+      "english_sha256": "d35011ef8e1fc131ba73369b94247e51850a0b0d65663480a3632fdfad096dc4",
+      "portuguese_sha256": "0abad811d924ee9909ae9485ee5a24314565d35269d12bfda7f4927b84de3b87"
+    },
+    {
+      "en": "reports/release-2.7.7-notes.md",
+      "pt": "reports/release-2.7.7-notes.pt-BR.md",
+      "english_sha256": "d0734ceb5ca2463c2fb0c3abb6b4330d21b5862abd0e9fb1bcf53e2a095a4a93",
+      "portuguese_sha256": "d765d4089e23c2cda4a13a6425be4815c3cc846708305237b991670cbc67a9db"
     }
   ],
   "official_license_texts_unchanged": true,

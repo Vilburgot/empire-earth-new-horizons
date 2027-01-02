@@ -1,0 +1,622 @@
+{
+  "ee": [
+    {
+      "id": 2,
+      "object": "Cav09 - Dragoon (gun)",
+      "graphic": "Dragoon Gun",
+      "model": "models\\men_cuirassier_07",
+      "triangles": 358,
+      "vertices": 309,
+      "frames": 45,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6700000166893005
+    },
+    {
+      "id": 11,
+      "object": "Arch06 - Cavalry Archer",
+      "graphic": "Cavarly Archer",
+      "model": "models\\men_cavarcher_04",
+      "triangles": 385,
+      "vertices": 326,
+      "frames": 81,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5600000023841858
+    },
+    {
+      "id": 34,
+      "object": "b  Barracks",
+      "graphic": "Barracks - 01",
+      "model": "models\\bld_barracks_01",
+      "triangles": 124,
+      "vertices": 141,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.7799999713897705
+    },
+    {
+      "id": 54,
+      "object": "b  Archery Range",
+      "graphic": "Archery Range - 03",
+      "model": "models\\bld_archery_03",
+      "triangles": 398,
+      "vertices": 529,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.850000023841858
+    },
+    {
+      "id": 60,
+      "object": "b  University",
+      "graphic": "University - Copper",
+      "model": "models\\bld_university_03",
+      "triangles": 431,
+      "vertices": 613,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.649999976158142
+    },
+    {
+      "id": 63,
+      "object": "b  Siege Factory",
+      "graphic": "SiegeWorkshop - Bronze",
+      "model": "models\\bld_siege_04",
+      "triangles": 559,
+      "vertices": 969,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.899999976158142
+    },
+    {
+      "id": 64,
+      "object": "b  Stable",
+      "graphic": "Stable - Copper",
+      "model": "models\\bld_stable_03",
+      "triangles": 364,
+      "vertices": 446,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.850000023841858
+    },
+    {
+      "id": 68,
+      "object": "b  Tank Factory",
+      "graphic": "Tank Factory - Atomic",
+      "model": "models\\bld_tankfactory_10",
+      "triangles": 338,
+      "vertices": 476,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.899999976158142
+    },
+    {
+      "id": 136,
+      "object": "Cav03 - Horseman",
+      "graphic": "Horseman",
+      "model": "models\\men_scout_03",
+      "triangles": 343,
+      "vertices": 271,
+      "frames": 54,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6600000262260437
+    },
+    {
+      "id": 139,
+      "object": "Cav06 - Knight",
+      "graphic": "Knight",
+      "model": "models\\men_bronzecavalry_04",
+      "triangles": 349,
+      "vertices": 285,
+      "frames": 50,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.2100000381469727
+    },
+    {
+      "id": 146,
+      "object": "10 AA - Tank",
+      "graphic": "AA Tank 1",
+      "model": "models\\gun_aahalftrack_10",
+      "triangles": 124,
+      "vertices": 268,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5699999928474426
+    },
+    {
+      "id": 153,
+      "object": "Tank10  Mk V",
+      "graphic": "Tank MKV",
+      "model": "models\\gun_ww1tank_10",
+      "triangles": 150,
+      "vertices": 218,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5
+    },
+    {
+      "id": 154,
+      "object": "Tank11 Panzer",
+      "graphic": "Panzer",
+      "model": "models\\gun_panzer_10",
+      "triangles": 108,
+      "vertices": 186,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5
+    },
+    {
+      "id": 155,
+      "object": "Tank12  M1A1",
+      "graphic": "M1",
+      "model": "models\\gun_m1_10",
+      "triangles": 134,
+      "vertices": 230,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.7699999809265137
+    },
+    {
+      "id": 157,
+      "object": "Tank13 Gladiator",
+      "graphic": "Gladiator Tank",
+      "model": "models\\gun_tanktwo_12",
+      "triangles": 116,
+      "vertices": 192,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.44999998807907104
+    },
+    {
+      "id": 385,
+      "object": "Tank11 Sherman",
+      "graphic": "Sherman Tank",
+      "model": "models\\gun_sherman_10",
+      "triangles": 174,
+      "vertices": 272,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 388,
+      "object": "Tank10 A7V",
+      "graphic": "Tank A7V",
+      "model": "models\\gun_sturm_10",
+      "triangles": 144,
+      "vertices": 226,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.625
+    },
+    {
+      "id": 392,
+      "object": "Tank12 Leopard",
+      "graphic": "Tank Leopard",
+      "model": "models\\gun_leopardtank_10c",
+      "triangles": 88,
+      "vertices": 154,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6869999766349792
+    },
+    {
+      "id": 602,
+      "object": "Gun Siege10 Howitzer Cannon",
+      "graphic": "Howitzer10",
+      "model": "models\\gun_howitzer_10",
+      "triangles": 105,
+      "vertices": 175,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 603,
+      "object": "Gun Siege13 Paladin Cannon",
+      "graphic": "Paladin",
+      "model": "models\\gun_infosiege_11",
+      "triangles": 106,
+      "vertices": 169,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 626,
+      "object": "13 AA Tank Skywatcher",
+      "graphic": "AA Gun 2",
+      "model": "models\\gun_aagun_11",
+      "triangles": 100,
+      "vertices": 162,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.44999998807907104
+    },
+    {
+      "id": 663,
+      "object": "Tank14 Centurion",
+      "graphic": "Centurion",
+      "model": "models\\gun_tankone_11",
+      "triangles": 96,
+      "vertices": 252,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.4099999964237213
+    }
+  ],
+  "aoc": [
+    {
+      "id": 2,
+      "object": "Cav09 - Dragoon (gun)",
+      "graphic": "Dragoon Gun",
+      "model": "models\\men_cuirassier_07",
+      "triangles": 358,
+      "vertices": 309,
+      "frames": 45,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6700000166893005
+    },
+    {
+      "id": 11,
+      "object": "Arch06 - Cavalry Archer",
+      "graphic": "Cavarly Archer",
+      "model": "models\\men_cavarcher_04",
+      "triangles": 385,
+      "vertices": 326,
+      "frames": 81,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5600000023841858
+    },
+    {
+      "id": 34,
+      "object": "b  Barracks",
+      "graphic": "Barracks - 01",
+      "model": "models\\bld_barracks_01",
+      "triangles": 124,
+      "vertices": 141,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.7799999713897705
+    },
+    {
+      "id": 54,
+      "object": "b  Archery Range",
+      "graphic": "Archery Range - 03",
+      "model": "models\\bld_archery_03",
+      "triangles": 398,
+      "vertices": 529,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.850000023841858
+    },
+    {
+      "id": 60,
+      "object": "b  University",
+      "graphic": "University - Copper",
+      "model": "models\\bld_university_03",
+      "triangles": 431,
+      "vertices": 613,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.649999976158142
+    },
+    {
+      "id": 63,
+      "object": "b  Siege Factory",
+      "graphic": "SiegeWorkshop - Bronze",
+      "model": "models\\bld_siege_04",
+      "triangles": 559,
+      "vertices": 969,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.899999976158142
+    },
+    {
+      "id": 64,
+      "object": "b  Stable",
+      "graphic": "Stable - Copper",
+      "model": "models\\bld_stable_03",
+      "triangles": 364,
+      "vertices": 446,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.850000023841858
+    },
+    {
+      "id": 68,
+      "object": "b  Tank Factory",
+      "graphic": "Tank Factory - Atomic",
+      "model": "models\\bld_tankfactory_10",
+      "triangles": 338,
+      "vertices": 476,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.899999976158142
+    },
+    {
+      "id": 136,
+      "object": "Cav03 - Horseman",
+      "graphic": "Horseman",
+      "model": "models\\men_scout_03",
+      "triangles": 343,
+      "vertices": 271,
+      "frames": 54,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6600000262260437
+    },
+    {
+      "id": 139,
+      "object": "Cav06 - Knight",
+      "graphic": "Knight",
+      "model": "models\\men_bronzecavalry_04",
+      "triangles": 349,
+      "vertices": 285,
+      "frames": 50,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 1.2100000381469727
+    },
+    {
+      "id": 146,
+      "object": "10 AA - Tank",
+      "graphic": "AA Tank 1",
+      "model": "models\\gun_aahalftrack_10",
+      "triangles": 124,
+      "vertices": 268,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5699999928474426
+    },
+    {
+      "id": 153,
+      "object": "Tank10  Mk V",
+      "graphic": "Tank MKV",
+      "model": "models\\gun_ww1tank_10",
+      "triangles": 150,
+      "vertices": 218,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5
+    },
+    {
+      "id": 154,
+      "object": "Tank11 Panzer",
+      "graphic": "Panzer",
+      "model": "models\\gun_panzer_10",
+      "triangles": 108,
+      "vertices": 186,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.5
+    },
+    {
+      "id": 155,
+      "object": "Tank12  M1A1",
+      "graphic": "M1",
+      "model": "models\\gun_m1_10",
+      "triangles": 134,
+      "vertices": 230,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.7699999809265137
+    },
+    {
+      "id": 157,
+      "object": "Tank13 Gladiator",
+      "graphic": "Gladiator Tank",
+      "model": "models\\gun_tanktwo_12",
+      "triangles": 116,
+      "vertices": 192,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.44999998807907104
+    },
+    {
+      "id": 385,
+      "object": "Tank11 Sherman",
+      "graphic": "Sherman Tank",
+      "model": "models\\gun_sherman_10",
+      "triangles": 174,
+      "vertices": 272,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 388,
+      "object": "Tank10 A7V",
+      "graphic": "Tank A7V",
+      "model": "models\\gun_sturm_10",
+      "triangles": 144,
+      "vertices": 226,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.625
+    },
+    {
+      "id": 392,
+      "object": "Tank12 Leopard",
+      "graphic": "Tank Leopard",
+      "model": "models\\gun_leopardtank_10c",
+      "triangles": 88,
+      "vertices": 154,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.6869999766349792
+    },
+    {
+      "id": 602,
+      "object": "Gun Siege10 Howitzer Cannon",
+      "graphic": "Howitzer10",
+      "model": "models\\gun_howitzer_10",
+      "triangles": 105,
+      "vertices": 175,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 603,
+      "object": "Gun Siege13 Paladin Cannon",
+      "graphic": "Paladin",
+      "model": "models\\gun_infosiege_11",
+      "triangles": 106,
+      "vertices": 169,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.550000011920929
+    },
+    {
+      "id": 626,
+      "object": "13 AA Tank Skywatcher",
+      "graphic": "AA Gun 2",
+      "model": "models\\gun_aagun_11",
+      "triangles": 100,
+      "vertices": 162,
+      "frames": 10,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.44999998807907104
+    },
+    {
+      "id": 663,
+      "object": "Tank14 Centurion",
+      "graphic": "Centurion Tank",
+      "model": "models\\gun_tankone_11",
+      "triangles": 96,
+      "vertices": 252,
+      "frames": 1,
+      "version": [
+        2,
+        0
+      ],
+      "in_game_scale": 0.4099999964237213
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+[
+  {
+    "title": "Mark I Male",
+    "producer": "tank",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_mark_i_male",
+    "profile": [
+      0.82,
+      1.84,
+      0.69,
+      "sidegun",
+      "diamond",
+      "flat",
+      0.37,
+      "british"
+    ]
+  },
+  {
+    "title": "Medium Mark A Whippet",
+    "producer": "tank",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_medium_mark_a_whippet",
+    "profile": [
+      0.7,
+      1.61,
+      0.67,
+      "casemate",
+      "tracked",
+      "stepped",
+      0.25,
+      "british"
+    ]
+  },
+  {
+    "title": "Renault FT",
+    "producer": "tank",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_renault_ft",
+    "profile": [
+      0.58,
+      1.37,
+      0.75,
+      "small",
+      "tracked",
+      "stepped",
+      0.3,
+      "french"
+    ]
+  },
+  {
+    "title": "Schneider CA1",
+    "producer": "tank",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_schneider_ca1",
+    "profile": [
+      0.75,
+      1.62,
+      0.67,
+      "sidegun",
+      "tracked",
+      "stepped",
+      0.29,
+      "french"
+    ]
+  },
+  {
+    "title": "Saint-Chamond",
+    "producer": "tank",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_saint_chamond",
+    "profile": [
+      0.79,
+      1.92,
+      0.63,
+      "casemate",
+      "tracked",
+      "flat",
+      0.47,
+      "french"
+    ]
+  },
+  {
+    "title": "Rolls-Royce 1914 Armoured Car",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_rolls_royce_1914_armoured_car",
+    "profile": [
+      0.68,
+      1.47,
+      0.72,
+      "round",
+      "car4",
+      "stepped",
+      0.24,
+      "british"
+    ]
+  },
+  {
+    "title": "Austin Series 2",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_austin_series_2",
+    "profile": [
+      0.73,
+      1.49,
+      0.76,
+      "box",
+      "car4",
+      "flat",
+      0.24,
+      "british"
+    ]
+  },
+  {
+    "title": "Minerva Armoured Car",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_minerva_armoured_car",
+    "profile": [
+      0.62,
+      1.49,
+      0.58,
+      "shield",
+      "car4",
+      "stepped",
+      0.24,
+      "french"
+    ]
+  },
+  {
+    "title": "Garford-Putilov",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_garford_putilov",
+    "profile": [
+      0.85,
+      1.64,
+      0.77,
+      "casemate",
+      "car4",
+      "flat",
+      0.47,
+      "german"
+    ]
+  },
+  {
+    "title": "Lanchester 1914 Armoured Car",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_lanchester_1914_armoured_car",
+    "profile": [
+      0.7,
+      1.53,
+      0.72,
+      "round",
+      "car4",
+      "stepped",
+      0.25,
+      "british"
+    ]
+  },
+  {
+    "title": "Pierce-Arrow AA Lorry",
+    "producer": "siege",
+    "first_epoch": 9,
+    "last_epoch": 9,
+    "model": "nh_arm_pierce_arrow_aa_lorry",
+    "profile": [
+      0.81,
+      1.79,
+      0.64,
+      "shield",
+      "car4",
+      "stepped",
+      0.48,
+      "british"
+    ]
+  },
+  {
+    "title": "T-34-85",
+    "producer": "tank",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_t_34_85",
+    "profile": [
+      0.75,
+      1.56,
+      0.72,
+      "cast",
+      "tracked",
+      "flat",
+      0.59,
+      "soviet"
+    ]
+  },
+  {
+    "title": "Churchill Mk VII",
+    "producer": "tank",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_churchill_mk_vii",
+    "profile": [
+      0.79,
+      1.88,
+      0.83,
+      "box",
+      "tracked",
+      "flat",
+      0.45,
+      "british"
+    ]
+  },
+  {
+    "title": "Cromwell IV",
+    "producer": "tank",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_cromwell_iv",
+    "profile": [
+      0.75,
+      1.66,
+      0.73,
+      "box",
+      "tracked",
+      "flat",
+      0.49,
+      "british"
+    ]
+  },
+  {
+    "title": "Matilda II",
+    "producer": "tank",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_matilda_ii",
+    "profile": [
+      0.76,
+      1.64,
+      0.74,
+      "round",
+      "tracked",
+      "stepped",
+      0.39,
+      "british"
+    ]
+  },
+  {
+    "title": "Panther Ausf. G",
+    "producer": "tank",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_panther_ausf_g",
+    "profile": [
+      0.82,
+      1.68,
+      0.77,
+      "angular",
+      "tracked",
+      "flat",
+      0.65,
+      "german"
+    ]
+  },
+  {
+    "title": "M8 Greyhound",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_m8_greyhound",
+    "profile": [
+      0.72,
+      1.51,
+      0.67,
+      "round",
+      "car6",
+      "stepped",
+      0.43,
+      "us"
+    ]
+  },
+  {
+    "title": "Sd.Kfz. 234/2 Puma",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_sd_kfz_234_2_puma",
+    "profile": [
+      0.75,
+      1.56,
+      0.69,
+      "angular",
+      "car8",
+      "flat",
+      0.55,
+      "german"
+    ]
+  },
+  {
+    "title": "M3 Half-track Gun Motor Carriage",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_m3_half_track_gun_motor_carriage",
+    "profile": [
+      0.72,
+      1.59,
+      0.7,
+      "shield",
+      "halftrack",
+      "stepped",
+      0.57,
+      "us"
+    ]
+  },
+  {
+    "title": "Daimler Armoured Car",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_daimler_armoured_car",
+    "profile": [
+      0.67,
+      1.38,
+      0.7,
+      "angular",
+      "car4",
+      "flat",
+      0.36,
+      "british"
+    ]
+  },
+  {
+    "title": "SU-76M",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_su_76m",
+    "profile": [
+      0.67,
+      1.55,
+      0.56,
+      "casemate",
+      "tracked",
+      "flat",
+      0.62,
+      "soviet"
+    ]
+  },
+  {
+    "title": "Jagdpanzer 38",
+    "producer": "siege",
+    "first_epoch": 10,
+    "last_epoch": 10,
+    "model": "nh_arm_jagdpanzer_38",
+    "profile": [
+      0.68,
+      1.41,
+      0.58,
+      "casemate",
+      "tracked",
+      "flat",
+      0.59,
+      "german"
+    ]
+  },
+  {
+    "title": "Engesa EE-T1 Osorio",
+    "producer": "tank",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_engesa_osorio",
+    "profile": [
+      0.84,
+      1.65,
+      0.75,
+      "angular",
+      "tracked",
+      "flat",
+      0.85,
+      "osorio"
+    ]
+  },
+  {
+    "title": "Challenger 1",
+    "producer": "tank",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_challenger_1",
+    "profile": [
+      0.86,
+      1.73,
+      0.79,
+      "angular",
+      "tracked",
+      "flat",
+      0.81,
+      "british"
+    ]
+  },
+  {
+    "title": "Centurion Mk 5",
+    "producer": "tank",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_centurion_mk_5",
+    "profile": [
+      0.86,
+      1.69,
+      0.83,
+      "cast",
+      "tracked",
+      "stepped",
+      0.72,
+      "british"
+    ]
+  },
+  {
+    "title": "T-55",
+    "producer": "tank",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_t_55",
+    "profile": [
+      0.79,
+      1.48,
+      0.68,
+      "round",
+      "tracked",
+      "flat",
+      0.75,
+      "soviet"
+    ]
+  },
+  {
+    "title": "AMX-30B",
+    "producer": "tank",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_amx_30b",
+    "profile": [
+      0.83,
+      1.52,
+      0.74,
+      "cast",
+      "tracked",
+      "flat",
+      0.77,
+      "french"
+    ]
+  },
+  {
+    "title": "Engesa EE-9 Cascavel",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_engesa_ee_9_cascavel",
+    "profile": [
+      0.74,
+      1.57,
+      0.72,
+      "angular",
+      "car6",
+      "stepped",
+      0.59,
+      "brazil"
+    ]
+  },
+  {
+    "title": "AMX-10 RC",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_amx_10_rc",
+    "profile": [
+      0.8,
+      1.65,
+      0.72,
+      "angular",
+      "car6",
+      "flat",
+      0.71,
+      "french"
+    ]
+  },
+  {
+    "title": "FV101 Scorpion",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_fv101_scorpion",
+    "profile": [
+      0.66,
+      1.41,
+      0.62,
+      "angular",
+      "tracked",
+      "flat",
+      0.48,
+      "british"
+    ]
+  },
+  {
+    "title": "BMP-1",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_bmp_1",
+    "profile": [
+      0.74,
+      1.63,
+      0.61,
+      "small",
+      "tracked",
+      "flat",
+      0.39,
+      "soviet"
+    ]
+  },
+  {
+    "title": "Wiesel 1 MK20",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_wiesel_1_mk20",
+    "profile": [
+      0.62,
+      1.28,
+      0.6,
+      "small",
+      "tracked",
+      "stepped",
+      0.39,
+      "german"
+    ]
+  },
+  {
+    "title": "Panhard AML-90",
+    "producer": "siege",
+    "first_epoch": 11,
+    "last_epoch": 11,
+    "model": "nh_arm_panhard_aml_90",
+    "profile": [
+      0.68,
+      1.4,
+      0.67,
+      "angular",
+      "car4",
+      "stepped",
+      0.48,
+      "french"
+    ]
+  },
+  {
+    "title": "Leopard 2A6",
+    "producer": "tank",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_leopard_2a6",
+    "profile": [
+      0.86,
+      1.71,
+      0.75,
+      "wedge",
+      "tracked",
+      "flat",
+      0.88,
+      "german"
+    ]
+  },
+  {
+    "title": "Challenger 2",
+    "producer": "tank",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_challenger_2",
+    "profile": [
+      0.91,
+      1.73,
+      0.78,
+      "angular",
+      "tracked",
+      "flat",
+      0.82,
+      "british"
+    ]
+  },
+  {
+    "title": "Leclerc Series 2",
+    "producer": "tank",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_leclerc_series_2",
+    "profile": [
+      0.84,
+      1.58,
+      0.72,
+      "wedge",
+      "tracked",
+      "flat",
+      0.79,
+      "french"
+    ]
+  },
+  {
+    "title": "T-90A",
+    "producer": "tank",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_t_90a",
+    "profile": [
+      0.81,
+      1.54,
+      0.66,
+      "angular",
+      "tracked",
+      "flat",
+      0.78,
+      "soviet"
+    ]
+  },
+  {
+    "title": "Type 99",
+    "producer": "tank",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_type_99",
+    "profile": [
+      0.85,
+      1.62,
+      0.7,
+      "wedge",
+      "tracked",
+      "flat",
+      0.81,
+      "modern"
+    ]
+  },
+  {
+    "title": "M1128 Stryker MGS",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_m1128_stryker_mgs",
+    "profile": [
+      0.83,
+      1.68,
+      0.72,
+      "small",
+      "car8",
+      "flat",
+      0.67,
+      "us"
+    ]
+  },
+  {
+    "title": "B1 Centauro",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_b1_centauro",
+    "profile": [
+      0.84,
+      1.76,
+      0.74,
+      "angular",
+      "car8",
+      "flat",
+      0.76,
+      "sand"
+    ]
+  },
+  {
+    "title": "CV9040",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_cv9040",
+    "profile": [
+      0.8,
+      1.62,
+      0.76,
+      "angular",
+      "tracked",
+      "flat",
+      0.61,
+      "modern"
+    ]
+  },
+  {
+    "title": "M2A3 Bradley",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_m2a3_bradley",
+    "profile": [
+      0.84,
+      1.61,
+      0.84,
+      "angular",
+      "tracked",
+      "stepped",
+      0.48,
+      "us"
+    ]
+  },
+  {
+    "title": "FV510 Warrior",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_fv510_warrior",
+    "profile": [
+      0.85,
+      1.59,
+      0.83,
+      "box",
+      "tracked",
+      "stepped",
+      0.47,
+      "british"
+    ]
+  },
+  {
+    "title": "BMP-3",
+    "producer": "siege",
+    "first_epoch": 12,
+    "last_epoch": 12,
+    "model": "nh_arm_bmp_3",
+    "profile": [
+      0.81,
+      1.54,
+      0.71,
+      "cast",
+      "tracked",
+      "flat",
+      0.56,
+      "soviet"
+    ]
+  },
+  {
+    "title": "K2 Black Panther",
+    "producer": "tank",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_k2_black_panther",
+    "profile": [
+      0.84,
+      1.65,
+      0.72,
+      "wedge",
+      "tracked",
+      "flat",
+      0.8,
+      "modern"
+    ]
+  },
+  {
+    "title": "Type 10",
+    "producer": "tank",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_type_10",
+    "profile": [
+      0.82,
+      1.52,
+      0.7,
+      "wedge",
+      "tracked",
+      "flat",
+      0.75,
+      "modern"
+    ]
+  },
+  {
+    "title": "Merkava Mk 4",
+    "producer": "tank",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_merkava_mk_4",
+    "profile": [
+      0.88,
+      1.72,
+      0.75,
+      "angular",
+      "tracked",
+      "stepped",
+      0.79,
+      "sand"
+    ]
+  },
+  {
+    "title": "M1A2 SEPv3",
+    "producer": "tank",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_m1a2_sepv3",
+    "profile": [
+      0.89,
+      1.72,
+      0.78,
+      "wedge",
+      "tracked",
+      "flat",
+      0.84,
+      "us"
+    ]
+  },
+  {
+    "title": "Leopard 2A7",
+    "producer": "tank",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_leopard_2a7",
+    "profile": [
+      0.88,
+      1.74,
+      0.77,
+      "wedge",
+      "tracked",
+      "flat",
+      0.88,
+      "german"
+    ]
+  },
+  {
+    "title": "EBRC Jaguar",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_ebrc_jaguar",
+    "profile": [
+      0.78,
+      1.61,
+      0.81,
+      "angular",
+      "car6",
+      "stepped",
+      0.62,
+      "french"
+    ]
+  },
+  {
+    "title": "Puma IFV",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_puma_ifv",
+    "profile": [
+      0.88,
+      1.65,
+      0.78,
+      "wedge",
+      "tracked",
+      "stepped",
+      0.57,
+      "german"
+    ]
+  },
+  {
+    "title": "Centauro II",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_centauro_ii",
+    "profile": [
+      0.86,
+      1.76,
+      0.76,
+      "angular",
+      "car8",
+      "flat",
+      0.8,
+      "sand"
+    ]
+  },
+  {
+    "title": "M1296 Dragoon",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_m1296_dragoon",
+    "profile": [
+      0.84,
+      1.7,
+      0.84,
+      "small",
+      "car8",
+      "flat",
+      0.57,
+      "us"
+    ]
+  },
+  {
+    "title": "ASCOD 2 IFV",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_ascod_2_ifv",
+    "profile": [
+      0.83,
+      1.6,
+      0.8,
+      "angular",
+      "tracked",
+      "stepped",
+      0.57,
+      "modern"
+    ]
+  },
+  {
+    "title": "Boxer RCT30",
+    "producer": "siege",
+    "first_epoch": 13,
+    "last_epoch": 14,
+    "model": "nh_arm_boxer_rct30",
+    "profile": [
+      0.89,
+      1.74,
+      0.88,
+      "angular",
+      "car8",
+      "stepped",
+      0.5,
+      "german"
+    ]
+  }
+]
