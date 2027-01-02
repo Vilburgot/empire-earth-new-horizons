@@ -4,6 +4,12 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.7
+
+Starting in the Digital Age, open the Cyber Factory and Cyber Laboratory. Each building offers 15 new robots per epoch. Advancing replaces the choices in the production menu. You keep the robots you already built. That gives you 60 new units in Empire Earth and 90 in The Art of Conquest.
+
+Version 2.7.7 also adds 55 armoured vehicles, six mounted units and updated building designs as you advance. [Release guide](reports/release-2.7.7-notes.md)
+
 ## 2.7.6
 
 - Added ten University studies in every epoch from the Copper Age. Effects include faster gathering and more hit points for specific units or buildings. Completed research carries forward. [University guide](docs/en/32-pesquisas-da-universidade.md).

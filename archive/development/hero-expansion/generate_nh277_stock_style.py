@@ -44,7 +44,7 @@ class Mesh:
 
     def polygon(self, pts, material, uv=None):
         if uv is None:
-            uv=[(.08,.10),(.92,.10),(.92,.90),(.08,.90)] if len(pts)==4 else [
+            uv=[(.06,.94),(.94,.94),(.94,.06),(.06,.06)] if len(pts)==4 else [
                 (.5+.42*math.cos(math.tau*i/len(pts)),.5+.42*math.sin(math.tau*i/len(pts))) for i in range(len(pts))]
         for i in range(1,len(pts)-1):
             tri=(pts[0],pts[i],pts[i+1])
@@ -66,7 +66,7 @@ class Mesh:
         self.shell(ring,ring,z,z+h,panel,panel if cap is None else cap)
 
     def tube(self,x,y,z,length,radius,material):
-        n=6
+        n=4 if radius<.024 or radius>.05 or material==3 else 5
         a=[(x+math.cos(math.tau*i/n)*radius,y,z+math.sin(math.tau*i/n)*radius) for i in range(n)]
         b=[(u,v+length,q) for u,v,q in a]
         self.polygon(b[::-1],material)
@@ -75,7 +75,7 @@ class Mesh:
             self.polygon([a[i],b[i],b[j],a[j]],material)
 
     def wheel(self,x,y,z,width,radius,material):
-        n=6
+        n=5
         a=[(x,y+math.cos(math.tau*i/n)*radius,z+math.sin(math.tau*i/n)*radius) for i in range(n)]
         b=[(u+width,v,q) for u,v,q in a]
         self.polygon(a[::-1] if x<0 else b,material)
@@ -84,117 +84,276 @@ class Mesh:
             self.polygon([a[i],a[j],b[j],b[i]],3)
 
 
-def tank_mesh(spec):
+def tank_mesh(spec,title):
     w,l,h,turret,layout,nose,barrel,paint=spec
     m=Mesh()
-    track=w*.228
-    x=(w-track)/2
-    wheels={'car4':2,'car6':3,'car8':4,'halftrack':2}.get(layout,0)
-    if wheels:
-        wheel_scale=l*.133 if wheels==2 else l*.105
-        for side in (-1,1):
+    def hull(x,y,z,a,b,c,mat=0,taper=.88):
+        m.shell(trim(x,y,a,b,min(a,b)*.09),trim(x,y,a*taper,b*taper,min(a,b)*.075),z,z+c,mat,1)
+    def track(x,y,a,b,c):
+        # Six-sided track run, with upswept front and rear and continuous road wheels
+        pts=[(-.39,.01),(.36,.01),(.50,.57),(.45,1),(-.46,1),(-.5,.46)]
+        sides=[]
+        for sign in (-1,1):
+            side=[(x+sign*a/2,y+u*b,v*c) for u,v in pts]
+            sides.append(side)
+            if sign*x>0:
+                uv=[(u+.5,.89-.78*v) for u,v in pts]
+                m.polygon(side[::sign],4,uv[::sign])
+        for i in range(6):
+            j=(i+1)%6
+            m.polygon([sides[0][i],sides[0][j],sides[1][j],sides[1][i]],3)
+    def gun(x,y,z,b,r):
+        m.tube(x,y,z,b,r,5)
+        if b>.5:
+            m.tube(x,y+b*.92,z,b*.092,r*1.33,3)
+    wheels={'car4':2,'car6':3,'car8':4,'halftrack':1}.get(layout,0)
+    for s in (-1,1):
+        if not wheels:
+            c=h*(.89 if layout=='diamond' else .43)
+            track(w*.395*s,0,w*.21,l,c)
+        else:
+            if layout=='halftrack':track(w*.402*s,-.19*l,w*.185,l*.62,h*.41)
+            radius=min(h*.248,l*(.113 if wheels<3 else .097))
             for i in range(wheels):
-                m.wheel(side*(w*.49)-track*.26,l*(-.365+.73*i/(wheels-1)),h*.21,track*.56,wheel_scale,4)
-    else:
-        for side in (-1,1):
-            side_x=x*side
-            ring=trim(side_x,-.025,track,l*.97,l*.042)
-            m.shell(ring,ring,.015,h*.39,3,3)
-            for side_visible in (-1,1):
-                tx=side_x+side_visible*(track*.5+.001)
-                m.polygon([(tx,-l*.44,.025),(tx,l*.44,.025),(tx,l*.44,h*.33),(tx,-l*.44,h*.33)],4)
+                y=l*(.32-.66*i/max(1,wheels-1))
+                if wheels==4 and i in (1,2): y*=1.24
+                m.wheel(w*(.452*s-.068),y,radius*.89,w*.136,radius,7)
     if layout=='diamond':
-        lower=trim(0,0,w*.64,l*.91,l*.045)
-        upper=trim(0,-.05,w*.62,l*.82,l*.10)
-    elif layout=='halftrack':
-        lower=trim(0,.025,w*.86,l*.96,l*.04)
-        upper=trim(0,-.07,w*.75,l*.77,l*.05)
-    else:
-        lower=trim(0,-.02,w*.91,l*.94,l*.049)
-        upper=trim(0,-.05,w*.86,l*.80,l*.051)
-    m.shell(lower,upper,h*.19,h*.56,0,1)
-    top=h*.56
-    if nose=='stepped':
-        m.shell(trim(0,l*.20,w*.78,l*.42,l*.032),trim(0,l*.18,w*.62,l*.37,l*.041),top,top+h*.15,2,1)
-    width=w*(.69 if turret!='small' else .49)
-    length=l*(.48 if turret in ('box','casemate','shield') else .35)
-    center=l*(.06 if turret in ('cast','wedge','angular') else -.07)
-    corner=length*(.185 if turret in ('cast','wedge','round') else .062)
+        hull(0,0,h*.16,w*.65,l*.86,h*.59)
+        m.block(0,l*.25,h*.75,w*.51,l*.16,h*.25,2,1)
+        for s in (-1,1):
+            m.block(w*.51*s,0,h*.22,w*.30,l*.31,h*.42,0,1)
+            gun(w*.584*s,l*.144,h*.44,barrel*1.08,.035)
+        return m
+    car=layout=='car4' and barrel<.5
+    top=h*(.49 if car else .555)
+    hull(0,-.015,h*.18,w*.87,l*.92,top-h*.18,0,.86 if not car else .94)
+    if car and title!="Austin Series 2":
+        m.block(0,l*.28,top,w*.56,l*.33,h*.137,0,1)
+        m.block(0,l*.449,h*.248,w*.44,.016,h*.32,8)
+        for s in (-1,1):m.block(s*w*.388,0,h*.463,w*.215,l*.89,.028,2,1)
+    elif nose=='stepped':
+        m.block(0,l*.265,top,w*.613,l*.227,h*.107,0,1)
+    if title=='Austin Series 2':
+        for s in (-1,1):
+            hull(s*w*.218,-l*.089*s,top,w*.42,l*.225,h*.433,2)
+            gun(s*w*.218,l*(.108-.089*s),h*.74,barrel,.016)
+        return m
     if turret=='sidegun':
-        for side in (-1,1):
-            m.block(side*w*.37,0,top-h*.10,w*.24,l*.34,h*.21,2,1)
-            m.tube(side*w*.37,l*.17,top+h*.035,barrel*.58,.025,5)
-    else:
-        height=h*(.38 if turret!='casemate' else .28)
-        lower=trim(0,center,width,length,corner)
-        shift=-length*.08 if turret in ('wedge','angular') else 0
-        upper=trim(0,center+shift,width*(.72 if turret in ('cast','wedge','round') else .91),
-                   length*(.76 if turret in ('cast','wedge','angular') else .93),corner*.83)
-        m.shell(lower,upper,top,top+height,2,1)
-        m.tube(.015,center+length*.40,top+height*.46,barrel,.027 if layout!='car4' else .017,5)
-        if turret in ('wedge','cast','angular'):
-            m.block(-width*.24,center-length*.17,top+height*.98,width*.25,length*.30,h*.045,0,6)
+        m.block(0,-.02,top,w*.82,l*.67,h*.334,2,1)
+        gun(w*.264,l*.30,h*.678,barrel*1.48,.023)
+        return m
+    cast=turret in ('round','cast')
+    long=turret in ('box','casemate','shield')
+    rear=title.startswith(('Merkava','BMP','M1128','Medium Mark','Renault','SU-76','M3 Half','Pierce','Garford'))
+    y=l*(-.172 if rear else -.102 if car or nose=='stepped' else .056 if not long else 0)
+    a=w*(.46 if turret=='small' else .77 if long or turret=='wedge' else .679)
+    b=l*(.45 if long else .26 if car else .358)
+    k=min(a,b)*(.29 if cast else .145 if turret=='wedge' else .072)
+    ht=h*(.298 if turret=='casemate' else .431 if car else .369)
+    slope=.694 if cast or turret=='wedge' else .859 if turret=='angular' else .948
+    delta=-b*.083 if turret in ('wedge','angular') else 0
+    lower=trim(0,y,a,b,k)
+    upper=trim(0,y+delta,a*slope,b*slope,k*slope)
+    if title.startswith(('Leopard','K2','Type 10')):
+        upper[2:4]=[(a*.47,y+b*.05),(a*.28,y+b*.32)]
+        upper[4:6]=[(-a*.28,y+b*.32),(-a*.47,y+b*.05)]
+    if turret=='wedge':
+        lower[2:4]=[(a*.5,y+b*.106),(a*.32,y+b*.54)]
+        lower[4:6]=[(-a*.32,y+b*.54),(-a*.5,y+b*.106)]
+    m.shell(lower,upper,top,top+ht,2,1)
+    gun(0,y+b*.341,top+.48*ht,barrel,.017 if car else .027)
+    if len(m.triangles)<=162 and (wheels or len(m.triangles)<=123):
+        m.block(-a*.164,y-b*.119,top+ht,a*.291,b*.29,h*.058,2,6)
+    if not wheels:
+        m.block(0,y+b*.353,top+.26*ht,w*.202,b*.248,.478*ht,0,2)
+        if not rear: m.block(0,-l*.301,top,w*.484,l*.179,.015,0,8)
+        if barrel>.65:
+            for s in (-1,1):m.block(s*w*.426,-.015,h*.32,w*.154,l*.856,h*.184,0,1)
+    if title.startswith(('M1A2','Challenger','Leopard','Merkava','Leclerc','Type 99','Panther')):
+        m.block(0,y-b*.52,top+.26*ht,a*.84,b*.206,ht*.48,8,0)
+    elif title.startswith(('T-55','T-90','T-34')):
+        for sign in (-1,1):
+            m.tube(sign*w*.339,-l*.405,top+.026,l*.25,.053,0)
+    elif title.startswith(('M2A3','Puma IFV','BMP-3','CV9040','FV510')):
+        m.block(-a*.46,y,top+.45*ht,.122,.264,.102,8,0)
+    elif title.startswith(('Pierce','M3 Half')):
+        m.block(0,y+b*.40,top+.20*ht,a*1.15,.038,ht*1.14,0,1)
     return m
 
+def vehicle_sheet(paint):
+    t=atlas(paint)
+    p=ImageDraw.Draw(t)
+    for r,c in zip((15,12,9,7,4,2),('#13130f','#302f29','#181816','#84836b','#4c503b','#b3ad89')):
+        p.ellipse((112-r,48-r,112+r,48+r),c)
+    for x in range(1,31,3):
+        p.line((x,66,x,93),'#1a1b15',2)
+        p.line((x+1,66,x+1,93),'#918c76')
+    p.rectangle((1,33,30,62),fill='#312f28')
+    for y in (35,59):
+        p.line((1,y,30,y),'#8b8675',2)
+        for x in range(1,31,3):p.point((x,y),'#272720')
+    for x in (4,10,16,22,28):
+        for r,c in ((3,'#15150f'),(2,'#a09e7c'),(1,'#413d30')):
+            p.ellipse((x-r,48-3*r,x+r,48+3*r),c)
+    if paint!='osorio':
+        for x in (4,36,68):
+            for y,c in ((3,'#a0997c'),(27,'#393932')):
+                p.line((x,y,x+23,y),c)
+        p.rectangle((76,12,83,15),fill='#21231f',outline='#b7af92')
+        p.ellipse((69,36,90,58),outline='#23241b',width=2)
+        p.line((72,40,87,40),'#b3b095')
+    for x in range(64,96):
+        for y in range(32):
+            a=int(sum(t.getpixel((x,y)))/3)
+            t.putpixel((x,y),(min(244,a+82),)*3)
+    return t
 
 def roof(m,x,y,z,w,l,h,mat):
-    p=[(x-w/2,y-l/2,z),(x+w/2,y-l/2,z),(x+w/2,y+l/2,z),(x-w/2,y+l/2,z)]
-    a=(x,y-l/2,z+h);b=(x,y+l/2,z+h)
-    m.polygon([p[0],p[3],b,a],mat)
-    m.polygon([p[1],a,b,p[2]],mat)
-    m.polygon([p[0],a,p[1]],7)
-    m.polygon([p[3],p[2],b],7)
-
+    a,b=x-w/2,x+w/2
+    c,d=y-l/2,y+l/2
+    p,q,r,s=(a,c,z),(b,c,z),(b,d,z),(a,d,z)
+    u,v=(x,c,z+h),(x,d,z+h)
+    m.polygon([p,u,v,s],mat)
+    m.polygon([q,r,v,u],mat)
+    m.polygon([p,q,u],7)
+    m.polygon([r,s,v],7)
 
 def building_mesh(kind,tier):
     m=Mesh()
-    factory=kind in ('siege','tank')
-    w=1.46 if factory else 1.32
-    d=1.30 if factory else 1.20
-    m.block(0,0,0,w+.13,d+.12,.045,11,11,.035)
-    sides=.36 if factory else .29
-    panel=[7,8,9][tier]
-    roofmat=[10,6,15][tier]
-    width=w/2-sides/2
-    for side in (-1,1):
-        x=width*side
-        m.block(x,-.08,.046,sides,d-.155,.48,panel)
-        m.block(side*w/2,-.08,.06,.034,d-.119,.065,11)
-        side_x=side*(w/2+.003)
-        for y in (-.43,-.13,.17):
-            m.polygon([(side_x,y-.082,.28),(side_x,y+.082,.28),(side_x,y+.082,.39),(side_x,y-.082,.39)],12)
-        m.block(x,-d/2+.02,.19,sides*.88,.02,.23,13 if factory else 12)
-    m.block(0,.34,.05,w-.02,.31,.42,panel)
-    m.block(0,-.09,.485,w+.06,d-.08,.055,roofmat)
-    if tier<2:
-        roof(m,0,-.10,.54,w+.10,d-.045,.20 if tier==0 else .15,roofmat)
-    else:
-        m.shell(trim(0,-.12,w+.10,d-.06,.070),trim(0,-.15,w-.12,d-.27,.055),.52,.67,9,15)
-        m.block(0,-.18,.672,.39,.42,.024,12)
-    for x in (-.34,.34):
-        m.block(x,-.32,.047,.055,.12,.35,11)
-    m.block(0,-.43,.365,.77,.31,.035,roofmat)
+    B=m.block
+    wall=[7,8,9][tier]
+    tile=[10,6,15][tier]
+    B(0,0,-.012,1.06,1.06,.042,11,11,.04)
+    for i,(pts,uv,mat) in enumerate(m.triangles):
+        if all(z>.029 for x,y,z in pts):
+            m.triangles[i]=(pts,[(.5+x*.83,.5+y*.83) for x,y,z in pts],mat)
+    def hall(x,y,w,d,h,gable=True):
+        B(x,y,.03,w,d,h,wall,11)
+        B(x,y,.03,w+.014,d+.014,.04,11)
+        B(x,y,h+.02,w+.026,d+.026,.025,2,tile)
+        if gable and tier!=2:
+            roof(m,x,y,h+.045,w+.04,d+.04,w*.33,tile)
+        else:
+            m.shell(trim(x,y,w+.015,d+.015,.032),trim(x,y,w-.04,d-.04,.03),h+.045,h+.099,9,tile)
+            B(x,y,h+.099,w*.55,d*.60,.012,6,12)
+    def gate(x,y,w,h):
+        B(x,y,.034,w,.022,h,13)
+        for i in (-1,1): B(x+i*w*.51,y,.03,.021,.038,h+.02,6)
+        B(x,y,.03+h,w+.05,.043,.024,6)
+    def stack(x,y,h):
+        m.shell(trim(x,y,.103,.103,.028),trim(x,y,.061,.061,.018),.25,h,wall,3)
+        for z in (h-.12,h-.028): B(x,y,z,.077,.077,.028,6,3)
+    def fence(a,b,y):
+        for x in (a,(a+b)/2,b): B(x,y,.03,.022,.022,.125,7)
+        for z in (.07,.127): B((a+b)/2,y,z,b-a,.016,.018,13)
     if kind=='archery':
-        for x in (-.39,0,.39):
-            m.block(x,.49,.045,.063,.055,.26,7)
-            m.polygon([(x-.092,.521,.17),(x+.092,.521,.17),(x+.092,.521,.345),(x-.092,.521,.345)],14)
-        m.polygon([(-.12,-.58,.385),(.12,-.58,.385),(.12,-.58,.48),(-.12,-.58,.48)],14)
+        # Side pavilion, open firing lanes and a sheltered target gallery.
+        hall(-.341,0,.289,.894,.247)
+        gate(-.34,.451,.165,.167)
+        B(.137,-.415,.03,.676,.112,.221,wall)
+        B(.14,-.385,.251,.717,.218,.024,tile)
+        for x in (-.083,.14,.363):
+            B(x,-.335,.065,.032,.04,.169,7)
+            B(x,-.304,.081,.161,.021,.156,14,6)
+            B(x,.115,.031,.012,.735,.006,10)
+            B(x,.335,.036,.17,.095,.047,13)
+        for y in (-.23,.06,.39): B(.475,y,.03,.029,.032,.167,6)
+        for z in (.085,.157): B(.475,.08,z,.02,.65,.017,7)
+        if tier==2:
+            for x in (-.14,.425): B(x,.31,.05,.022,.03,.192,6)
+            B(.14,.314,.242,.61,.166,.025,9,12)
     elif kind=='stable':
-        for x in (-.43,-.14,.15,.44):
-            m.block(x,.47,.046,.046,.04,.23,7)
-        m.block(0,.47,.20,.89,.028,.042,7)
-        m.block(0,.47,.13,.89,.028,.037,7)
-    elif factory:
-        for side in (-1,1):
-            m.block(side*.47,.26,.72,.083,.082,.36 if tier==1 else .23,6)
-            m.block(side*.47,.26,.72+(.36 if tier==1 else .23),.100,.100,.035,11,.0)
-        for x in (-.19,.19):
-            m.block(x,-.48,.047,.112,.36,.023,6)
+        hall(-.266,-.119,.401,.67,.236)
+        hall(.214,-.30,.502,.30,.205)
+        for x in (-.366,-.17): gate(x,.219,.138,.157)
+        fence(-.46,.051,.462)
+        fence(.216,.47,.462)
+        for y in (-.13,.14,.434): B(.47,y,.03,.023,.023,.125,7)
+        for z in (.07,.127): B(.47,.15,z,.018,.60,.018,13)
+        B(.237,-.087,.03,.261,.077,.063,7,12)
+        for x in (.101,.342): B(x,-.135,.03,.023,.025,.19,7)
+        B(.213,-.112,.22,.324,.103,.015,tile)
+    elif kind=='barracks':
+        for x in (-.31,.31):
+            hall(x,-.035,.29,.804,.272)
+            gate(x,.37,.144,.166)
+            for y in (-.321,-.095,.131): B(x+(.146 if x>0 else -.146),y,.161,.016,.153,.088,12)
+        hall(0,-.306,.319,.31,.405,False)
+        B(0,.416,.03,.019,.019,.49,6)
+        B(.082,.416,.396,.16,.009,.106,2)
+        for i in range(3): B(0,-.085-i*.023,.03+i*.015,.252,.046,.016,11)
     else:
-        for x in (-.24,.24):
-            m.polygon([(x-.076,-.55,.21),(x+.076,-.55,.21),(x+.076,-.55,.46),(x-.076,-.55,.46)],13)
+        siege=kind=='siege'
+        if siege:
+            hall(-.267,-.03,.39,.812,.349)
+            gate(-.267,.38,.258,.24)
+            hall(.167,-.269,.448,.348,.285,False)
+            for x,h in ((.065,.837),(.272,.696)):stack(x,-.305,h)
+            # Field gun pointing into the yard
+            for x in (.128,.272): m.wheel(x,.164,.095,.029,.074,4)
+            B(.215,.109,.097,.15,.263,.06,6)
+            m.tube(.215,.119,.166,.326,.028,5)
+            B(.215,.164,.128,.201,.026,.113,6)
+            for i in range(3): B(.423,.03+i*.096,.03,.069,.083,.075,13)
+        else:
+            for x in (-.219,.219):
+                hall(x,-.102,.406,.676,.344)
+                gate(x,.236,.302,.245)
+                for t in (-.105,.105): B(x+t,.368,.031,.036,.25,.012,6)
+            # Travelling overhead gantry with an offset hoist
+            for x in (-.445,.445): B(x,.38,.03,.041,.065,.435,6)
+            B(0,.38,.465,.953,.081,.065,6,2)
+            B(.137,.38,.436,.124,.104,.056,2)
+            B(.137,.38,.296,.012,.014,.14,3)
+            B(.137,.38,.281,.049,.032,.023,5)
+            stack(-.319,-.336,.714)
+            B(.22,-.23,.35,.227,.216,.202,8,6)
     return m
 
+def architecture():
+    sheet=Image.new('RGB',(256,256))
+    rng=random.Random(277)
+    for k,c in enumerate([(80,80,75)]*3+[(32,29,23),(49,46,36),(53,56,47),(76,83,87),(139,76,45),(157,145,119),(144,161,170),(139,59,31),(110,103,85),(32,53,62),(100,68,41),(142,109,61),(62,89,113)]):
+        def tint(d):return tuple(max(0,min(255,v+d)) for v in c)
+        t=Image.new('RGB',(64,64),c)
+        p=ImageDraw.Draw(t)
+        if k==2:
+            p.rectangle((0,0,63,63),(205,205,205))
+        if k in (7,8,11):
+            h={7:5,8:10,11:16}[k]
+            for j,y in enumerate(range(0,64,h)):
+                for x in range(-(j%2)*h,64,h*2):
+                    p.rectangle((x,y,x+2*h-1,y+h-1),tint(rng.randint(-17,14)),tint(-39))
+                    p.line((x+1,y+1,x+2*h-2,y+1),tint(23))
+        if k in (7,8,9,12):
+            for x in range(5,57,14):
+                p.rectangle((x,16,x+11,38),(29,24,21),(226,204,156))
+                for j in (0,1):
+                    for a in (0,1):
+                        p.rectangle((x+2+a*5,18+j*10,x+5+a*5,25+j*10),(67+25*j,92+20*j,106+23*j))
+                p.line((x,39,x+12,39),(42,34,30),2)
+            for y in (5,47,58):
+                p.line((0,y,63,y),tint(-54),2)
+                p.line((0,y+1,63,y+1),tint(42))
+        if k in (6,10,15,13):
+            for x in range(0,64,6):
+                p.line((x,0,x,63),tint(-47),2)
+                p.line((x+2,0,x+2,63),tint(46))
+            for y in range(0,64,8 if k==10 else 24):
+                p.line((0,y,63,y),tint(-30))
+                p.line((0,y+1,63,y+1),tint(24))
+            if k==13:
+                for x in (6,32,57): p.line((x,4,x,60),tint(-56),3)
+                for y in (6,55):p.line((3,y,60,y),tint(-45),4)
+        if k in (14,4):
+            for r,col in zip((26,24,19,13,8,4),([(42,35,21),(229,214,161),(44,46,48),(228,211,163),(159,41,21),(241,208,116)] if k==14 else [tint(v) for v in (-31,27,-12,12,-24,42)])):
+                p.ellipse((32-r,32-r,32+r,32+r),col)
+        arr=np.array(t,dtype=float)
+        arr+=np.random.default_rng(k).normal(0,7,(64,64,1))
+        arr-=np.maximum(0,np.arange(64)[:,None,None]-45)*1.8
+        sheet.paste(Image.fromarray(np.uint8(np.clip(arr,0,255))),(64*(k%4),64*(k//4)))
+    return sheet
 
 def atlas(paint):
     dark,light,shadow=SHADES[paint]
@@ -273,20 +432,30 @@ def normal(tri):
 
 
 def native_mesh(name,mesh,paint):
-    vertices={}
     order=[]
-    for tri,uv,mat in mesh.triangles:
-        n=normal(tri)
-        for point,(u,v) in zip(tri,uv):
-            tex=((mat%4+u)/4,(mat//4+1-v)/4)
-            item=tuple(round(t,6) for t in (*point,*n,*tex))
-            order.append(vertices.setdefault(item,len(vertices)))
-    verts=list(vertices)
+    verts=[]
+    parts=[]
+    for team in (False,True):
+        vertices={}
+        start=len(order)//3
+        for tri,uv,mat in mesh.triangles:
+            n=normal(tri)
+            if (mat==2)!=team:continue
+            assert math.isclose(math.hypot(*n),1)
+            for point,(u,v) in zip(tri,uv):
+                tex=((mat%4+u)/4,(mat//4+1-v)/4)
+                item=tuple(round(t,6) for t in (*point,*n,*tex))
+                order.append(vertices.setdefault(item,len(vertices)))
+        count=len(order)//3-start
+        assert count and max(order[start*3:])<len(vertices),name
+        parts.append((start,count,len(verts),len(vertices)))
+        verts.extend(vertices)
     n=len(mesh.triangles)
-    b=bytearray(b'SSMF'+struct.pack('<HH7I',2,0,n,len(verts),0,1,1,0,1))
-    b+=string('Scene Root')+struct.pack('<3f',0,0,.3)
+    b=bytearray(b'SSMF'+struct.pack('<HH7I',2,0,n,len(verts),0,2,1,0,1))
+    b+=string(name)+struct.pack('<3f',0,0,.3)
     b+=struct.pack('<I',n)+struct.pack(f'<{n*3}I',*order)
-    b+=string(name)+struct.pack('<5I',0,0,n,0,len(verts))+string(f'textures\\nh_stock_{paint}')
+    for label,part in zip(('','player color'),parts):
+        b+=string(label)+struct.pack('<5I',0,*part)+string('textures'+chr(92)+'nh_stock_'+paint)
     flat=[f for row in verts for f in row]
     bounds=[min(v[i] for v in verts) for i in range(3)]+[max(v[i] for v in verts) for i in range(3)]
     b+=struct.pack('<f',max(bounds[i+3]-bounds[i] for i in range(3)))
@@ -310,7 +479,7 @@ def icon(mesh,sheet,size=256):
     flat=np.concatenate([a for a,_,_,_ in converted],axis=0)
     low=flat[:,:2].min(axis=0)
     high=flat[:,:2].max(axis=0)
-    scale=size*.78/max(high-low)
+    scale=size*.89/max(high-low)
     origin=np.asarray((size*.5,size*.49))-(low+high)*.5*scale
     y,x=np.ogrid[:size,:size]
     glow=np.maximum(0, 1-((x-size*.46)/(size*.70))**2-((y-size*.38)/(size*.63))**2)
@@ -339,7 +508,7 @@ def icon(mesh,sheet,size=256):
         pixels=canvas[y0:y1+1,x0:x1+1]
         tx=np.minimum(31,np.maximum(0,(32*(uv[0,0]*u+uv[1,0]*v+uv[2,0]*t)).astype(int)))
         ty=np.minimum(31,np.maximum(0,(32*(uv[0,1]*u+uv[1,1]*v+uv[2,1]*t)).astype(int)))
-        strength=max(.67,min(1.25,.84+.11*n[0]-.25*n[1]+.41*n[2]))
+        strength=max(.76,min(1.46,.99+.11*n[0]-.25*n[1]+.41*n[2]))
         sample=texture[tile//4*32+ty,tile%4*32+tx]*strength
         pixels[good]=np.uint8(np.clip(sample[good],0,255))
         db[good]=z[good]
@@ -348,14 +517,26 @@ def icon(mesh,sheet,size=256):
 
 def generate():
     OUT.mkdir(parents=True,exist_ok=True)
-    sheets={paint:atlas(paint) for paint in SHADES}
+    sheets={paint:architecture() if paint=="building" else vehicle_sheet(paint) for paint in SHADES}
     for paint,im in sheets.items():
         (OUT/f'nh_stock_{paint}.sst').write_bytes(sst(im))
-    catalog=json.loads((WORK/'work/nh277-armor-roster.json').read_bytes())
+    roster=WORK/'work/nh277-armor-roster.json'
+    if not roster.is_file(): roster=WORK/'catalogs/nh277-armor-roster.json'
+    catalog=json.loads(roster.read_bytes())
     assets=[]
     for row in catalog:
         name=row['model'];spec=row['profile'];paint=spec[-1]
-        assets.append((name,tank_mesh(spec),paint,row))
+        mesh=tank_mesh(spec,row["title"])
+        # Limit team color to turret shoulders, leaving the armor plate visible.
+        for i,(pts,uv,k) in enumerate(mesh.triangles):
+            x,y,z=normal(pts)
+            if k==2 and (abs(x)<.14 or abs(y)<.14) and y>-.98 and row['profile'][3]!='sidegun':
+                mesh.triangles[i]=(pts,uv,0)
+        if not any(k==2 for _,_,k in mesh.triangles): raise ValueError(row['title'])
+        scale=.77 if row["first_epoch"]>9 else .86
+        mesh.triangles=[([tuple(c*scale for c in v) for v in pts],uv,k) for pts,uv,k in mesh.triangles]
+        assert all(sum(x*x for x in normal(tri))>.99 for tri,_,_ in mesh.triangles)
+        assets.append((name,mesh,paint,row))
     for name in ('archery','stable','siege','tank','barracks'):
         for i,label in enumerate(('masonry','atomic','digital')):
             assets.append((f'nh_{name}_{label}',building_mesh(name,i),'building',
@@ -364,13 +545,17 @@ def generate():
     for name,mesh,paint,row in assets:
         data,vertices=native_mesh(name,mesh,paint)
         triangle_count=len(mesh.triangles)
-        limit=600 if 'building' in row else 220
+        limit=600 if 'building' in row else 174
         assert triangle_count<=limit,(name,triangle_count)
         (OUT/f'{name}.cem').write_bytes(data)
-        thumb=icon(mesh,sheets[paint])
+        preview=sheets[paint].resize((128,128))
+        for x in range(64,96):
+            for y in range(32):
+                v=preview.getpixel((x,y))[0]
+                preview.putpixel((x,y),(int(.24*v),int(.42*v),v))
+        thumb=icon(mesh,preview)
         (OUT/f'but_{name}.sst').write_bytes(sst(thumb.resize((64,64),Image.Resampling.LANCZOS)))
-        if name in ('nh_engesa_osorio','nh_archery_atomic','nh_archery_digital','nh_tank_atomic','nh_stable_digital'):
-            thumb.save(OUT/f'{name}.png')
+        thumb.save(OUT/f'{name}.png')
         report.append(dict(row,model=name,texture=f'nh_stock_{paint}',triangles=triangle_count,vertices=vertices,frames=1))
     (OUT/'model-report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print(len(assets),'meshes,',len(catalog),'armoured vehicles,',len(assets)-len(catalog),'building models')

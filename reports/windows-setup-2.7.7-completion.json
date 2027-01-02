@@ -4,16 +4,16 @@
     "version": "2.7.7",
     "preview": false,
     "installer": "EmpireEarthNewHorizons-Setup-2.7.7.exe",
-    "bytes": 124370741,
-    "sha256": "e81585cb1a8f4cee89f3afcf478e55a70935948b4b8dd8a420ba189c11c67ec8",
+    "bytes": 147982115,
+    "sha256": "9f85ae6f4caa5aba0a692cf7b659ee7af06d99224f46230e83ee00f957693c3e",
     "upstream_commit": "0dbb8919dae9dc8f6cbb5180f1f636cb599566da",
-    "ageofai_sha256": "308a5181db6c081b43e895e5294c8d11e24d2f9036eead1da76cb50b28720515"
+    "ageofai_sha256": "d00a59a9abe1cb6560b7b90d9f68fa70eb46608ae35c3835b542abf63f2c6479"
   },
   "express": {
     "passed": true,
     "vanilla_installed_verified_and_restored": true,
     "same_offline_exe": true,
-    "exact_preview_sha256": "e81585cb1a8f4cee89f3afcf478e55a70935948b4b8dd8a420ba189c11c67ec8",
+    "exact_preview_sha256": "9f85ae6f4caa5aba0a692cf7b659ee7af06d99224f46230e83ee00f957693c3e",
     "compatibility_276_matches_published_manifest": true,
     "installed_on_real_game": false,
     "previous_installers_run": false
@@ -93,7 +93,16 @@
           "unit=16777229 type=34 hp=3750 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=19eab7a8 model=1 anim=0 frame=0 state=5000\n"
         ]
       },
-      "existing_save_opened_and_unchanged": true
+      "existing_save_opened_and_unchanged": true,
+      "robots": {
+        "loaded": 60,
+        "ultron_recruited": true,
+        "regeneration_from_240000": 240500,
+        "production_menus_per_epoch": [
+          15,
+          15
+        ]
+      }
     },
     "aoc": {
       "edition": "aoc",
@@ -174,7 +183,16 @@
           "unit=16777229 type=34 hp=3750 speed=0.0000 maxspeed=0.0000 area=0.0000 gfx=1ca8bb40 model=1 anim=7 frame=0 state=5000\n"
         ]
       },
-      "existing_save_opened_and_unchanged": true
+      "existing_save_opened_and_unchanged": true,
+      "robots": {
+        "loaded": 90,
+        "ultron_recruited": true,
+        "regeneration_from_240000": 240500,
+        "production_menus_per_epoch": [
+          15,
+          15
+        ]
+      }
     }
   },
   "placement": {
@@ -213,5 +231,40 @@
       "all_building_object_fields_match_except_recruitment_slots": true
     }
   },
-  "downloaded_external_sources": false
+  "downloaded_external_sources": false,
+  "passed": true,
+  "installer_sha256": "9f85ae6f4caa5aba0a692cf7b659ee7af06d99224f46230e83ee00f957693c3e",
+  "vanilla": true,
+  "update_regression_tests_passed": 8,
+  "managed_versions_with_bundled_compatibility_manifests": [
+    "2.0.0",
+    "2.1.0",
+    "2.2.0",
+    "2.3.0",
+    "2.4.0",
+    "2.5.0",
+    "2.6.0",
+    "2.7.0",
+    "2.7.1",
+    "2.7.2",
+    "2.7.3",
+    "2.7.4",
+    "2.7.5",
+    "2.7.6"
+  ],
+  "art": {
+    "armour": [
+      84,
+      171
+    ],
+    "buildings": [
+      288,
+      416
+    ],
+    "robots": [
+      251,
+      474
+    ],
+    "Ultron": 812
+  }
 }

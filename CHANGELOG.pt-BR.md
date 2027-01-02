@@ -4,6 +4,12 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.7
+
+A partir da Era Digital, abra a Cyber Factory (fábrica de robôs) e o Cyber Laboratory (laboratório de robótica). Cada prédio oferece 15 robôs novos por época. Quando você avança, as opções mudam e os robôs que já estão no mapa continuam com você. São 60 unidades adicionais em Empire Earth e 90 em The Art of Conquest.
+
+A 2.7.7 também inclui 55 blindados, seis opções de cavalaria e prédios que mudam de aparência com o avanço das épocas. [Guia da versão](reports/release-2.7.7-notes.pt-BR.md)
+
 ## 2.7.6
 
 - A Universidade ganhou dez pesquisas por época desde a Idade do Cobre. Elas aceleram a coleta ou aumentam os pontos de vida de prédios e unidades específicos. Os efeitos continuam nas épocas seguintes. [Guia da Universidade](docs/32-pesquisas-da-universidade.md).

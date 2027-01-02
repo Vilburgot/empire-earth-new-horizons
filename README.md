@@ -10,6 +10,12 @@ Empire Earth: New Horizons is a mod for **Empire Earth and The Art of Conquest**
 
 The project was formerly Empire Earth Gold Customizations. Its repository is now [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), with redirection from the old URL. Historical releases, filenames and the `.ee-gold-customizations` maintenance folder retain the old identity for installation and backup compatibility.
 
+## 2.7.7
+
+Starting in the Digital Age, open the Cyber Factory and Cyber Laboratory. Each building offers 15 new robots per epoch. Advancing replaces the choices in the production menu. You keep the robots you already built. That gives you 60 new units in Empire Earth and 90 in The Art of Conquest.
+
+Version 2.7.7 also adds 55 armoured vehicles, six mounted units and updated building designs as you advance. [Release guide](reports/release-2.7.7-notes.md)
+
 Version **2.7.0** adds ten recruitable characters per epoch, with 140 in Empire Earth and 150 in Art of Conquest. Recruit them through the Barracks and Archery Range. The release also updates the Age of AI base to `afa962e8`. [Character guide](docs/en/29-herois-por-epoca.md) · [Age of AI changes](docs/en/27-atualizacao-ageofai-afa962e8.md).
 
 Version **2.7.1** rebuilds the models, textures and icons of those characters to match the original units. The repository also has a tool that [modernizes the original units](docs/en/30-unidades-modernizadas.md) from your own copy of the game; it runs separately from the installer.
@@ -30,11 +36,11 @@ Version **2.7.5** fixes a crash when loading a save and moves the rally flag nex
 
 ## Install and update
 
-**[Download Windows installer 2.7.6](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.6)** · **[Installation and update guide](INSTALL.md)**
+**[Download Windows installer 2.7.7](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.7)** · **[Installation and update guide](INSTALL.md)**
 
 The offline installer includes the complete roster, both original New Horizons ambulance models, Age of AI and all additional voice lines. It requires a compatible game installation.
 
-Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.7.5**.
+Use the latest EXE for a clean installation of compatible vanilla games or a direct update from any managed release from **2.0.0 through 2.7.6**.
 
 Updates are **always manual**: download the new EXE from GitHub, choose the same folder and click **Instalar / atualizar** (install/update). Managed versions from 2.0.0 are recognized, INI preferences are retained and the original backup is preserved. **Voltar versão** rolls back the last update; **Desinstalar** restores the state before the first managed installation. There are no background version checks, downloads or updates.
 

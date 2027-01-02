@@ -2,6 +2,20 @@
 
 **English** | [Português (Brasil)](../23-guia-de-funcoes-e-jogabilidade.md)
 
+## 2.7.7
+
+### Robots and Ultron
+
+Starting in the Digital Age, open the Cyber Factory and Cyber Laboratory. Each building offers 15 new robots per epoch. Advancing replaces the choices in the production menu. You keep the robots you already built. That gives you 60 new units in Empire Earth and 90 in The Art of Conquest.
+
+Pick a Recon for speed or a Sentinel to hold the front line. Four-legged Siege units can fire from farther away but take longer to reload. Stalkers and Lancers combine mobility with ranged fire. Titans trade speed for durability. Variants share a chassis within each family and differ in weapons, cost and stats.
+
+In the final epoch, look for Ultron at the Cyber Laboratory. He takes Singularity Titan’s Nano Age slot in the base game. In the expansion you get Singularity Titan in the Nano Age and Ultron in the Space Age. Set aside 25,000 gold, 30,000 iron and three minutes of game time. Ultron has 250,000 HP, 2,500 attack and 13 range. He recovers 500 HP per regeneration cycle. You can build more than one.
+
+Tests in both editions covered the menus in each epoch, model loading and Ultron’s production, cost and regeneration. Balance in prolonged battles still needs playtesting.
+
+[Release guide](../../reports/release-2.7.7-notes.md)
+
 Empire Earth: New Horizons, formerly Gold Customizations, is a community expansion for Empire Earth Gold, comprising Empire Earth and The Art of Conquest, abbreviated here as AoC. It works alongside Age of AI, by Grille and contributors, which provides the integration base used by this addon. The complete installer includes that base with the Gold extension; no separate Age of AI installation is needed.
 
 The addon expands match-start choices, unlocks transports and special units, and reduces repetitive mining management. It also adds voice lines and controls for deciding how independently villagers can act. The rules below describe version 2.6.0.

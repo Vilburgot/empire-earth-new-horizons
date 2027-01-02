@@ -10,6 +10,12 @@ Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest**
 
 O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
 
+## 2.7.7
+
+A partir da Era Digital, abra a Cyber Factory (fábrica de robôs) e o Cyber Laboratory (laboratório de robótica). Cada prédio oferece 15 robôs novos por época. Quando você avança, as opções mudam e os robôs que já estão no mapa continuam com você. São 60 unidades adicionais em Empire Earth e 90 em The Art of Conquest.
+
+A 2.7.7 também inclui 55 blindados, seis opções de cavalaria e prédios que mudam de aparência com o avanço das épocas. [Guia da versão](reports/release-2.7.7-notes.pt-BR.md)
+
 A versão **2.7.0** acrescenta dez personagens recrutáveis por época, com 140 no Empire Earth e 150 no Art of Conquest. Recrute-os no Barracks e no Archery Range. A versão também atualiza a base do Age of AI para `afa962e8`. [Guia dos personagens](docs/29-herois-por-epoca.md) · [Mudanças do Age of AI](docs/27-atualizacao-ageofai-afa962e8.md).
 
 A versão **2.7.1** refaz os modelos, as texturas e os ícones desses personagens para acompanhar as unidades originais. O repositório também tem uma ferramenta que [moderniza as unidades originais](docs/30-unidades-modernizadas.md) a partir da sua cópia do jogo; ela roda separada do instalador.
@@ -30,11 +36,11 @@ A **2.7.5** corrige uma queda ao carregar partidas salvas e coloca a bandeira ao
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.7.6](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.6)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
+**[Baixar o instalador Windows 2.7.7](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.7)** · **[Guia de instalação e updates](INSTALL.pt-BR.md)**
 
 O instalador offline inclui o elenco completo, os dois modelos de ambulância do próprio New Horizons, o Age of AI e todas as falas adicionais. É necessária uma instalação compatível do jogo.
 
-Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.5**.
+Use o EXE mais recente para instalar no jogo original compatível ou atualizar diretamente de qualquer versão gerenciada da **2.0.0 à 2.7.6**.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 

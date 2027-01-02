@@ -9,14 +9,14 @@
     {
       "en": "README.md",
       "pt": "README.pt-BR.md",
-      "english_sha256": "f82c1235231de4a11036d33f11b8619aa7448a5c7d771943f3f96d8e45674ad1",
-      "portuguese_sha256": "e961bcbdb13ba97039339b8c953fa181e33adeedb2f3f0c6182a78716dc2ae6a"
+      "english_sha256": "72f7187c92c13a4d58c4b7975af0274092d52fd327ab2140383b8567995c00ef",
+      "portuguese_sha256": "cd24e735a69cc2ced0cb63e7400dd196e92f3ff3b71caf374e59f1b0c7677edc"
     },
     {
       "en": "INSTALL.md",
       "pt": "INSTALL.pt-BR.md",
-      "english_sha256": "3b5cc2f896c2ff0a637a9a149539c4bd90c7ba8e7966b87cecabe36f7d46b8ac",
-      "portuguese_sha256": "b4975a467277a56b919ce1e091aec532eb1a52653e8b3631edd54dacfa752501"
+      "english_sha256": "77de4c98c7e03fcf953d6cb640bd920832ee07b4f85e3cb9778b52720c431754",
+      "portuguese_sha256": "f542871afb0cb53c2f28739deb29e7af66da4b42cdcd122a702babbd25f89710"
     },
     {
       "en": "CONTRIBUTING.md",
@@ -33,8 +33,8 @@
     {
       "en": "CHANGELOG.md",
       "pt": "CHANGELOG.pt-BR.md",
-      "english_sha256": "0f2cc14eb213b77ccf6de11f51647187a417e679dd41abf7051a1c7504f8c8b0",
-      "portuguese_sha256": "2686af585910b99de8cb3ac9ab707b5fd5eee6b8593fe45201f9d7a90a60355f"
+      "english_sha256": "5af07b9cfa03a08a997c7b1ebbbdb98414859ce7733603159b3c568a0f73e768",
+      "portuguese_sha256": "764fc210ee9b75cacdf948c5b63cc90bb9c64060cd4174af3482afcf2752291e"
     },
     {
       "en": "docs/en/01-historico.md",
@@ -171,8 +171,8 @@
     {
       "en": "docs/en/23-guia-de-funcoes-e-jogabilidade.md",
       "pt": "docs/23-guia-de-funcoes-e-jogabilidade.md",
-      "english_sha256": "a1960251b5ded4ac000ea0b23dc88a8da7accd3d6c1da9726701cb6a608bce38",
-      "portuguese_sha256": "e6b8d3967b1b62d2b4f95ec5c8ea16407c30be101001e503d71e1e380ca024bf"
+      "english_sha256": "789d684fd71e5f7e6acfce4e4d20e7bdf52ac2b74e900d1c60b3262ca7f46422",
+      "portuguese_sha256": "16b224a1d3b2b8d0fa0fed9962a2ac37038ef72b17c60c693dbe88e6b00477a7"
     },
     {
       "en": "docs/en/24-new-horizons-e-atualizacao-ageofai.md",
@@ -381,8 +381,8 @@
     {
       "en": "reports/release-2.7.7-notes.md",
       "pt": "reports/release-2.7.7-notes.pt-BR.md",
-      "english_sha256": "d0734ceb5ca2463c2fb0c3abb6b4330d21b5862abd0e9fb1bcf53e2a095a4a93",
-      "portuguese_sha256": "d765d4089e23c2cda4a13a6425be4815c3cc846708305237b991670cbc67a9db"
+      "english_sha256": "5e9dffeff4a3fa8685bcf048889b530f649672a6d8e95ad1db11d5a9d330e56d",
+      "portuguese_sha256": "8830bc15e1770849469f62ad8a7ab7d31b1fe068ac72b0e08c26909e563835c2"
     }
   ],
   "official_license_texts_unchanged": true,

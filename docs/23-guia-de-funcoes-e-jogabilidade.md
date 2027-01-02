@@ -2,6 +2,20 @@
 
 [English](en/23-guia-de-funcoes-e-jogabilidade.md) | **Português (Brasil)**
 
+## 2.7.7
+
+### Robôs e Ultron
+
+A partir da Era Digital, abra a Cyber Factory (fábrica de robôs) e o Cyber Laboratory (laboratório de robótica). Cada prédio oferece 15 robôs novos por época. Quando você avança, as opções mudam e os robôs que já estão no mapa continuam com você. São 60 unidades adicionais em Empire Earth e 90 em The Art of Conquest.
+
+Se precisar chegar depressa ao combate, procure um Recon. Para aguentar fogo na linha de frente, use um Sentinel. Os quadrúpedes Siege têm alcance para atacar de longe, mas demoram mais para recarregar. Stalker e Lancer combinam mobilidade e tiro a distância. A linha Titan troca velocidade por resistência. As variantes de cada família compartilham o chassi e variam em armamento, custo e atributos.
+
+Na última era, o Cyber Laboratory oferece Ultron. No jogo base ele ocupa a vaga de Singularity Titan na Era Nano. Na expansão, Singularity Titan continua na Era Nano e Ultron chega na Era Espacial. Reserve 25.000 de ouro, 30.000 de ferro e três minutos de jogo para produzi-lo. Ele tem 250.000 pontos de vida, 2.500 de ataque, alcance 13 e recupera 500 de vida por ciclo. Você pode produzir mais de um.
+
+Os testes nas duas edições conferiram os menus em cada época, o carregamento dos modelos e a produção, o custo e a regeneração de Ultron. Ainda falta avaliar o equilíbrio em batalhas longas.
+
+[Guia da versão](../reports/release-2.7.7-notes.pt-BR.md)
+
 Empire Earth: New Horizons, anteriormente Gold Customizations, é uma expansão comunitária para Empire Earth Gold, que reúne Empire Earth e The Art of Conquest, abreviado aqui como AoC. Funciona junto ao Age of AI, projeto de Grille e colaboradores que fornece a base de integração usada pelo complemento. O instalador completo inclui essa base com a extensão Gold; não é necessário instalar o Age of AI separado.
 
 O complemento amplia as opções de início de partida, libera transportes e unidades especiais e reduz parte do trabalho repetitivo de mineração. Também acrescenta falas e controles para o jogador decidir quanto os aldeões podem agir por conta própria. As regras abaixo descrevem a versão 2.6.0.
