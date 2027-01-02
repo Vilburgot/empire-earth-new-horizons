@@ -12,7 +12,7 @@ Se uma construção ficar sem trabalhadores, o mod procura um cidadão livre que
 
 Cidadãos podem se defender de até dois inimigos fracos nas redondezas, incluindo sacerdotes. Precisam de pelo menos cinco cidadãos ao alcance e três para cada inimigo. A ordem de coleta ou construção fica na fila do jogo para que eles voltem ao trabalho. Uma nova ordem ou o botão **Parar** pode substituir a fila.
 
-**Rally Idle Citizens** é a bandeira logo à esquerda do botão de localizar cidadãos ociosos. Clique na bandeira para selecionar quem está sem trabalho. Depois, clique com o botão direito em terreno livre para marcar onde o grupo vai se reunir. Cidadãos com trabalho ou ordem na fila continuam na tarefa.
+**Rally Idle Citizens** é a bandeira logo à esquerda do botão de localizar cidadãos ociosos. Clique na bandeira para selecionar quem está sem trabalho. Depois, clique com o botão direito em terreno livre para marcar onde o grupo vai se reunir. Cidadãos com trabalho ou ordem na fila continuam na tarefa. Desde a 2.7.6, o instalador monta o relevo branco da bandeira com a textura original do jogo.
 
 Na 2.7.5, o clique triplo usa a unidade que o jogo selecionou. Antes, o mod podia procurar uma unidade sob o mouse enquanto uma partida salva estava carregando, o que podia derrubar o Art of Conquest.
 
@@ -28,7 +28,7 @@ A recuperação automática dos barcos, a defesa dos cidadãos e a retomada de o
 
 ## Vozes
 
-Cada herói tem cinco falas originais em inglês para seleção e cinco para confirmar ordens. As falas fazem referência ao cenário, aos objetivos e às táticas do personagem e usam vozes sintéticas. O instalador inclui os WAVs e as ligações de cada fala com o jogo. São 1.400 falas para 140 heróis no Empire Earth e 1.500 falas para 150 heróis no The Art of Conquest. Desde a 2.7.4, as 520 falas das personagens femininas são geradas com a voz Microsoft Zira do Windows; as 980 masculinas usam eSpeak NG.
+Cada herói tem cinco falas originais em inglês para seleção e cinco para confirmar ordens. As falas fazem referência ao cenário, aos objetivos e às táticas do personagem e usam vozes sintéticas. O instalador inclui os WAVs e as ligações de cada fala com o jogo. São 1.400 falas para 140 heróis no Empire Earth e 1.500 falas para 150 heróis no The Art of Conquest. Na 2.7.6, as 520 falas foram refeitas com 52 vozes do Piper VCTK, uma para cada heroína. As 980 falas masculinas usam eSpeak NG. O modelo Piper usa o corpus CSTR VCTK (CC BY 4.0). [CSTR VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) · [Piper voice model card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/vctk/medium/MODEL_CARD).
 
 O instalador aceita tanto o jogo base compatível quanto uma instalação gerenciada anterior. Os arquivos de voz e as alterações nas tabelas do jogo vêm no mesmo EXE.
 

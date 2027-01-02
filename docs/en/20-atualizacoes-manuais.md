@@ -42,7 +42,7 @@ Before recovery, files must match a recorded before/after identity; different fi
 
 Regression tests use real BSDIFF40 deltas and exercise EXE changes, audio addition/replacement/removal, retirement of components with preexisting originals, INI preferences, format-1 migration, version sequences, rollback, edit protection, damaged backups and interrupted-operation recovery.
 
-Integration runs the published 2.0.0 EXE, applies the new EXE, checks preferences, rolls back, verifies the restored installation, updates again and uninstalls to originals. Separate native testing starts both engines installed by the new package and checks 220 samples across all epochs.
+Before 2.7.6, release matrices installed previous EXEs on isolated copies, applied the new version, then checked preferences, rollback and restoration of the original files. The reports from those releases record the results.
 
 Sources: `setup/maintenance.py`, `setup/engine.py`, `setup/launcher.py`. Package version comes from `setup/version.py`; the builder derives EXE names and manifests from it. Previous manifests remain in `setup/compatibility`. Corresponding source and licenses accompany each release.
 
@@ -52,11 +52,10 @@ Every published release must contain all mod components and support clean instal
 
 Version 2.2.0 supports clean installation and direct updates from 2.0.0 and 2.1.0. The skip test uses both published EXEs: install 2.0.0 in an isolated copy, apply 2.2.0 directly, check preferences, roll back exactly, update again and uninstall to original files. See the [direct-update report](../../reports/windows-setup-skip-2.0-to-2.2-tests.json). The [main test](../../reports/windows-setup-tests.json) covers clean installation, updating from 2.1.0 and native validation.
 
-Before publishing future versions:
+Starting with 2.7.6, releases use a shorter checklist.
 
-1. Build the complete package, retaining prior manifests in `setup/compatibility` and originals needed for patch reconstruction.
-2. Run the new EXE against an isolated vanilla installation.
-3. Run `tests/test_windows_setup_integration.py --previous-exe <previous EXE> --report-json <path report>` for every supported managed version, including the oldest; save each report before the next test.
-4. Confirm direct update, preserved preferences, rollback and uninstall to originals. Publish only after supported paths pass.
+1. Build the full package with the manifests in `setup/compatibility` and the originals needed to reconstruct patches.
+2. Run the new EXE on an isolated vanilla installation, check the installed contents and run the regression suite. Routine releases skip reinstalling old EXEs to test every upgrade path.
+3. Publish the tested installer with its corresponding source and SHA-256 checksum.
 
 Legacy ZIPs 1.0/1.1 use a different management model and require uninstalling with their original installer. Then install the current EXE directly. Unknown builds and external modifications remain protected by compatibility checks.

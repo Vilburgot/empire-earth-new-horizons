@@ -28,7 +28,7 @@ class UpdateTests(unittest.TestCase):
         self.args = argparse.Namespace(root=self.root, ee_dir=None, aoc_dir=None, game='both',
                                        performance_profile=False, dry_run=False, force=False)
         self.games = {'ee': self.game}
-        self.closed = patch.object(e, 'ensure_closed', lambda: None)
+        self.closed = patch.object(e, 'ensure_closed', lambda games: None)
         self.closed.start()
         self.pack('2.0.0')
 

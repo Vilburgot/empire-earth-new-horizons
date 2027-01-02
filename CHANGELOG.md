@@ -4,6 +4,12 @@
 
 Entries follow development order. Local-work and pending-publication labels describe each stage on its recorded date; the current installer includes published changes.
 
+## 2.7.6
+
+- Added ten University studies in every epoch from the Copper Age. Effects include faster gathering and more hit points for specific units or buildings. Completed research carries forward. [University guide](docs/en/32-pesquisas-da-universidade.md).
+- Revoiced 520 English lines for 52 heroines, with one distinct synthetic voice per character.
+- Matched the Rally Idle Citizens flag's white bevel to the neighboring controls. [Release notes](reports/release-2.7.6-notes.md).
+
 ## 2.7.5
 
 - Fixed a crash when loading a saved match while the game was handling mouse input. Triple-click selection now uses the game's normal selection events.

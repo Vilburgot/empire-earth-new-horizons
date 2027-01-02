@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "version": "2.7.6",
+  "installer_sha256": "7d85af5e85f21d1df77faeca7d1360fb5b91ab9d1d83fe2d62e56bd0a9d3fc98",
+  "installer_bytes": 140840747,
+  "ageofai_sha256": "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245",
+  "vanilla": [
+    "Frozen GUI constructed; button bindings and busy states checked",
+    "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
+    "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte",
+    "WAV hashes (1620 EE, 1726 AoC) and all runtime files verified; no Python needed by EXE",
+    "Later edits protected; uninstall dry-run and full restore preserve all original bytes",
+    "Individual EE/AoC selection and optional performance profile install/restore correctly",
+    "Injected mid-install write failure restores originals and leaves no active installation",
+    "Known Age of AI 0.2 upgraded and restored with original DLL/INI intact"
+  ],
+  "direct_upgrades_tested": [
+    {
+      "previous": "2.0.0",
+      "sha256": "90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482",
+      "preferences_kept": true,
+      "rollback_and_uninstall_restored": true,
+      "cases": [
+        "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+      ]
+    },
+    {
+      "previous": "2.1.0",
+      "sha256": "4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a",
+      "preferences_kept": true,
+      "rollback_and_uninstall_restored": true,
+      "cases": [
+        "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+      ]
+    }
+  ],
+  "native": {
+    "ee": {
+      "university_technologies": 120,
+      "universities_checked_in_every_epoch": true,
+      "settlement_hit_points": {
+        "before": 2000,
+        "after": 2140
+      },
+      "effect_applied_to_existing_and_new_settlements_and_kept_after_advancing": true,
+      "farm_research_purchased": true,
+      "rally_flag_left_of_idle_button_and_clicked": true,
+      "tested_heroine_selection_and_order": "Ayla",
+      "package_databases_equal_native_test_bytes": {
+        "Language.dll": true,
+        "Data/db/dbbuttons.dat": true,
+        "Data/db/dbeffects.dat": true,
+        "Data/db/dbevents.dat": true,
+        "Data/db/dbobjects.dat": true,
+        "Data/db/dbtechtree.dat": true
+      },
+      "logs_sha256": {
+        "university-native-ee.log": "5090f8440c12e69f8c32065b552dca99c76270825d5e81d56ed96b67209d03ac",
+        "rally-art-ee-matched.log": "3fbff0f6484b04757ed07433032b82d8a5bffd0bdda6e4c24958d1a9223e993b",
+        "rally-cast-voice-ee.log": "bea48247a98012d5755c3f6788176c356bc4afa452d2fdd1b1c9e2eb04ff3b78"
+      }
+    },
+    "aoc": {
+      "university_technologies": 130,
+      "universities_checked_in_every_epoch": true,
+      "settlement_hit_points": {
+        "before": 2000,
+        "after": 2140
+      },
+      "effect_applied_to_existing_and_new_settlements_and_kept_after_advancing": true,
+      "farm_research_purchased": true,
+      "rally_flag_left_of_idle_button_and_clicked": true,
+      "tested_heroine_selection_and_order": "Ayla",
+      "package_databases_equal_native_test_bytes": {
+        "Language.dll": true,
+        "Data/db/dbbuttons.dat": true,
+        "Data/db/dbeffects.dat": true,
+        "Data/db/dbevents.dat": true,
+        "Data/db/dbobjects.dat": true,
+        "Data/db/dbtechtree.dat": true
+      },
+      "logs_sha256": {
+        "university-native-aoc.log": "73f12bae0d1ee81855bc828f58bb3ed41177bbd92f88cba2918c810d6e47456b",
+        "rally-art-aoc-matched.log": "efc80823ce2226e5c2b5f625de49c8b8bef950af491237aceea42beb130ebfb8",
+        "rally-cast-voice-aoc.log": "3d42beb21c33c0d9940b4e0781ba5e2b9e32a3204acea0c3f5a15d165dc3f08a"
+      }
+    }
+  },
+  "release_validation": "Clean-install integration, package identity, and update regression tests",
+  "managed_versions_with_bundled_compatibility_manifests": [
+    "2.0.0",
+    "2.1.0",
+    "2.2.0",
+    "2.3.0",
+    "2.4.0",
+    "2.5.0",
+    "2.6.0",
+    "2.7.0",
+    "2.7.1",
+    "2.7.2",
+    "2.7.3",
+    "2.7.4",
+    "2.7.5"
+  ],
+  "legacy_release_matrix_required": false,
+  "update_regression_tests_passed": 8,
+  "rally_bevel_matches_native_test_bytes": true,
+  "voices": {
+    "changed": 520,
+    "heroines": 52,
+    "all_wav_hashes_verified": true
+  },
+  "original_2.7.5_save_loaded_unchanged_and_offered_ten_researches": {
+    "university-old-save-aoc-detailed.log": "d066f9d1604e1df17697cabf812d9eb129d7678ead26dd27ea220d0194c8411f"
+  }
+}

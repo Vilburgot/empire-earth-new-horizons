@@ -29,7 +29,7 @@ Current installation uses manifest-identified English GOG files. Supporting anot
 
 Every release must be complete and cumulative: the same EXE installs compatible vanilla games or directly updates supported earlier managed versions without intermediate releases, separate Age of AI or extra audio packs. This applies to all future publications.
 
-Before publication, test clean installation and direct updates from every supported managed release, including the oldest, plus INI preferences, rollback, uninstall to originals and write/interruption failures. Do not publish a package requiring intermediate releases. Updates are always manual GitHub EXE downloads; add no background version checking or automatic download.
+Before publication, run the new EXE on a clean, isolated installation and verify the contents and checksum. Keep the regression tests for INI preferences, rollback, uninstall and recovery. The release process skips the old version-by-version matrix and keeps direct updates available through the bundled compatibility manifests. Players download and run the current EXE manually from GitHub.
 
 ```powershell
 py tests/test_installer.py

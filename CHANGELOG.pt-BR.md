@@ -4,6 +4,12 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2.7.6
+
+- A Universidade ganhou dez pesquisas por época desde a Idade do Cobre. Elas aceleram a coleta ou aumentam os pontos de vida de prédios e unidades específicos. Os efeitos continuam nas épocas seguintes. [Guia da Universidade](docs/32-pesquisas-da-universidade.md).
+- Foram refeitas 520 falas em inglês para 52 heroínas, com uma voz sintética distinta por personagem.
+- A borda branca da bandeira de reunião agora combina com os controles vizinhos. [Notas da versão](reports/release-2.7.6-notes.pt-BR.md).
+
 ## 2.7.5
 
 - Corrigida uma queda que podia acontecer ao carregar uma partida salva enquanto o jogo processava o mouse. A seleção com três cliques agora usa os eventos normais de seleção do jogo.

@@ -2,14 +2,14 @@
 
 [English](INSTALL.md) | **Português (Brasil)**
 
-Empire Earth: New Horizons é o novo nome do Gold Customizations. A versão 2.7.5 usa o novo nome na janela e no arquivo do instalador; a pasta de manutenção e os backups anteriores continuam válidos.
+Empire Earth: New Horizons é o novo nome do Gold Customizations. A versão 2.7.6 usa o novo nome na janela e no arquivo do instalador; a pasta de manutenção e os backups anteriores continuam válidos.
 
-O instalador **2.7.5** reúne o Age of AI, a extensão Gold e todas as personalizações atuais em um único EXE. Ele funciona offline sobre uma cópia inglesa GOG compatível de Empire Earth Gold. **Não é preciso instalar Python nem o Age of AI separadamente**.
+O instalador **2.7.6** reúne o Age of AI, a extensão Gold e todas as personalizações atuais em um único EXE. Ele funciona offline sobre uma cópia inglesa GOG compatível de Empire Earth Gold. **Não é preciso instalar Python nem o Age of AI separadamente**.
 
 ## Instalação pela janela
 
 1. Tenha o jogo legítimo instalado e feche Empire Earth e Art of Conquest.
-2. Baixe `EmpireEarthNewHorizons-Setup-2.7.5.exe` da [release 2.7.5](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.5).
+2. Baixe `EmpireEarthNewHorizons-Setup-2.7.6.exe` da [release 2.7.6](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.7.6).
 3. Abra o arquivo e confira a pasta detectada. Se necessário, clique em **Procurar…** e selecione a coleção Gold ou a pasta de um dos jogos.
 4. Clique em **Conferir compatibilidade**. Esse passo não altera o jogo.
 5. Clique em **Instalar / atualizar** e aguarde a confirmação de conclusão.
@@ -37,7 +37,7 @@ O pacote não inclui o jogo original, suas gravações originais ou modelos de I
 
 O instalador foi preparado para **Windows de 64 bits** e os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Se encontrar outro build, tradução ou modificação desconhecida, ele para antes de gravar. Outras edições precisam de patches e testes próprios.
 
-O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.7.5. Não use o instalador antigo sobre esta nova instalação.
+O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.7.6. Não use o instalador antigo sobre esta nova instalação.
 
 Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of AI continua com teto de 100. Os jogos continuam x86; LAA permite até 4 GiB de espaço virtual em Windows de 64 bits. O instalador não remove esse limite do motor.
 
@@ -45,7 +45,7 @@ Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of
 
 **Use somente o EXE mais recente. Cada versão reúne todo o conteúdo necessário:** Age of AI, extensão Gold, patches, áudios, ferramentas e licenças. Não é preciso baixar instaladores anteriores, pacotes de voz separados ou aplicar updates em sequência. A mesma release serve para a primeira instalação e para atualizar versões gerenciadas compatíveis.
 
-O EXE da 2.7.5 instala a partir do jogo original e atualiza diretamente qualquer versão gerenciada da **2.0.0 à 2.7.4**.
+O EXE da 2.7.6 instala a partir do jogo original e atualiza diretamente qualquer versão gerenciada da **2.0.0 à 2.7.5**.
 
 Baixe o novo EXE nas releases do GitHub, feche os jogos e selecione a **mesma pasta da instalação anterior**. Clique em **Conferir compatibilidade** e **Instalar / atualizar**. A janela mostra a versão encontrada e a versão do pacote.
 
@@ -71,13 +71,13 @@ O EXE não tem assinatura digital. O Windows pode exibir “editor desconhecido�
 O mesmo executável aceita argumentos, sem Python:
 
 ```powershell
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action update --root "C:\Games\GOG\Empire Earth Gold" --report-json "atualizacao.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action rollback --root "C:\Games\GOG\Empire Earth Gold" --report-json "retorno.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action recover --root "C:\Games\GOG\Empire Earth Gold" --report-json "recuperacao.json"
-.\EmpireEarthNewHorizons-Setup-2.7.5.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action update --root "C:\Games\GOG\Empire Earth Gold" --report-json "atualizacao.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action rollback --root "C:\Games\GOG\Empire Earth Gold" --report-json "retorno.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action recover --root "C:\Games\GOG\Empire Earth Gold" --report-json "recuperacao.json"
+.\EmpireEarthNewHorizons-Setup-2.7.6.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
 ```
 
 O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Ao automatizar a instalação, aguarde o processo terminar e confira o código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.

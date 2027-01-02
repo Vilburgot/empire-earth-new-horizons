@@ -12,6 +12,8 @@ Version 2.5.0 adds [ambulances, larger missile destruction radius and robotized 
 
 Version 2.7.3 adds two farmers per field, an idle-citizen rally button, defense and construction recovery, naval exploration and optional dock repairs, and ten voice lines per hero. The [2.7.3 gameplay chapter](31-citizen-orders-and-naval-exploration.md) covers these changes and the updated Initiative defaults.
 
+The [University research catalog](32-pesquisas-da-universidade.md) describes the ten studies per epoch from the Copper Age, with examples of the changes to gathering and durability.
+
 ## Initiative: villager initiative
 
 **Initiative** allows an idle male villager to seek work at a stone, gold or iron mine. It helps supply the colony while the player is busy elsewhere. Its scope is mining: it does not choose buildings, research technologies or organize the whole economy.

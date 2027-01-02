@@ -1,8 +1,8 @@
 {
-  "version": "2.7.5",
-  "file": "EmpireEarthNewHorizons-Setup-2.7.5.exe",
-  "bytes": 128821691,
-  "sha256": "a33978ead365abd9f2d815fc2277d5797aea4083bb52bec9f960f99d95d83240",
+  "version": "2.7.6",
+  "file": "EmpireEarthNewHorizons-Setup-2.7.6.exe",
+  "bytes": 140840747,
+  "sha256": "7d85af5e85f21d1df77faeca7d1360fb5b91ab9d1d83fe2d62e56bd0a9d3fc98",
   "patches": 29,
   "voices": 1726,
   "voices_per_game": {
@@ -10,7 +10,7 @@
     "aoc": 1726
   },
   "circular_icon_files": 30,
-  "runtime_files": 535,
+  "runtime_files": 536,
   "offline": true,
   "python_required_on_target": false,
   "corresponding_source_embedded": true,
@@ -18,5 +18,12 @@
   "supports_manual_updates": true,
   "state_format": 2,
   "network_update_checks": false,
-  "ageofai_sha256": "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245"
+  "ageofai_sha256": "8c78b9770ba8bc8e2ab812afe2c3120b0f77638ecceaf646df3a3073c5891245",
+  "revoiced_hero_lines": 520,
+  "revoiced_heroines": 52,
+  "university_technologies": {
+    "ee": 120,
+    "aoc": 130
+  },
+  "locally_rendered_rally_states": 3
 }

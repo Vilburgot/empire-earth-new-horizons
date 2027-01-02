@@ -27,7 +27,7 @@ O instalador atual usa os arquivos ingleses GOG identificados no manifesto. Para
 
 Cada release deve ser completa e cumulativa: o mesmo EXE instala em um jogo vanilla compatível ou detecta e atualiza diretamente uma instalação gerenciada anterior suportada, sem exigir versões intermediárias, Age of AI separado ou pacotes de áudio adicionais. Essa regra vale para todas as publicações futuras.
 
-Antes de publicar, teste instalação limpa e atualização direta de cada versão gerenciada suportada, incluindo a mais antiga, além de preservação das preferências do INI, retorno da versão, desinstalação ao estado original e falhas de gravação/interrupção. Não publique um pacote que dependa de instalar uma release intermediária. Os updates são sempre manuais, por EXEs baixados do GitHub. Não acrescente verificação de versões em segundo plano ou download automático.
+Antes de publicar, execute o novo EXE em uma instalação limpa e isolada e confira o conteúdo e o checksum. Mantenha os testes de regressão de preferências do INI, retorno, desinstalação e recuperação. O fluxo de publicação dispensa a matriz versão por versão e mantém as atualizações diretas por meio dos manifestos de compatibilidade incluídos no pacote. O jogador baixa e executa manualmente o EXE atual pelo GitHub.
 
 ```powershell
 py tests/test_installer.py

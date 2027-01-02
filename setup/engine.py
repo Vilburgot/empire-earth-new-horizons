@@ -1,4 +1,4 @@
-"""Install, verify or remove the add-on. Python 3.10+, no pip dependencies."""
+"""Install, verify or remove the add-on."""
 from pathlib import Path, PurePosixPath
 import argparse
 import csv
@@ -234,6 +234,12 @@ def build_plan(args, manifest, games, owned=None, baseline=None):
         for item in manifest['runtime']:
             target = inside(game, item['target'])
             data = inside(BUNDLE, item['file']).read_bytes()
+            if 'rally_atlas' in item:
+                from rally_icon import make_texture
+                if digest(data) != item['art_sha256']:
+                    raise RuntimeError('Arte da bandeira danificada: ' + item['file'])
+                atlas = original(item['rally_atlas'], target, game, games)
+                data = make_texture(data, atlas, item['rally_state'])
             if digest(data) != item['sha256']:
                 raise RuntimeError('Componente danificado: ' + item['target'])
             if target.exists():

@@ -57,3 +57,4 @@ O manual está disponível nos dois idiomas. Os capítulos registram as etapas n
 - [Pacotes para download](../packages/README.md).
 - [Licenças Tcl/Tk](../setup/licenses/README.md).
 - [Jogabilidade da 2.7.3](31-citizen-orders-and-naval-exploration.md).
+- [Pesquisas da Universidade por era](32-pesquisas-da-universidade.md).

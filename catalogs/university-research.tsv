@@ -1,0 +1,131 @@
+# Epoch, title, effect, percentage and historical rationale
+2	Canal Surveying	farm	4	Surveyed channels help bring water to cultivated ground.
+2	Flint Harvest Blades	farm	3	Replaceable flint inserts keep early sickles useful through the harvest.
+2	Clay Grain Bins	granary	8	Sealed clay storage protects grain from moisture and pests.
+2	Reed Basketry	forage	4	Woven containers make gathered plants easier to keep and carry.
+2	Pit Timber Supports	wood	4	Better selection and preparation of timbers help woodland crews.
+2	Stone Dressing	stone	4	Sorting and shaping blocks make quarry work more predictable.
+2	Alluvial Gold Washing	gold	4	Gravity separates heavy gold particles from river sediment.
+2	Furnace Draught Control	iron	4	Managed airflow improves early metalworking. The engine's iron resource represents metalworking here.
+2	Sun-Dried Brick Courses	settlement	7	Dried bricks laid in courses help protect growing settlements.
+2	Standard Weights	center	5	Common weights ease provisioning and record keeping in civic centers.
+3	Bronze Harvest Tools	farm	4	Metal edges hold up better under repeated cutting.
+3	Granary Ventilation	granary	8	Raised floors and ventilation help keep stored harvests dry.
+3	Orchard Cultivation	forage	4	Tending fruit trees keeps harvests closer to settlements.
+3	Forest Timber Stands	wood	4	Designated stands give timber crews a dependable source.
+3	Quarry Lever Teams	stone	4	Levers let crews move heavy stone with simpler equipment.
+3	Tin and Copper Supply	iron	4	Trade in alloy inputs makes metal supply steadier.
+3	Assay Weights	gold	4	Standard weights make it easier to sort and trade precious metal.
+3	Harbor Mole Masonry	dock	7	Stone breakwaters shelter working harbors.
+3	City Water Cisterns	center	6	Stored water makes towns less vulnerable to interruptions.
+3	Field Dressing Rolls	citizen	5	Basic dressings help workers recover from ordinary injuries.
+4	Heavy Plough Teams	farm	4	Teams share draught power for turning heavier soils.
+4	Watermill Maintenance	granary	7	Regular maintenance keeps mills processing grain.
+4	Coppice Cycles	wood	4	Cutting on a schedule lets the same woodland grow again.
+4	Field Stone Sorting	stone	4	Separate useful building stone as fields are cleared.
+4	Bog Iron Furnaces	iron	4	Local ore supports small-scale ironworking.
+4	Hedgerow Gardens	forage	4	Managed boundaries provide food from trees and shrubs.
+4	Smokehouses	hunt	4	Smoking preserves part of the hunt for distribution later.
+4	Post-and-Beam Housing	house	7	Braced timber posts make modest homes sturdier.
+4	River Landing Repairs	dock	6	Maintained landings keep river trade accessible.
+4	Parish Relief Stores	settlement	6	Local reserves help settlements recover from shortages.
+5	Three-Field Rotation	farm	4	Rotating crops with fallow land helps maintain yields.
+5	Monastic Herb Gardens	forage	4	Cultivated herbs and other plants support food and care.
+5	Foresters' Registers	wood	4	Records help schedule woodland use and regrowth.
+5	Mason Apprenticeships	stone	4	Shared craft training reduces wasted work at the quarry.
+5	Water-Powered Bellows	iron	4	Water power supports a steadier supply of air in ironworks.
+5	Mint Inspection	gold	4	Regular inspection improves the handling of precious metal.
+5	Guild Weighhouses	center	7	A shared weighhouse supports local trade and public revenues.
+5	Market Roofs	settlement	6	Covered trading streets keep more commerce going in poor weather.
+5	Infirmary Wards	hospital	7	Dedicated wards give patients and attendants more usable space.
+5	Stone Lecture Halls	university	8	Permanent halls give teachers and students a reliable meeting place.
+6	Printed Farm Manuals	farm	4	Print lets practical agricultural observations circulate farther.
+6	Botanical Gardens	forage	4	Collecting and describing plants improves local growing knowledge.
+6	Illustrated Anatomy	citizen	5	Anatomical illustrations let physicians compare observations and teach them.
+6	Water-Powered Sawmills	wood	4	Driven saws increase the volume of usable lumber.
+6	Plan and Elevation Drawings	stone	4	Drawings let masons cut more pieces to the measurements they need.
+6	Mine Drainage Pumps	iron	4	Pumping keeps flooded passages accessible.
+6	Assay Furnaces	gold	4	Controlled furnaces help separate and assess precious metals.
+6	Harbor Sounding Charts	dock	7	Recorded depths make harbor approaches less uncertain.
+6	Municipal Survey Books	center	6	Survey records help towns maintain roads, markets and public works.
+6	Printing Workshops	university	8	Workshops reproduce teaching material for larger groups of readers.
+7	Managed Crop Rotations	farm	4	Planned rotations bring more land into productive use over time.
+7	Seed Selection Registers	granary	7	Keeping seed by lot makes good harvests easier to reproduce.
+7	Naval Timber Reserves	wood	4	Reserves protect the long lead time needed for ship timber.
+7	Surveyed Quarry Roads	stone	4	Better alignments improve access between quarries and worksites.
+7	Standard Foundry Gauges	iron	4	Shared gauges make metal parts and tooling easier to use together.
+7	Merchant Bullion Ledgers	gold	4	More consistent ledgers help merchants track precious metal.
+7	Lock and Canal Works	dock	7	Locks take water traffic across differences in level.
+7	Street Paving Ordinances	settlement	7	Paved routes stay usable for a larger part of the year.
+7	Smallpox Inoculation	citizen	5	Variolation was a historical method aimed at reducing smallpox risk.
+7	Scientific Correspondence	university	7	Correspondence networks help researchers check and share observations.
+8	Mechanical Seed Drills	farm	4	Drills sow at steadier spacing and depth.
+8	Steam Grain Elevators	granary	8	Powered handling helps stores load grain in bulk.
+8	Industrial Sawmills	wood	4	Mechanical saws turn more logs into standardized timber.
+8	Rail Quarry Sidings	stone	4	Rail links carry bulk stone away from large quarries.
+8	Hot-Blast Ironworks	iron	4	Preheated air makes furnace fuel go farther.
+8	Ore Concentrators	gold	4	Sorting ore before processing reduces material handled downstream.
+8	Harbor Steam Cranes	dock	7	Powered cranes make heavy cargo easier to load and unload.
+8	Municipal Water Mains	center	7	Piped water reduces dependence on individual wells.
+8	Sanitary Sewer Networks	settlement	7	Separating waste from living spaces protects growing neighborhoods.
+8	Public Health Laboratories	hospital	8	Laboratories help identify outbreaks and compare treatments.
+9	Food Conservation Programs	farm	3	Saving grain and substituting foods stretch supplies during shortages.
+9	Regional Grain Depots	granary	7	Depots bring reserve stocks nearer to the places that need them.
+9	Rail Timetable Offices	center	6	Coordinated schedules make large shipments more reliable.
+9	Standard Pallets	wood	3	Reusable wooden platforms simplify moving goods between sites.
+9	Road Aggregate Grading	stone	3	Graded aggregate gives crews more consistent bases for roads.
+9	Steel Scrap Recovery	iron	4	Sorting scrap lets foundries reclaim useful metal.
+9	Precious-Metal Recovery	gold	3	Collecting precious-metal scrap preserves a scarce input.
+9	Field Sanitation	citizen	5	Maintaining water and hygiene conditions helps keep people working.
+9	Motorized Medical Supply	hospital	7	Vehicle transport makes medical supplies easier to distribute.
+9	Port Dispatch Offices	dock	6	Port staff match arrivals with berths, labor and inland transport.
+10	Victory Gardens	farm	4	Household gardens supplement food moved through national supply systems.
+10	Regional Food Rationing	granary	7	Ration records help distribute supplies during shortages.
+10	Standardized Home Panels	house	7	Prefabricated panels make components easier to build and replace.
+10	Structural Timber Recovery	wood	3	Reclaiming sound timbers takes pressure off new woodland.
+10	Reclaimed Masonry	stone	3	Sorting rubble makes suitable stone and aggregate available again.
+10	Rail and Mill Standardization	iron	4	Shared standards make it easier to maintain the production chain.
+10	Strategic Metal Assaying	gold	3	Assay labs distinguish usable grades in precious-metal recovery.
+10	Bulk Penicillin Production	hospital	8	Larger-scale fermentation helps get antibiotics to more patients.
+10	Refrigerated Supply Rooms	center	6	Cold rooms help local distribution points preserve food and medicine.
+10	Containerized Ship Loading	dock	7	Reusable cargo units reduce repeated handling at ports.
+11	Farm Extension Services	farm	4	Advisers spread tested seed, soil and irrigation practices.
+11	Cold-Chain Warehousing	granary	7	Temperature control protects perishable produce.
+11	Sawmill Safety Programs	wood	3	Standard operating procedures reduce avoidable stoppages.
+11	Crushed-Stone Grading	stone	3	Grading helps quarries produce predictable aggregate.
+11	Continuous Steel Casting	iron	4	Continuous casting simplifies the passage from liquid metal to usable shapes.
+11	Instrumental Gold Assaying	gold	3	Instruments let technicians measure precious metal more consistently.
+11	Water Treatment Plants	settlement	7	Treated water improves service in expanding neighborhoods.
+11	Vaccination Networks	citizen	5	Distribution networks help more people receive preventive care.
+11	Hospital Sterile Supply	hospital	7	Central sterile services give wards a steady supply of clean equipment.
+11	Modular Civic Buildings	center	7	Standard components simplify repair and replacement of public buildings.
+12	Precision Agriculture	farm	4	Field measurements let farmers direct inputs where they matter.
+12	Automated Cold Storage	granary	7	Sensors and controls keep storage conditions more stable.
+12	Satellite Forest Inventories	wood	3	Remote sensing lets managers compare woodland condition over time.
+12	Digital Quarry Mapping	stone	3	Surveys help crews track useful stone and plan extraction.
+12	Sheet Metal Process Monitoring	iron	4	Digital measurements help detect process drift in mills.
+12	Electronic Scrap Sorting	gold	3	Better sorting recovers more valuable metal from discarded electronics.
+12	Digital Public Registers	center	6	Shared records make public services easier to coordinate.
+12	Remote Medical Monitoring	hospital	7	Clinical staff can follow readings without being at every bedside.
+12	Embedded Building Sensors	house	6	Sensors can flag leaks or damage before they get worse.
+12	Digital Twin Laboratories	university	7	Models linked to measurements help researchers test changes before deploying them.
+13	Nanosensor Irrigation	farm	4	Small sensors can track changing growing conditions in the root zone.
+13	Bioactive Storage Coatings	granary	7	Coatings are being studied for keeping stored food fresh.
+13	Cellulose Nanofiber Composites	wood	3	Engineered cellulose fibers increase the uses of timber-derived material.
+13	Mineral Surface Sensors	stone	3	Sensitive detection helps distinguish material qualities earlier in processing.
+13	Grain-Engineered Alloys	iron	4	Control of a metal's microstructure can change how it handles stress.
+13	Selective Metal Membranes	gold	3	Selective materials offer ways to separate metal ions.
+13	Nanostructured Filtration	settlement	7	Engineered membranes may reduce contaminants in treated water.
+13	Targeted Drug Carriers	citizen	5	Drug carriers can be designed to deliver treatment to a specific location.
+13	Antimicrobial Surfaces	hospital	7	Coatings can be studied for reducing microbial growth on shared surfaces.
+13	Thin-Film Structural Sensors	university	7	Small sensors can monitor loads or defects in research facilities.
+14	Closed-Loop Crop Chambers	farm	4	Controlled growing chambers aim to reuse water and nutrients.
+14	Automated Seed Vaults	granary	7	Managed storage helps retain seed for later planting.
+14	Space-Grown Biomaterials	wood	3	Growing plant-based materials could ease reliance on shipped supplies.
+14	Regolith Sorting	stone	3	Separating useful material from local soil supports building without Earth cargo.
+14	Regolith Metal Recovery	iron	4	Extracting metals from local material is a proposed way to supply an outpost.
+14	Orbital Electronics Recycling	gold	3	Recovering useful metal from discarded hardware would make supplies last longer.
+14	Modular Pressurized Habitats	house	7	Replaceable habitat sections would simplify maintenance and expansion.
+14	Spaceport Seal Inspection	spacedock	7	Regular seal checks could keep more docking and loading equipment available.
+14	Crew Health Monitoring	citizen	5	Medical measurements help track how crew adapt to sustained spaceflight.
+14	Closed-Loop Water Recovery	center	7	Water reclamation reduces the supplies an outpost must import.

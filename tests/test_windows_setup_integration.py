@@ -192,14 +192,21 @@ def main():
                         path.unlink()
             events.append('Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed')
         installed = snap()
-        for info in manifest['games'].values():
+        voice_counts = {}
+        for key, info in manifest['games'].items():
+            folder = info['folder']
             for item in info['patches']:
-                assert sha((root / info['folder'] / item['target']).read_bytes()) == item['target_sha256']
-            assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == next(row['sha256'] for row in manifest['runtime'] if row['target'] == 'ageofai.dll')
+                assert installed[f"{folder}/{item['target']}"] == item['target_sha256']
+            for item in manifest['runtime']:
+                assert installed[f"{folder}/{item['target']}"] == item['sha256']
+            voices = [row for row in manifest['audio'] if key in row.get('games', manifest['games'])]
+            for item in voices:
+                assert installed[f"{folder}/Data/Sounds/eevox/{item['file']}"] == item['sha256']
+            voice_counts[key] = len(voices)
         run('install')
         assert snap() == installed
         events.append('Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte')
-        events.append('220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE')
+        events.append(f"WAV hashes ({voice_counts['ee']} EE, {voice_counts['aoc']} AoC) and all runtime files verified; no Python needed by EXE")
         target = root / 'Empire Earth/ageofai/ageofai.ini'
         original = target.read_bytes()
         target.write_bytes(original + b'\n; user edit\n')

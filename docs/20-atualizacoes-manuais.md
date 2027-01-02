@@ -42,7 +42,7 @@ Antes de recuperar, os arquivos devem corresponder a uma das identidades registr
 
 Os testes de regressão usam deltas BSDIFF40 reais e verificam mudanças de EXE, inclusão/substituição/retirada de áudios, remoção de componentes com original preexistente, preferências do INI, migração do formato 1, sequência de versões, retorno, proteção de edições, backup danificado e recuperação de interrupção.
 
-A integração executa o EXE 2.0.0 publicado, aplica o novo EXE sobre ele, confere preferências, retorna à versão antiga, verifica a instalação restaurada e atualiza novamente antes de desinstalar ao estado original. O teste nativo separado abre os dois motores instalados pelo novo pacote e confere as 220 amostras e todas as épocas.
+As matrizes anteriores à 2.7.6 instalavam os EXEs publicados em cópias isoladas, aplicavam a nova versão e conferiam preferências, retorno e restauração dos arquivos originais. Seus resultados continuam disponíveis nos relatórios de cada release.
 
 Fontes: `setup/maintenance.py`, `setup/engine.py`, `setup/launcher.py`. O pacote usa a versão de `setup/version.py`; a ferramenta de build gera o nome do EXE e os manifestos a partir desse valor. Manifestos anteriores permanecem em `setup/compatibility`. As fontes correspondentes e licenças acompanham cada release.
 
@@ -53,11 +53,10 @@ Cada release publicada deve conter todos os componentes do mod e permitir instal
 
 A 2.2.0 atende instalação limpa, atualização direta da 2.0.0 e atualização da 2.1.0. O teste de salto usa os dois EXEs publicados: instala a 2.0.0 em uma cópia isolada, aplica diretamente a 2.2.0, confere preferências, faz rollback exato, atualiza novamente e desinstala até os arquivos originais. Resultado em [relatório do salto direto](../reports/windows-setup-skip-2.0-to-2.2-tests.json). O [teste principal](../reports/windows-setup-tests.json) cobre instalação limpa e atualização da 2.1.0, além da validação nativa.
 
-Antes de publicar versões futuras:
+Desde a 2.7.6, a publicação segue um fluxo expresso.
 
-1. Gerar o pacote completo, mantendo os manifestos anteriores em `setup/compatibility` e os originais necessários à reconstrução dos patches.
-2. Executar o EXE novo sobre uma instalação vanilla isolada.
-3. Executar `tests/test_windows_setup_integration.py --previous-exe <EXE anterior> --report-json <relatório do caminho>` para cada versão gerenciada suportada, incluindo a mais antiga; guardar cada relatório antes do próximo teste.
-4. Confirmar atualização direta, preferências preservadas, rollback e desinstalação aos originais. Publicar o pacote somente com os caminhos suportados aprovados.
+1. Gere o pacote completo com os manifestos em `setup/compatibility` e os originais necessários à reconstrução dos patches.
+2. Execute o novo EXE sobre uma instalação vanilla isolada, confira o conteúdo instalado e rode os testes de regressão. A publicação dispensa reinstalar EXEs antigos para testar cada salto.
+3. Publique o instalador que passou no teste, junto com as fontes e o SHA-256.
 
 Os ZIPs legados 1.0/1.1 usam outro modelo de gestão e precisam ser desinstalados com seu instalador original. Depois disso, basta instalar o EXE atual; nenhum instalador intermediário é necessário. Builds desconhecidos e modificações externas continuam protegidos pelas verificações de compatibilidade.

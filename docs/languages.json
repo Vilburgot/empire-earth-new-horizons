@@ -234,6 +234,10 @@
       "pt": "docs/31-citizen-orders-and-naval-exploration.md"
     },
     {
+      "en": "docs/en/32-pesquisas-da-universidade.md",
+      "pt": "docs/32-pesquisas-da-universidade.md"
+    },
+    {
       "en": "reports/release-2.7.3-notes.md",
       "pt": "reports/release-2.7.3-notes.pt-BR.md"
     },
@@ -244,6 +248,10 @@
     {
       "en": "reports/release-2.7.5-notes.md",
       "pt": "reports/release-2.7.5-notes.pt-BR.md"
+    },
+    {
+      "en": "reports/release-2.7.6-notes.md",
+      "pt": "reports/release-2.7.6-notes.pt-BR.md"
     }
   ],
   "unchanged": [
@@ -263,7 +271,8 @@
     "installer/LICENSE-EXCEPTION.txt": "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd",
     "installer/vendor/ZLIB-LICENSE.txt": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
     "setup/licenses/Tcl-license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
-    "setup/licenses/Tk-license.terms": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+    "setup/licenses/Tk-license.terms": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
+    "setup/licenses/Pillow-LICENSE.txt": "51ed379cf673c9676b7fa7e1bedbfc5d4ad63caac4f6f99eeec5ccab50c3e0ef"
   },
-  "chapter_count": 31
+  "chapter_count": 32
 }

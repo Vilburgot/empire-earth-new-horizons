@@ -14,7 +14,7 @@ If the crew leaves an unfinished foundation, the mod looks for a free citizen wh
 
 Citizens can defend each other against up to two nearby weak enemies, including priests. They need at least five citizens in reach and at least three per enemy. They keep their gather or build order in the game queue so they can go back to work. A fresh order or **Stop** can replace the queue.
 
-**Rally Idle Citizens** is the flag immediately to the left of the game's idle citizen button. Click the flag to select your idle citizens, then right-click open ground to choose where they meet. Citizens with a job or queued order stay on task. The group uses the game's normal movement and pathfinding.
+**Rally Idle Citizens** is the flag immediately to the left of the game's idle citizen button. Click the flag to select your idle citizens, then right-click open ground to choose where they meet. Citizens with a job or queued order stay on task. The group uses the game's normal movement and pathfinding. Since 2.7.6, the installer builds the flag's white bevel from the original game texture.
 
 A finished field has room for two farmers. Right-click a field to fill both places or right-click a Granary to spread workers across its fields. Extra citizens remain selected so you can send them somewhere else. Fields under construction still take one builder, and robotic fields continue to work on their own.
 
@@ -28,7 +28,7 @@ Automatic ship recovery, citizen defense and reassignment of unfinished building
 
 ## Voices
 
-Each hero has five original English selection responses and five order acknowledgements. The lines refer to the hero's setting, goals and tactics, and use synthetic voices. The installer carries the WAV files and their game mappings. Empire Earth uses 1,400 lines across 140 heroes and The Art of Conquest uses 1,500 across 150 heroes. Since 2.7.4, the 520 lines for female characters are generated with the Microsoft Zira voice in Windows; the 980 male lines use eSpeak NG.
+Each hero has five original English selection responses and five order acknowledgements. The lines refer to the hero's setting, goals and tactics, and use synthetic voices. The installer carries the WAV files and their game mappings. Empire Earth uses 1,400 lines across 140 heroes and The Art of Conquest uses 1,500 across 150 heroes. Version 2.7.6 revoices 520 lines with 52 Piper VCTK speakers, one per heroine. The 980 male lines use eSpeak NG. The Piper model uses the CSTR VCTK Corpus (CC BY 4.0). [CSTR VCTK Corpus](https://datashare.ed.ac.uk/handle/10283/3443) · [Piper voice model card](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/vctk/medium/MODEL_CARD).
 
 The setup can start from the supported base game or update a managed installation directly. The voice files and database patches are included in the same EXE.
 

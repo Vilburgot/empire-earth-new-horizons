@@ -8,3 +8,5 @@ Texts obtained from official trees, preserved in full in the package:
 - [Tk9](https://raw.githubusercontent.com/tcltk/tk/core-9-0-branch/license.terms).
 
 Python/PyInstaller texts are copied from the build environment into the runtime. Age of AI retains GPL-3.0/additional permission; complete corresponding sources accompany the executable.
+
+The installer uses Pillow to render the rally flag's bevel from your copy of the game. [Pillow license](Pillow-LICENSE.txt).
