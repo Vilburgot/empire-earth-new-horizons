@@ -1,0 +1,297 @@
+{
+  "passed": true,
+  "version": "2.7.4",
+  "exe": "EmpireEarthNewHorizons-Setup-2.7.4.exe",
+  "exe_sha256": "b91926e1b5f1a31da3224a8a8f512bf8c5ee3702f8ce59cca6986acd8f2e3830",
+  "exe_bytes": 127519782,
+  "offline": true,
+  "clean_install_cases": [
+    "Frozen GUI constructed; button bindings and busy states checked",
+    "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
+    "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte",
+    "220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
+    "Later edits protected; uninstall dry-run and full restore preserve all original bytes",
+    "Individual EE/AoC selection and optional performance profile install/restore correctly",
+    "Injected mid-install write failure restores originals and leaves no active installation",
+    "Known Age of AI 0.2 upgraded and restored with original DLL/INI intact"
+  ],
+  "direct_upgrade_paths": [
+    {
+      "from": "2.0.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthGoldCustomizations-Setup-2.0.0.exe",
+      "asset_sha256": "90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.1.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthGoldCustomizations-Setup-2.1.0.exe",
+      "asset_sha256": "4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.2.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthGoldCustomizations-Setup-2.2.0.exe",
+      "asset_sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.3.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe",
+      "asset_sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.4.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.4.0.exe",
+      "asset_sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.5.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.5.0.exe",
+      "asset_sha256": "588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.6.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.6.0.exe",
+      "asset_sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.7.0",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.7.0.exe",
+      "asset_sha256": "cb7016878985a4fc10efd667840015da9d9e1c30c1bf5b4d72078a3a3c5c1c3a",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.7.1",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.7.1.exe",
+      "asset_sha256": "4e0bce42c2318ea40fff992ba5f3df2858f40149e13aa4f8a5188daac45edfa0",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.7.2",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.7.2.exe",
+      "asset_sha256": "b1bbd848bc5e6842a6f4041cc3538b3cf13da8b41f8f3c7309713df2547c14df",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    },
+    {
+      "from": "2.7.3",
+      "to": "2.7.4",
+      "asset": "EmpireEarthNewHorizons-Setup-2.7.3.exe",
+      "asset_sha256": "60faae2357316cd5891dce638ebfdceab97173f8639ebcaf70e772231609b975",
+      "updated_and_verified": true,
+      "ini_preserved": true,
+      "rollback_exact": true,
+      "uninstall_exact": true
+    }
+  ],
+  "voices_per_game": {
+    "ee": 1620,
+    "aoc": 1726
+  },
+  "original_game_folders_written": false,
+  "native_checks": {
+    "roster_epochs_checked": {
+      "ee": 14,
+      "aoc": 15
+    },
+    "paid_epoch_advance": "9 of 9 characters offered in the Stone Age in both games",
+    "recruit_voice_save": {
+      "ee": {
+        "game": "ee",
+        "start_epoch": 12,
+        "barracks_heroes": 15,
+        "other_buttons": [
+          "help=1 text=Black Robe: Food: 40 Iron: 40  (E)",
+          "help=1 text=Heavy Mortar: Food: 45 Gold: 35  (F)",
+          "help=1 text=Medic - Digital: Food: 75 Gold: 50  (C",
+          "help=1 text=Place Rally Point (I)",
+          "help=1 text=Sentinel: Food: 40 Iron: 40  (A)",
+          "help=1 text=Stinger Soldier: Food: 60 Gold: 50  (S"
+        ],
+        "shot": "ok: C:\\Users\\Vilburgot\\Documents\\Codex\\2026-12-11\\c-games-gog-empire-earth-gold\\work\\nh-next-validation-ee\\ageofai_dumps\\Barracksee12.bmp",
+        "sound_records": 2585,
+        "recruited": [
+          {
+            "name": "Katniss",
+            "female": true,
+            "hp": 687,
+            "button": "ok: clicked 224,526",
+            "voice_before": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "voice_after_select": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "name": "Solid Snake",
+            "female": false,
+            "hp": 731,
+            "button": "ok: clicked 448,526",
+            "voice_before": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "voice_after_select": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "epoch_change": "old roster left the menu, recruited units kept",
+        "reload": "passed",
+        "passed": true
+      },
+      "aoc": {
+        "game": "aoc",
+        "start_epoch": 6,
+        "barracks_heroes": 14,
+        "other_buttons": [
+          "help=1 text=Arquebus: Food: 40 Iron: 40  (A)",
+          "help=1 text=Ashikagu Arquebus: Food: 40 Iron: 40  ",
+          "help=1 text=Gallic Warrior: Food: 35 Iron: 35  (G)",
+          "help=1 text=Huskarl: Food: 30 Iron: 30  (L)",
+          "help=1 text=Long Sword: Food: 30 Iron: 30  (S)",
+          "help=1 text=Place Rally Point (I)",
+          "help=1 text=Samurai: Food: 30 Iron: 30  (X)",
+          "help=1 text=Spanish Infantry: Food: 30 Iron: 30  ("
+        ],
+        "shot": "ok: C:\\Users\\Vilburgot\\Documents\\Codex\\2026-12-11\\c-games-gog-empire-earth-gold\\work\\nh-next-validation-aoc\\ageofai_dumps\\Barracksaoc06.bmp",
+        "sound_records": 2813,
+        "recruited": [
+          {
+            "name": "San",
+            "female": true,
+            "hp": 443,
+            "button": "ok: clicked 320,526",
+            "voice_before": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "voice_after_select": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "name": "Ashitaka",
+            "female": false,
+            "hp": 443,
+            "button": "ok: clicked 288,526",
+            "voice_before": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "voice_after_select": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "epoch_change": "old roster left the menu, recruited units kept",
+        "reload": "passed",
+        "passed": true
+      }
+    }
+  },
+  "not_tested": [
+    "listening to every recording",
+    "campaigns",
+    "multiplayer",
+    "paid advances beyond the Stone Age"
+  ]
+}
